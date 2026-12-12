@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меломания — моя коллекция винила</title>
+  <link rel="icon" href="vinyl.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1><img src="vinyl.svg" width="40" height="40" alt="">Меломания</h1>
+    <button id="about" aria-label="О коллекции" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/></svg>
+      <span>О коллекции</span>
+    </button>
+    <button id="shuffle" aria-label="Случайная пластинка" disabled>
+      <svg viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-3.5M14 9.5Q16 6 18 6h3m-3-3 3 3-3 3"/></svg>
+      <span>Случайная пластинка</span>
+    </button>
+  </header>
+  <p id="status" role="status">Загружаю полку…</p>
+  <main hidden>
+    <section class="stage" aria-label="На вертушке">
+      <div class="deck" aria-hidden="true">
+        <div class="record">
+          <div class="label">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="arc" d="M10 60a50 50 0 0 1 100 0"/></defs>
+              <text font-size="7.5" letter-spacing="2"><textPath href="#arc" startOffset="50%" text-anchor="middle" id="imprint"></textPath></text>
+              <g transform="translate(60 33)" fill="none" stroke="currentColor" stroke-width="1.4">
+                <ellipse rx="18" ry="6"/><ellipse rx="18" ry="6" transform="rotate(60)"/><ellipse rx="18" ry="6" transform="rotate(-60)"/>
+              </g>
+              <text x="17" y="63" font-size="8">A</text><text x="92" y="63" font-size="7" id="speed"></text>
+              <text x="60" y="86" text-anchor="middle" font-size="8.5" id="discTitle"></text>
+              <text x="60" y="97" text-anchor="middle" font-size="4.7" letter-spacing="1.2" id="channel"></text>
+            </svg>
+          </div>
+        </div>
+        <span class="make">Pro-Ject <i>DEBUT</i></span>
+        <img class="arm" src="tonearm.svg" alt="">
+      </div>
+      <article aria-live="polite" aria-atomic="true">
+        <div class="kicker">
+          <svg viewBox="0 0 20 20"><path d="M2 8v5m4-9v12m4-15v18m4-14v10m4-8v6"/></svg>
+          На вертушке <span id="archived" hidden>Архив</span>
+        </div>
+        <h2 id="title"></h2>
+        <p id="artist"></p>
+        <dl>
+          <div><dt>Год</dt><dd id="year"></dd></div>
+          <div><dt>Лейбл</dt><dd id="label"></dd></div>
+          <div><dt>Издание</dt><dd id="edition"></dd></div>
+          <div><dt>Формат</dt><dd id="format"></dd></div>
+        </dl>
+        <div class="memo">
+          <h3>Зачем она у меня</h3>
+          <p id="note"></p>
+        </div>
+        <div id="history" hidden>
+          <a id="discogs" target="_blank" rel="noopener noreferrer"></a>
+          <p>Из архива Discogs. Наличие на полке ещё не проверено.</p>
+        </div>
+      </article>
+    </section>
+    <section class="rack" aria-labelledby="rackTitle">
+      <div class="bar">
+        <h2 id="rackTitle">На полке</h2>
+        <span id="count"></span>
+        <span id="position"></span>
+        <button id="prev" aria-label="Предыдущая пластинка"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+        <button id="next" aria-label="Следующая пластинка"><svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+      </div>
+      <div id="shelf" role="group" aria-label="Конверты пластинок"></div>
+      <div class="wood"></div>
+    </section>
+  </main>
+  <dialog aria-labelledby="aboutTitle">
+    <form method="dialog"><button aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button></form>
+    <h2 id="aboutTitle">О коллекции</h2>
+    <p>Это моя виниловая полка. В карточках я рассказываю, зачем оставил у себя то или иное издание. Обложки без фотографий заменены иллюстрациями.</p>
+    <p id="archiveInfo">Я давно не обновлял коллекцию в Discogs. Пометка «Архив» означает, что пластинка была в списке на 12 декабря 2026 года. Мне ещё предстоит сверить его с полкой.</p>
+    <p>Нажмите на конверт или листайте полку свайпом и клавишами ← →. Вертушка работает без звука.</p>
+  </dialog>
+</body>
+</html>

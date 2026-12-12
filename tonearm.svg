@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 440" width="600" height="440" fill="#0b0b0b">
+  <title>Тонарм с карбоновой трубкой и красной головкой звукоснимателя</title>
+  <defs>
+    <linearGradient id="alloy">
+      <stop stop-color="#454545"/>
+      <stop offset=".08" stop-color="#ababab"/>
+      <stop offset=".17" stop-color="#fafafa"/>
+      <stop offset=".28" stop-color="#adadad"/>
+      <stop offset=".54" stop-color="#696969"/>
+      <stop offset=".63" stop-color="#282828"/>
+      <stop offset=".88" stop-color="#181818"/>
+      <stop offset=".95" stop-color="#bdbdbd"/>
+      <stop offset="1" stop-color="#494949"/>
+    </linearGradient>
+    <linearGradient id="ebony">
+      <stop stop-color="#060606"/>
+      <stop offset=".025" stop-color="#454545"/>
+      <stop offset=".1" stop-color="#444"/>
+      <stop offset=".18" stop-color="#2a2a2a"/>
+      <stop offset=".48" stop-color="#141414"/>
+      <stop offset=".7" stop-color="#050505"/>
+      <stop offset=".86" stop-color="#0b0b0b"/>
+      <stop offset=".95" stop-color="#191919"/>
+      <stop offset="1" stop-color="#030303"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".42" y2="1">
+      <stop stop-color="#bbb"/>
+      <stop offset=".15" stop-color="#4f4f4f"/>
+      <stop offset=".56" stop-color="#1c1c1c"/>
+      <stop offset=".77" stop-color="#060606"/>
+      <stop offset="1" stop-color="#414141"/>
+    </linearGradient>
+    <radialGradient id="black" cx=".28" cy=".02" r=".92">
+      <stop stop-color="#454545"/>
+      <stop offset=".37" stop-color="#181818"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+    <linearGradient id="lacquer">
+      <stop stop-color="#090909"/>
+      <stop offset=".05" stop-color="#3b3b3b"/>
+      <stop offset=".18" stop-color="#242424"/>
+      <stop offset=".29" stop-color="#373737"/>
+      <stop offset=".345" stop-color="#656565"/>
+      <stop offset=".42" stop-color="#393939"/>
+      <stop offset=".58" stop-color="#202020"/>
+      <stop offset=".79" stop-color="#070707"/>
+      <stop offset=".92" stop-color="#161616"/>
+      <stop offset=".965" stop-color="#444"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="ruby">
+      <stop stop-color="#811109"/>
+      <stop offset=".15" stop-color="#ed3524"/>
+      <stop offset=".21" stop-color="#ff8573"/>
+      <stop offset=".29" stop-color="#f33c25"/>
+      <stop offset=".67" stop-color="#d11b0b"/>
+      <stop offset=".9" stop-color="#a10b01"/>
+      <stop offset="1" stop-color="#fa341b"/>
+    </linearGradient>
+    <pattern id="twill" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M-1 3L1 5 M-1-1L5 5 M3-1L5 1" stroke="#000" stroke-width="1.25"/>
+      <path d="M-1 5L5-1 M-1 1L1-1 M3 5L5 3" stroke="#aaa" stroke-width=".58" stroke-dasharray="2.8 2.85"/>
+    </pattern>
+    <filter id="shadow" x="-35%" y="-35%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4.25"/>
+    </filter>
+    <filter id="contact" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.6"/>
+    </filter>
+    <g id="bolt">
+      <circle r="3.3" fill="#030303" stroke="#454545" stroke-width=".5"/>
+      <circle r="2.42" fill="url(#alloy)"/>
+      <circle r="1.97" fill="url(#edge)"/>
+      <path d="M-1.96.87L1.86-.87" stroke="#000" stroke-width=".92"/>
+      <path d="M-1.51 1.16L1.82-.36" stroke="#d3d3d3" stroke-width=".42"/>
+    </g>
+    <g id="socket">
+      <circle r="4" stroke="#444" stroke-width=".6"/>
+      <circle r="3.25" fill="url(#edge)"/>
+      <path d="M-1.82 0L-.91-1.58H.91L1.82 0 .91 1.58H-.91Z" fill="#020202" stroke="#555" stroke-width=".48"/>
+    </g>
+    <!-- Fixed bearing housing, cueing lever and arm cradle -->
+    <g id="mount">
+      <circle cy="3" r="37"/>
+      <circle r="37" fill="url(#edge)" stroke="#090909"/>
+      <circle r="35.6" fill="url(#black)"/>
+      <circle r="32" fill="#050505" stroke="url(#edge)" stroke-width="1.1"/>
+      <circle r="29" fill="url(#black)" stroke="#373737"/>
+      <use xlink:href="#socket" transform="translate(-29 -16) scale(.8)"/>
+      <use xlink:href="#socket" transform="translate(30 -14) scale(.8)"/>
+      <use xlink:href="#socket" transform="translate(2 32) scale(.8)"/>
+      <path d="M9 29L28 10 38 29Q44 41 33 46L7 56Z" stroke="url(#edge)"/>
+      <circle cx="27" cy="36" r="11" fill="url(#edge)"/>
+      <circle cx="27" cy="36" r="9.5" fill="url(#black)"/>
+      <g transform="translate(27 36) rotate(-8)">
+        <rect x="-2.5" y="-3" width="5" height="60" rx="2.5" fill="url(#alloy)"/>
+        <rect x="-4" y="46" width="8" height="24" rx="4" fill="url(#ebony)" stroke="url(#edge)" stroke-width=".7"/>
+        <use xlink:href="#bolt"/>
+      </g>
+      <rect x="-6" y="36" width="14" height="64" rx="6" fill="url(#ebony)" stroke="#090909"/>
+      <path d="M-37 35Q-18 54 11 49" stroke="#050505" stroke-width="10" fill="none"/>
+      <path d="M-37 33Q-18 52 11 47" stroke="url(#edge)" stroke-width="7" fill="none"/>
+      <path d="M-37 33Q-18 52 11 47" stroke="#151515" stroke-width="5.6" fill="none"/>
+      <circle cy="97" r="12" stroke="url(#edge)" stroke-width="1.25" fill="url(#black)"/>
+      <rect x="-14" y="92" width="28" height="10" rx="2" fill="url(#edge)"/>
+      <rect x="-13" y="93" width="26" height="8" rx="2" fill="#080808"/>
+      <path d="M-10 91V103M10 91V103" stroke="#030303" stroke-width="6.8"/>
+      <path d="M-10 91V103M10 91V103" stroke="url(#edge)" stroke-width="5"/>
+      <use xlink:href="#bolt" transform="translate(0 97) scale(.75)"/>
+    </g>
+    <!-- Counterweight with a knurled tracking-force collar -->
+    <g id="counter">
+      <rect x="-9.5" y="-95" width="19" height="83" rx="2" fill="url(#ebony)" stroke="#030303"/>
+      <path d="M-8-92H8M-8-89H8M-8-86H8" stroke="#000"/>
+      <rect x="-26.5" y="-84" width="53" height="44" rx="3.5" fill="url(#ebony)" stroke="#070707"/>
+      <path d="M-26-80Q-26-83.6-22-83.6H22Q26-83.6 26-80" stroke="url(#alloy)" opacity=".72" fill="none"/>
+      <path d="M-26-79H26M-26-77H26M-26-52H26M-26-50H26" stroke="#030303" opacity=".8"/>
+      <path d="M-26-78H26M-26-51H26" stroke="url(#alloy)" opacity=".28"/>
+      <rect x="-25.5" y="-46" width="51" height="9" rx="1" fill="url(#ebony)" stroke="#020202"/>
+      <path d="M-25-41.5H25" stroke="#000" stroke-width="7.5" stroke-dasharray=".8 1.2" opacity=".76"/>
+      <rect x="-24.5" y="-36.5" width="49" height="8.5" rx="1" fill="url(#ebony)" stroke="#030303"/>
+      <path d="M-23-35H23" stroke="#ddd" stroke-width="2.5" stroke-dasharray=".5 1.8" opacity=".8"/>
+      <path d="M-22.8-36V-32M-11.3-36V-32M.2-36V-32M11.7-36V-32M23.2-36V-32" stroke="#ddd" stroke-width=".72"/>
+      <path d="M-12.5-29.5l.8-1v1 M-11-29.5h.3 M-9-31h-1v.8h1v.9h-1 M-.6-31h1v.8h-1v.9h1 M10-31h1v.8h-1v.9h1 M11.5-29.5h.3 M13.5-31h-1v.8h1v.9h-1" fill="none" stroke="#aaa" stroke-width=".42"/>
+      <path d="M0-27V-21" stroke="#ddd" stroke-width=".85"/>
+    </g>
+    <path id="shaft" d="M-8.5 0H8.5L5.5 236 4 242H-5.8Z"/>
+    <g id="gimbal">
+      <rect x="-25" y="-10" width="50" height="20" rx="4" fill="url(#ebony)" stroke="#020202"/>
+      <rect x="-11" y="-22" width="22" height="48" rx="4" fill="url(#ebony)" stroke="#020202"/>
+      <path d="M-10-19H10M-10 22H10" stroke="url(#alloy)" stroke-width=".8" opacity=".39"/>
+      <circle r="18" stroke="#030303" stroke-width="1.5" fill="url(#edge)"/>
+      <circle r="16.5" fill="url(#black)"/>
+      <circle r="12" fill="#0a0a0a" stroke="url(#edge)" stroke-width="1.5"/>
+      <circle r="9.5" fill="url(#edge)"/>
+      <circle r="8" fill="#131313" stroke="#000"/>
+      <use xlink:href="#socket" transform="scale(1.46)"/>
+      <use xlink:href="#bolt" x="-21"/>
+      <use xlink:href="#bolt" x="21"/>
+    </g>
+    <!-- Offset cartridge and finger lift -->
+    <g id="pickup" transform="translate(0 243) rotate(21)">
+      <path d="M-9 12H9L7.5 29 5 33H-5L-7.5 29Z" fill="url(#ruby)" stroke="#4d0906" stroke-width=".8"/>
+      <path d="M-7 27H7L5 32H-5Z" fill="#f5311c"/>
+      <path d="M-5 32H5" stroke="#ffa28c" stroke-width=".85"/>
+      <path d="M-10 1H10V19L6 26H-6L-10 19Z" fill="url(#ebony)" stroke="#020202"/>
+      <path d="M-10-5L-9-16 1-15 12 0V18L9 22H-9L-12 18V-1Z" stroke="#000"/>
+      <path d="M-10-5L-9-16 1-15 12 0V16L9 20H-9L-12 16V-1Z" fill="url(#black)" stroke="url(#edge)" stroke-width="1.3"/>
+      <path d="M11 5Q15 6 19 1L25-6Q27-8 29-6L31-4Q32-3 31-1L19 9Q16 12 11 12Z" stroke="#030303" stroke-width="1.6"/>
+      <path d="M10 4Q15 5 19 0L25-7Q27-9 29-7L31-5Q32-4 31-2L19 8Q16 11 10 11Z" fill="url(#black)" stroke="url(#edge)" stroke-width="1.1"/>
+      <path d="M19 .5L26-7" stroke="#aaa" stroke-width=".75"/>
+      <path d="M-5.8 3V14M5.8 3V14" stroke="#454545" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-5.8 3V14M5.8 3V14" stroke="#020202" stroke-width="6.7" stroke-linecap="round"/>
+      <use xlink:href="#bolt" transform="translate(-5.8 9) rotate(-31)"/>
+      <use xlink:href="#bolt" transform="translate(5.8 9) rotate(16)"/>
+      <path d="M-7.5 19.7H7.5" stroke="#5d5d5d" stroke-width=".68"/>
+    </g>
+    <g id="arm" transform="rotate(30.5)">
+      <use xlink:href="#counter"/>
+      <use xlink:href="#shaft" fill="url(#lacquer)" stroke="#060606" stroke-width=".8"/>
+      <use xlink:href="#shaft" fill="url(#twill)" opacity=".34"/>
+      <path d="M-7.7 25L-5.4 230" stroke="#dfdfdf" stroke-width=".48" opacity=".58"/>
+      <path d="M-3.1 25L-2.2 230" stroke="#cfcfcf" stroke-width=".68" opacity=".28"/>
+      <use xlink:href="#pickup"/>
+      <use xlink:href="#gimbal"/>
+    </g>
+  </defs>
+  <g transform="translate(508 110)">
+    <g filter="url(#shadow)" opacity=".85">
+      <use xlink:href="#mount" x="4" y="6"/>
+      <use xlink:href="#arm" x="9" y="10"/>
+    </g>
+    <g filter="url(#contact)" opacity=".75">
+      <use xlink:href="#mount" x="1" y="2"/>
+      <use xlink:href="#arm" x="3" y="4"/>
+    </g>
+    <use xlink:href="#mount"/>
+    <use xlink:href="#arm"/>
+  </g>
+</svg>

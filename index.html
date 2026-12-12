@@ -6,8 +6,8 @@
   <meta name="description" content="Личная коллекция винила. Выберите пластинку, рассмотрите обложку и прочитайте, почему она оказалась у меня на полке.">
   <title>Меломания — моя коллекция винила</title>
   <link rel="icon" href="vinyl.svg?v=shelves5">
-  <link rel="stylesheet" href="style.css?v=shelves12covers">
-  <script defer src="app.js?v=shelves12covers"></script>
+  <link rel="stylesheet" href="style.css?v=07072b76e2e3">
+  <script defer src="app.js?v=381e7eecaec7"></script>
 </head>
 <body>
   <header>
@@ -28,14 +28,18 @@
         <div class="record" aria-hidden="true">
           <div class="label">
             <svg viewBox="0 0 120 120">
-              <defs><path id="arc" d="M10 60a50 50 0 0 1 100 0"/></defs>
-              <text font-size="7.5" letter-spacing="2"><textPath href="#arc" startOffset="50%" text-anchor="middle" id="imprint"></textPath></text>
-              <g transform="translate(60 33)" fill="none" stroke="currentColor" stroke-width="1.4">
-                <ellipse rx="18" ry="6"/><ellipse rx="18" ry="6" transform="rotate(60)"/><ellipse rx="18" ry="6" transform="rotate(-60)"/>
+              <circle cx="60" cy="60" r="56" fill="none" stroke="#382a20" stroke-opacity=".52" stroke-width=".55"/>
+              <path fill="#c5391d" d="M56 2A58 58 0 0 0 56 118Z"/>
+              <path fill="#f3e6c6" d="M15 73l11-26h6L21 73zm10 0 11-26h6L31 73zm10 0 11-26h6L41 73z"/>
+              <circle cx="60" cy="60" r="11" fill="#ecdfc3" stroke="#48301e" stroke-opacity=".3" stroke-width=".6"/>
+              <g text-anchor="middle" font-weight="850" letter-spacing="-.26">
+                <text x="34" y="38" id="speed" font-size="7.5" fill="#f8eaca"/>
+                <text x="34" y="87" id="channel" font-size="6" fill="#f8eaca" letter-spacing=".6"/>
+                <g id="imprint"></g>
+                <path d="M68 40H109M68 80H109" fill="none" stroke="#211e18" stroke-width="1.25"/>
+                <text x="90" y="75" font-size="42" font-weight="900">A</text>
+                <g id="discTitle" fill="#9e2b14"></g>
               </g>
-              <text x="17" y="63" font-size="8">A</text><text x="92" y="63" font-size="7" id="speed"></text>
-              <text x="60" y="86" text-anchor="middle" font-size="8.5" id="discTitle"></text>
-              <text x="60" y="97" text-anchor="middle" font-size="4.7" letter-spacing="1.2" id="channel"></text>
             </svg>
           </div>
         </div>
@@ -45,6 +49,10 @@
         <img class="arm moving" src="tonearm.svg" alt="">
       </div>
       <section id="player" aria-label="Прослушивание" hidden>
+        <div id="sources" role="group" aria-label="Источник прослушивания" hidden>
+          <button type="button" id="itunesClip">Превью Apple</button>
+          <button type="button" id="bcPlayer">Bandcamp</button>
+        </div>
         <div id="notice" role="status"></div>
         <div id="transport" hidden>
           <button id="play" aria-label="Слушать фрагмент">

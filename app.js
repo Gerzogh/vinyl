@@ -46,6 +46,44 @@ function sleeve(record, i) {
   return button;
 }
 
+// Keep the type inside the exposed semicircle. The full credits stay on the card.
+function printLabel(record) {
+  function block(id, raw, top) {
+    const group = byId(id);
+    group.replaceChildren();
+    const text = raw.toUpperCase().trim();
+    const chars = Array.from(text);
+    const max = top ? [33, 41] : [41, 33];
+    function line(value, y, width, size) {
+      const t = document.createElementNS(group.namespaceURI, 'text');
+      t.setAttribute('x', '85');
+      t.setAttribute('y', y);
+      t.setAttribute('font-size', size);
+      t.textContent = value;
+      group.append(t);
+      if (t.getComputedTextLength() > width) {
+        t.setAttribute('textLength', width);
+        t.setAttribute('lengthAdjust','spacingAndGlyphs');
+      }
+    }
+    if (chars.length <= 8) return line(text, top ? 35 : 91, 39, 9.5);
+    const split = text.lastIndexOf(' ', top ? 8 : 10);
+    const n = split >= 3 ? split : (top ? 7 : 9);
+    const tail = text.slice(n).trim();
+    const limit = top ? 10 : 8;
+    let rest = tail;
+    if (tail.length > limit) {
+      const part = tail.slice(0,limit-1);
+      const end = tail.lastIndexOf(' ', limit-1);
+      rest = (end >= 4 ? tail.slice(0,end) : part.trimEnd())+'…';
+    }
+    line(text.slice(0,n),top ? 27 : 89,max[0],8.3);
+    line(rest, top ? 36 : 98,max[1],8.3);
+  }
+  block('imprint',record.artist.replace(/ \(\d+\)$/,''),true);
+  block('discTitle',record.title.replace(/ OST$/i,'').split(/ \(| — /)[0],false);
+}
+
 function display(records, source) {
   let index = 0;
   const total = records.length;
@@ -112,9 +150,10 @@ function display(records, source) {
     else byId('discogs').removeAttribute('href');
     byId('speed').textContent = record.format.match(/(45|33 ⅓) RPM/)?.[1] || '';
     byId('channel').textContent = record.format.match(/Stereo|Mono/i)?.[0].toUpperCase() || '';
-    byId('imprint').textContent = record.label.toUpperCase().slice(0, 20);
-    byId('discTitle').textContent = record.title.toUpperCase().slice(0, 16);
-    document.querySelector('.label').style.backgroundColor = current.style.getPropertyValue('--ink');
+    if (previous !== index) {
+      for (const spin of document.querySelector('.label svg').getAnimations()) spin.currentTime = 0;
+    }
+    printLabel(record);
     if (previous !== index || !jacket.childElementCount) {
       showPlayer(record);
       place(current, previous !== index);
@@ -195,6 +234,7 @@ function display(records, source) {
     if (Math.abs(dx) > 30) choose(index - Math.sign(dx));
   };
   choose(0);
+  document.fonts.ready.then(() => printLabel(records[index]));
 }
 
 async function load() {
@@ -271,7 +311,7 @@ function validExtras(r) {
       new Date(e.date).toISOString().slice(0,10) === e.date)) return false;
   return (r.listen == null || (!r.apple && !r.bandcamp && /^https:\/\/www\.youtube\.com\/playlist\?list=[a-zA-Z0-9_-]+$/.test(r.listen))) &&
     (r.apple == null || typeof r.apple === 'string' && /^(?:[a-z0-9-]|%[0-9a-fA-F]{2})+\/\d+(\?i=\d+)?$/.test(r.apple)) &&
-    (r.bandcamp == null || (!r.apple && typeof r.bandcamp === 'string' &&
+    (r.bandcamp == null || ((!r.apple || r.bandcampAlbum != null) && typeof r.bandcamp === 'string' &&
       /^https:\/\/[a-z0-9-]+\.bandcamp\.com\/(album|track)\/[a-z0-9-]+$/.test(r.bandcamp))) &&
     (r.bandcampAlbum == null || (r.bandcamp && Number.isSafeInteger(r.bandcampAlbum) && r.bandcampAlbum > 0)) &&
     (r.coverPage == null || /^https:\/\/klukvarock\.ru\/tproduct\/[a-z0-9-]+$/.test(r.coverPage)) &&
@@ -405,12 +445,16 @@ function cue(song) {
     byId('elapsed').textContent = time;
     seek.setAttribute('aria-valuetext',time);
   }
-  function state() {
+  function state(event) {
     if (clip !== audio) return;
     const active = !clip.paused && !clip.ended;
     player.classList.toggle('playing',active);
     player.classList.toggle('waiting',active && clip.readyState < 3);
-    document.body.classList.toggle('spinning',active && clip.readyState >= 3);
+    if (!active || event?.type === 'waiting' || event?.type === 'seeking') {
+      document.body.classList.remove('spinning');
+    } else if (event?.type === 'playing') {
+      document.body.classList.add('spinning');
+    }
     play.setAttribute('aria-label',active ? 'Пауза' : 'Слушать фрагмент');
   }
   function failed() {
@@ -420,7 +464,7 @@ function cue(song) {
     notice.textContent = 'Фрагмент недоступен. Повторите попытку или откройте Apple Music.';
   }
   clip.ontimeupdate = clip.ondurationchange = update;
-  clip.onplaying = clip.onplay = clip.onwaiting = clip.onpause = clip.onended = state;
+  clip.onplaying = clip.onplay = clip.onwaiting = clip.onseeking = clip.onpause = clip.onended = state;
   clip.onerror = failed;
   seek.oninput = () => { clip.currentTime = Number(seek.value); update(); };
   play.onclick = () => {
@@ -462,7 +506,7 @@ async function loadClips(path) {
   } finally { clearTimeout(timeout); }
 }
 
-function showPlayer(r) {
+function showPlayer(r, useBandcamp = !r.apple) {
   clearTimeout(playerTimer);
   lookup?.abort();
   lookup = null;
@@ -473,23 +517,33 @@ function showPlayer(r) {
   const embed = byId('embed');
   embed.replaceChildren();
   embed.hidden = true;
-  const url = r.apple ? apple + r.apple : r.bandcamp || r.listen;
+  const useApple = r.apple && !useBandcamp;
+  const dual = !!(r.apple && r.bandcampAlbum);
+  byId('sources').hidden = !dual;
+  for (const [id, bc] of [['itunesClip',false],['bcPlayer',true]]) {
+    const button = byId(id);
+    button.setAttribute('aria-pressed',String(useBandcamp === bc));
+    button.onclick = dual && useBandcamp !== bc ? () => showPlayer(r,bc) : null;
+  }
+  const url = useApple ? apple + r.apple : r.bandcamp || r.listen;
   link('externalPlayer', url);
   const kind = r.apple?.includes('?i=') || r.bandcamp?.includes('/track/') ? 'Трек' : /\bEP\b/.test(r.format) && !/3 × EP/.test(r.format) ? 'EP' : 'Альбом';
   const external = byId('externalPlayer');
-  external.textContent = r.listen ? 'Фрагменты · YouTube ↗' : kind + ' · ' + (r.apple ? 'Apple Music' : 'Bandcamp') + ' ↗';
+  const mediaKind = dual && /\bSingle\b/.test(r.format) ? 'Сингл' :
+    dual && r.apple.includes('-ep/') ? 'EP' : kind;
+  external.textContent = r.listen ? 'Фрагменты · YouTube ↗' : mediaKind + ' · ' + (useApple ? 'Apple Music' : 'Bandcamp') + ' ↗';
   byId('noRecording').hidden = !!url;
   player.hidden = !byId('widgets').checked || !(r.apple || r.bandcampAlbum);
   if (player.hidden) return;
   notice.textContent = 'Загружаю превью…';
   playerTimer = setTimeout(() => {
-    if (r.apple) return loadClips(r.apple);
+    if (useApple) return loadClips(r.apple);
     const frame = document.createElement('iframe');
     frame.title = 'Bandcamp — ' + r.title;
     frame.referrerPolicy = 'no-referrer';
     frame.src = 'https://bandcamp.com/EmbeddedPlayer/album=' + r.bandcampAlbum +
       '/size=small/bgcol=333333/linkcol=ff855b/transparent=true/';
-    notice.textContent = '';
+    notice.textContent = dual ? 'В режиме Bandcamp пластинка неподвижна.' : '';
     embed.hidden = false;
     embed.append(frame);
   }, 360);

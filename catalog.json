@@ -267,6 +267,7 @@
     "url": "https://www.discogs.com/release/13369068",
     "historical": false,
     "bandcamp": "https://ouzobazooka.bandcamp.com/album/transporter",
+    "apple": "transporter/1443992410",
     "bandcampAlbum": 1451135164,
     "artwork": {
       "file": "https://images.squarespace-cdn.com/content/v1/5b60d40b5417fcb433b1d083/1552923914280-3REOFLLDIEPV3E0UOGML/Ouzo-Bazooka-Transporter-Front-Red-Cover-1500x1500-72dpi.jpg",
@@ -357,6 +358,7 @@
     "url": "https://www.discogs.com/release/25347178",
     "historical": false,
     "bandcamp": "https://nangrecords.bandcamp.com/album/tramplin",
+    "apple": "tramplin/6769022477",
     "bandcampAlbum": 632039648,
     "artwork": {
       "source": "https://nangrecords.bandcamp.com/album/tramplin",
@@ -376,6 +378,7 @@
     "url": "https://www.discogs.com/release/35438623",
     "historical": false,
     "bandcamp": "https://kimburan.bandcamp.com/album/mama-2",
+    "apple": "mama/1808626580",
     "bandcampAlbum": 671879490,
     "artwork": {
       "source": "https://kimburan.bandcamp.com/album/mama-2",
@@ -446,6 +449,7 @@
     "url": "https://www.discogs.com/release/15652229",
     "historical": false,
     "bandcamp": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
+    "apple": "connected-invisible-man-single/1466459894",
     "bandcampAlbum": 3062616181,
     "artwork": {
       "file": "https://f4.bcbits.com/img/a3388725208_10.jpg",
@@ -664,6 +668,7 @@
     "url": "https://www.discogs.com/release/37033128",
     "historical": false,
     "bandcamp": "https://dancewiththedead.bandcamp.com/album/malombra",
+    "apple": "malombra/1881452371",
     "bandcampAlbum": 4091758885,
     "artwork": {
       "source": "https://dancewiththedead.bandcamp.com/album/malombra",
@@ -683,6 +688,7 @@
     "historical": false,
     "edition": "10th Anniversary · Remixed / Remastered",
     "bandcamp": "https://dancewiththedead.bandcamp.com/album/out-of-body-2023-remastered-edition",
+    "apple": "out-of-body-2023-remastered-edition/1715819027",
     "bandcampAlbum": 414137074,
     "artwork": {
       "source": "https://dancewiththedead.bandcamp.com/album/out-of-body-2023-remastered-edition",
@@ -845,6 +851,7 @@
     "historical": false,
     "barcode": "602557606744",
     "bandcamp": "https://carpenterbrut.bandcamp.com/album/trilogy",
+    "apple": "trilogy/1440894748",
     "bandcampAlbum": 2411281348,
     "artwork": {
       "source": "https://carpenterbrut.bandcamp.com/album/trilogy",
@@ -863,6 +870,7 @@
     "url": "https://www.discogs.com/release/35338078",
     "historical": false,
     "bandcamp": "https://perturbator.bandcamp.com/album/age-of-aquarius",
+    "apple": "age-of-aquarius/1815927528",
     "bandcampAlbum": 370397934,
     "artwork": {
       "source": "https://perturbator.bandcamp.com/album/age-of-aquarius",
@@ -899,6 +907,7 @@
     "url": "https://www.discogs.com/release/32372739",
     "historical": false,
     "bandcamp": "https://dancewiththedead.bandcamp.com/album/dark-matter",
+    "apple": "dark-matter-ep/1768699996",
     "bandcampAlbum": 1945703322,
     "artwork": {
       "source": "https://dancewiththedead.bandcamp.com/album/dark-matter",
@@ -1059,6 +1068,7 @@
     "url": "https://www.discogs.com/release/36633523",
     "historical": false,
     "bandcamp": "https://carpenterbrut.bandcamp.com/album/leather-temple",
+    "apple": "leather-temple/1857651780",
     "bandcampAlbum": 1870514007,
     "artwork": {
       "source": "https://carpenterbrut.bandcamp.com/album/leather-temple",
@@ -1132,6 +1142,7 @@
     "edition": "10th Anniversary",
     "barcode": "732623497584",
     "bandcamp": "https://celldweller.bandcamp.com/album/end-of-an-empire",
+    "apple": "end-of-an-empire/1524002112",
     "bandcampAlbum": 1935507752,
     "artwork": {
       "file": "https://www.fixtmusic.com/wp-content/uploads/2025/11/Celldweller-EOAE-CoverArt.-2048x2048.jpg",
@@ -1149,6 +1160,7 @@
     "format": "2 × 12″ · Black LP",
     "barcode": "9787798444254",
     "bandcamp": "https://tremblemix.bandcamp.com/album/tremble-mix",
+    "apple": "tremble-mix/1757549517",
     "bandcampAlbum": 359303521,
     "artwork": {
       "source": "https://tremblemix.bandcamp.com/album/tremble-mix",
@@ -1166,6 +1178,7 @@
     "format": "Vinyl",
     "barcode": "9787883346104",
     "bandcamp": "https://maxananyev.bandcamp.com/album/first-impression",
+    "apple": "first-impression/1632435581",
     "bandcampAlbum": 1485146663,
     "photo": "photos/First-Impression-vinyl-front.png"
   },
@@ -1179,6 +1192,7 @@
     "url": "https://www.discogs.com/release/24526967",
     "historical": false,
     "bandcamp": "https://kingdude.bandcamp.com/album/death",
+    "apple": "death/1645564711",
     "bandcampAlbum": 1481713827,
     "artwork": {
       "file": "https://f4.bcbits.com/img/a2988605351_10.jpg",
@@ -2104,6 +2118,7 @@
     "url": "https://www.discogs.com/release/11240087",
     "historical": false,
     "bandcamp": "https://teenagersfl.bandcamp.com/album/young-gods",
+    "apple": "young-gods-ep/1870693523",
     "bandcampAlbum": 3803310634,
     "artwork": {
       "source": "https://teenagersfl.bandcamp.com/album/young-gods",

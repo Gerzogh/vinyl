@@ -42,9 +42,9 @@ h3{font:600 30px/1.1 Caveat,cursive;color:var(--accent);transform:rotate(-2deg);
 body:before,.deck:before,.label:before,.sleeve:after{content:'';position:absolute;inset:0;pointer-events:none}
 body:before,.deck:before,.label:before{background:url(art/grain.webp);opacity:.052;border-radius:inherit}
 body:before{position:fixed;z-index:-1;opacity:.024}
-.label:before{opacity:.13}
-.label{inset:33.3%;color:#fff3d4;box-shadow:0 0 1px 1px #0008,inset 0 1px 4px #0003;background-image:linear-gradient(120deg,#fff1,transparent 55%,#0001)}
-.label svg{width:100%;fill:currentColor;font:700 1em Golos,sans-serif}
+.label:before{opacity:.095;z-index:1;mix-blend-mode:multiply}.label:after{z-index:2}
+.label{inset:33.3%;color:#211d19;background-color:#ecdfc3;box-shadow:0 0 1px 1px #0008,inset 0 1px 4px #0003;background-image:linear-gradient(120deg,#fff1,transparent 55%,#0001)}
+.label svg{display:block;width:100%;fill:currentColor;font:700 1em Golos,sans-serif}
 .label:after{inset:46.5%;background:linear-gradient(120deg,#575451,#fff 46%,#aaa 51%,#433e39);box-shadow:0 1px 1px 1px #000b,2px 4px 4px #1005}
 .rack{margin:clamp(38px,5.95vh,80px) 0 32px}
 .bar{gap:10px}
@@ -308,6 +308,9 @@ dd{font-weight:600}
 .provider small{font-size:10px;color:#c5bfb3}
 #embed iframe{border:0;width:100%;height:42px}
 #embed{background:#333}
+#sources{display:flex;gap:14px;align-items:center;margin:0 0 10px}
+#sources button{font:600 14px Golos,sans-serif;color:#d0cbc3;padding:7px 0;border-bottom:2px solid transparent}
+#sources button[aria-pressed=true]{color:#ffae7a;border-color:currentColor}
 .label svg{animation:rotate-label 1.8s linear infinite paused}
 .spinning .label svg{animation-play-state:running}
 @keyframes rotate-label{to{transform:rotate(360deg)}}

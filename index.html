@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Личная коллекция винила. Выберите пластинку, рассмотрите обложку и прочитайте, почему она оказалась у меня на полке.">
   <title>Меломания — моя коллекция винила</title>
   <link rel="icon" href="vinyl.svg">
   <link rel="stylesheet" href="style.css">
@@ -23,8 +24,8 @@
   <p id="status" role="status">Загружаю полку…</p>
   <main hidden>
     <section class="stage" aria-label="На вертушке">
-      <div class="deck" aria-hidden="true">
-        <div class="record">
+      <div class="deck">
+        <div class="record" aria-hidden="true">
           <div class="label">
             <svg viewBox="0 0 120 120">
               <defs><path id="arc" d="M10 60a50 50 0 0 1 100 0"/></defs>
@@ -39,7 +40,9 @@
           </div>
         </div>
         <span class="make">Pro-Ject <i>DEBUT</i></span>
-        <img class="arm" src="tonearm.svg" alt="">
+        <img class="arm mount" src="mount.svg" alt="">
+        <button id="jacket" aria-label="Рассмотреть обложку" aria-haspopup="dialog"></button>
+        <img class="arm moving" src="tonearm.svg" alt="">
       </div>
       <article aria-live="polite" aria-atomic="true">
         <div class="kicker">
@@ -48,6 +51,7 @@
         </div>
         <h2 id="title"></h2>
         <p id="artist"></p>
+        <div id="facts">
         <dl>
           <div><dt>Год</dt><dd id="year"></dd></div>
           <div><dt>Лейбл</dt><dd id="label"></dd></div>
@@ -62,26 +66,71 @@
           <a id="discogs" target="_blank" rel="noopener noreferrer"></a>
           <p>Из архива Discogs. Наличие на полке ещё не проверено.</p>
         </div>
+        </div>
+        <div class="tools">
+          <a id="externalPlayer" target="_blank" rel="noopener noreferrer" hidden></a>
+          <button id="details" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24"><path d="M2 5v14m4-14v14m3-14v14m5-14v14m3-14v14m5-14v14"/></svg>
+            Об издании
+          </button>
+        </div>
       </article>
+      <section id="player" aria-label="Прослушивание" hidden>
+        <div id="embed"></div>
+      </section>
     </section>
     <section class="rack" aria-labelledby="rackTitle">
       <div class="bar">
         <h2 id="rackTitle">На полке</h2>
         <span id="count"></span>
         <span id="position"></span>
+        <button id="mode" aria-label="Показать обложки" title="Показать обложки"><svg viewBox="0 0 24 24"><path d="M3 4v16h4V4zM10 4v16h4V4zM17 5l3 15"/></svg></button>
         <button id="prev" aria-label="Предыдущая пластинка"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
         <button id="next" aria-label="Следующая пластинка"><svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
       </div>
-      <div id="shelf" role="group" aria-label="Конверты пластинок"></div>
+      <div id="shelf" class="spines" role="group" aria-label="Конверты пластинок"></div>
       <div class="wood"></div>
     </section>
+    <footer><time id="lastSync"></time></footer>
   </main>
-  <dialog aria-labelledby="aboutTitle">
+  <dialog id="zoom" aria-label="Обложка">
+    <button autofocus aria-label="Закрыть">✕</button>
+    <img id="largeCover" alt="">
+    <p id="coverCaption"></p>
+  </dialog>
+  <dialog id="editionSheet" class="sheet" aria-labelledby="pressTitle">
+    <form method="dialog"><button aria-label="Закрыть" autofocus>✕</button></form>
+    <p class="kicker">Об издании</p>
+    <h2 id="pressTitle"></h2>
+    <p id="pressInfo"></p>
+    <a id="sourceCredit" target="_blank" rel="noopener noreferrer" hidden>Data provided by Discogs.</a>
+    <div class="coverRow">
+      <div id="coverPreview" aria-hidden="true"></div>
+      <div>
+        <h4 id="photoCaption"></h4>
+        <a id="coverSource" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+    <section>
+      <h4>Штрихкод</h4>
+      <div id="barcode"></div>
+      <a id="barcodeSource" target="_blank" rel="noopener noreferrer">MusicBrainz ↗</a>
+    </section>
+    <section>
+      <h4>Оценочная стоимость</h4>
+      <p id="estimate"></p>
+      <a id="sales" target="_blank" rel="noopener noreferrer">Статистика продаж на Discogs ↗</a>
+    </section>
+  </dialog>
+  <dialog id="aboutDialog" aria-labelledby="aboutTitle">
     <form method="dialog"><button aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button></form>
     <h2 id="aboutTitle">О коллекции</h2>
-    <p>Это моя виниловая полка. В карточках я рассказываю, зачем оставил у себя то или иное издание. Обложки без фотографий заменены иллюстрациями.</p>
-    <p id="archiveInfo">Я давно не обновлял коллекцию в Discogs. Пометка «Архив» означает, что пластинка была в списке на 12 декабря 2026 года. Мне ещё предстоит сверить его с полкой.</p>
-    <p>Нажмите на конверт или листайте полку свайпом и клавишами ← →. Вертушка работает без звука.</p>
+    <p>Это моя виниловая полка. В карточках я рассказываю, зачем оставил у себя то или иное издание. Нажмите на конверт у вертушки, чтобы рассмотреть его. В «Об издании» указано, совпадает ли обложка с выпуском или относится к альбому в целом.</p>
+    <p id="archiveInfo">Пометка «Архив» означает, что издание есть в моём списке Discogs или было там раньше. Я ещё сверяю список с полкой.</p>
+    <p>Выберите корешок или конверт. Листайте полку свайпом и клавишами ← →. Пробел на выбранном корешке переводит фокус к плееру. Чтобы начать прослушивание, нажмите ▶ в самом плеере. При смене пластинки плеер закрывается.</p>
+    <p>Часть обложек загружается с внешних сайтов. Плеер выбранного релиза связывается с Apple Music или Bandcamp. Сторонние сервисы получают обычные данные запроса браузера. Прямые ссылки остаются доступны при выключенном плеере.</p>
+    <p class="credit" lang="en">This application uses Discogs’ API but is not affiliated with, sponsored or endorsed by Discogs. ‘Discogs’ is a trademark of Zink Media, LLC.</p>
+    <p><label><input id="widgets" type="checkbox" checked> Загружать внешние плееры</label></p>
   </dialog>
 </body>
 </html>

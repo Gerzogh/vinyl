@@ -1,6 +1,6 @@
 const byId = id => document.getElementById(id);
 const shelf = byId('shelf');
-const dialog = document.querySelector('dialog');
+const dialog = byId('aboutDialog');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const colors = ['#d83a23', '#28567d', '#db4820', '#315d52', '#624d8b', '#a35413', '#99576d', '#636834', '#624e65', '#ae4324'];
 const pad = n => String(n).padStart(2, '0');
@@ -18,11 +18,13 @@ function sleeve(record, i) {
   if (record.title.length > 12) button.querySelector('.art').classList.add('compact');
   button.querySelector('strong').textContent = record.title;
   button.querySelector('small').textContent = record.artist;
-  if (record.photo) {
+  if (record.photo || record.artwork) {
     const photo = new Image();
     photo.alt = '';
+    photo.referrerPolicy = 'no-referrer';
+    photo.loading = 'lazy';
     photo.onerror = () => photo.remove();
-    photo.src = record.photo;
+    photo.src = record.photo || record.artwork.file;
     button.append(photo);
   }
   if (record.historical) {
@@ -31,10 +33,20 @@ function sleeve(record, i) {
     tag.textContent = 'Архив';
     button.append(tag);
   }
+  const spine = document.createElement('span');
+  spine.className = 'spine';
+  const artist = document.createElement('b');
+  const title = document.createElement('span');
+  artist.textContent = record.artist.replace(/ \(\d+\)$/, '');
+  title.textContent = record.title;
+  spine.append(artist, title);
+  button.style.setProperty('--ink', record.artwork?.tint || colors[i % colors.length]);
+  button.title = button.getAttribute('aria-label');
+  button.append(spine);
   return button;
 }
 
-function display(records) {
+function display(records, source) {
   let index = 0;
   const total = records.length;
   const archived = records.filter(record => record.historical).length;
@@ -42,14 +54,14 @@ function display(records) {
   byId('archiveInfo').hidden = !archived;
   const buttons = records.map(sleeve);
   shelf.append(...buttons);
-  byId('status').hidden = true;
+  byId('status').hidden = !source;
   document.querySelector('main').hidden = false;
 
   function reveal(animate) {
     const current = buttons[index];
     if (total === 1) return;
     const step = buttons[1].getBoundingClientRect().left - buttons[0].getBoundingClientRect().left;
-    const visible = Math.floor(shelf.clientWidth / step);
+    const visible = Math.floor((shelf.clientWidth - 2 * buttons[0].offsetLeft) / step);
     const left = visible < 3
       ? current.offsetLeft - (shelf.clientWidth - current.offsetWidth) / 2
       : (index - Math.floor(visible / 2)) * step;
@@ -75,42 +87,83 @@ function display(records) {
     byId('year').parentElement.hidden = !record.year;
     const archived = !!record.historical;
     byId('archived').hidden = !archived;
-    byId('history').hidden = !archived;
-    document.querySelector('.memo').hidden = archived || !record.note;
+    byId('history').hidden = !record.url && !record.synthetic;
+    document.querySelector('.memo').hidden = !record.note;
     byId('edition').parentElement.hidden = !record.edition;
     const card = document.querySelector('article');
-    card.classList.toggle('archive', archived);
+    card.classList.toggle('archive', !!record.releaseId);
     card.classList.toggle('long', record.title.length > 23);
-    byId('discogs').textContent = archived ? 'Discogs № ' + record.releaseId + ' ↗' : '';
-    if (archived) byId('discogs').href = record.url;
+    const demo = source === 'demo' && record.synthetic;
+    byId('discogs').hidden = !!demo;
+    byId('discogs').textContent = record.url ? 'Data provided by Discogs. № ' + record.releaseId + ' ↗' : '';
+    byId('history').querySelector('p').hidden = !archived;
+    byId('history').querySelector('p').textContent = demo ? 'Тестовая запись, не из коллекции.' :
+      'По данным Discogs. Наличие на полке ещё не проверено.';
+    if (record.url && !demo) byId('discogs').href = record.url;
     else byId('discogs').removeAttribute('href');
     byId('speed').textContent = record.format.match(/(45|33 ⅓) RPM/)?.[1] || '';
     byId('channel').textContent = record.format.match(/Stereo|Mono/i)?.[0].toUpperCase() || '';
     byId('imprint').textContent = record.label.toUpperCase().slice(0, 20);
     byId('discTitle').textContent = record.title.toUpperCase().slice(0, 16);
-    document.querySelector('.label').style.backgroundColor = colors[index % colors.length];
-    if (!reduced.matches && previous !== index) {
-      const disc = document.querySelector('.record');
-      disc.getAnimations().forEach(animation => animation.cancel());
-      const from = current.getBoundingClientRect();
-      const to = disc.getBoundingClientRect();
-      const x = Math.max(0, Math.min(innerWidth, from.left + from.width / 2));
-      const dx = x - to.left - to.width / 2;
-      const dy = from.top + from.height / 2 - to.top - to.height / 2;
-      disc.animate([
-        {transform: `translate(${dx}px,${dy}px) scale(.38) rotate(-50deg)`, opacity: .1},
-        {transform: 'none', opacity: 1}
-      ], {duration: 480, easing: 'cubic-bezier(.2,.7,.25,1)'});
+    document.querySelector('.label').style.backgroundColor = current.style.getPropertyValue('--ink');
+    if (previous !== index || !jacket.childElementCount) {
+      showPlayer(record);
+      place(current, previous !== index);
     }
   }
 
+  byId('mode').onclick = () => {
+    const spines = shelf.classList.toggle('spines');
+    const name = spines ? 'Показать обложки' : 'Показать корешки';
+    byId('mode').title = name;
+    byId('mode').setAttribute('aria-label', name);
+    reveal(false);
+  };
+  const widgets = byId('widgets');
+  if (source) widgets.checked = false;
+  else try { widgets.checked = localStorage.getItem('players') !== 'off'; } catch {}
+  widgets.onchange = () => {
+    if (!source) try { localStorage.setItem('players', widgets.checked ? 'on' : 'off'); } catch {}
+    showPlayer(records[index]);
+  };
+  jacket.onclick = () => {
+    const img = jacket.querySelector('img');
+    if (!img) return;
+    const large = byId('largeCover');
+    large.src = img.src;
+    large.alt = records[index].artist + ' — ' + records[index].title;
+    byId('coverCaption').textContent = caption(records[index]);
+    byId('zoom').showModal();
+  };
+  byId('zoom').onclick = () => byId('zoom').close();
+  byId('details').onclick = () => details(records[index], buttons[index]);
+  shelf.addEventListener('keydown', event => {
+    if (event.code === 'Space' && !event.repeat && event.target === buttons[index]) {
+      event.preventDefault();
+      const target = byId('embed').firstElementChild || byId('externalPlayer');
+      if (!target.hidden) {
+        target.scrollIntoView({block:'nearest'});
+        target.focus();
+      }
+    }
+  });
+  shelf.addEventListener('wheel', event => {
+    if (event.ctrlKey || Math.abs(event.deltaX) <= Math.abs(event.deltaY)) return;
+    if ((index === 0 && event.deltaX < 0) || (index === total - 1 && event.deltaX > 0)) return;
+    event.preventDefault();
+    if (event.timeStamp - lastWheel > 105) {
+      choose(index + Math.sign(event.deltaX));
+      lastWheel = event.timeStamp;
+    }
+  }, {passive:false});
+  let lastWheel = -Infinity;
   buttons.forEach((button, i) => button.onclick = () => choose(i));
   for (const id of ['next', 'prev', 'shuffle']) byId(id).disabled = total === 1;
   byId('next').onclick = () => choose(index + 1);
   byId('prev').onclick = () => choose(index - 1);
   byId('shuffle').onclick = () => choose(index + 1 + Math.floor(Math.random() * (total - 1)));
   document.addEventListener('keydown', event => {
-    if (dialog.open || event.altKey || event.metaKey || event.ctrlKey) return;
+    if (document.querySelector('dialog[open]') || event.altKey || event.metaKey || event.ctrlKey) return;
     const keys = {ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: total - 1};
     if (!Object.hasOwn(keys, event.key)) return;
     if (['Home', 'End'].includes(event.key) && !shelf.contains(event.target)) return;
@@ -141,19 +194,215 @@ async function load() {
       ['artist','title','label','format'].every(key => typeof r?.[key] === 'string') &&
       (r.year == null || Number.isInteger(r.year)) &&
       (r.historical == null || typeof r.historical === 'boolean') &&
-      (r.historical === true
+      (r.note == null || typeof r.note === 'string') &&
+      (r.historical === true || r.releaseId != null
         ? Number.isSafeInteger(r.releaseId) && r.releaseId > 0 && r.url === 'https://www.discogs.com/release/' + r.releaseId
         : typeof r.edition === 'string' && typeof r.note === 'string') &&
-      (r.photo == null || (typeof r.photo === 'string' && !/^[a-z]+:|^[/\\]/i.test(r.photo) && new URL(r.photo, location.href).origin === location.origin))
+      validExtras(r)
     )) throw Error('Некорректная запись');
     if (!records.length) {
       byId('status').textContent = 'На полке пока нет пластинок.';
       return;
     }
-    display(records);
+    const source = response.headers.get('X-Preview-Source');
+    if (source) {
+      document.body.dataset.source = source;
+      const expires = Date.now() + Number(response.headers.get('X-Preview-Lifetime')) * 1000;
+      const expire = () => {
+        if (Date.now() >= expires) location.reload();
+      };
+      setTimeout(expire, expires - Date.now() + 10);
+      window.addEventListener('pageshow', expire);
+      document.addEventListener('visibilitychange', expire);
+      byId('status').classList.add('preview');
+      byId('status').textContent = source === 'demo' ? 'Пробный импорт · тестовые данные' :
+        'Локальная сверка Discogs · без сохранения';
+    }
+    display(records, source);
+    if (!source) {
+      fetch('./sync.json', {cache:'no-store'}).then(res => res.json()).then(({checkedAt}) => {
+        const date = new Date(checkedAt);
+        if (!Number.isFinite(date.getTime())) return;
+        const stamp = byId('lastSync');
+        stamp.dateTime = checkedAt;
+        stamp.textContent = 'Сверка с Discogs · ' + date.toLocaleString('ru-RU', {
+          timeZone:'Europe/Moscow', day:'numeric', month:'long', year:'numeric',
+          hour:'2-digit', minute:'2-digit'
+        }) + ' МСК';
+      }).catch(() => {});
+    }
+
   } catch (error) {
     byId('status').textContent = 'Не удалось открыть полку. Проверьте catalog.json и запуск через HTTP.';
     console.error(error);
   }
 }
+
+const jacket = byId('jacket');
+const disc = document.querySelector('.record');
+const arm = document.querySelector('.moving');
+const apple = 'https://music.apple.com/us/album/';
+const player = byId('player');
+
+function validExtras(r) {
+  if (r.url != null && !(Number.isSafeInteger(r.releaseId) && r.releaseId > 0 &&
+      r.url === 'https://www.discogs.com/release/' + r.releaseId)) return false;
+  const art = r.artwork;
+  if (art && (!/^covers\/\d+\.(jpg|png|webp)$/.test(art.file) &&
+      !/^https:\/\/(is1-ssl\.mzstatic\.com|coverartarchive\.org|f4\.bcbits\.com|images\.eil\.com|cdn11\.bigcommerce\.com)\//.test(art.file) ||
+      !['release','album'].includes(art.scope) || !/^#[a-f0-9]{6}$/i.test(art.tint) ||
+      !/^https:\/\/(music\.apple\.com|musicbrainz\.org|[a-z0-9-]+\.bandcamp\.com|eil\.com|bulltraxrecords\.com)\//.test(art.source))) return false;
+  const e = r.estimate;
+  if (e != null && !(e.amount > 0 && Number.isFinite(e.amount) &&
+      ['USD','RUB','EUR','GBP','JPY','CAD'].includes(e.currency) &&
+      /^\d{4}-\d{2}-\d{2}$/.test(e.date) && Date.parse(e.date) <= Date.now() &&
+      new Date(e.date).toISOString().slice(0,10) === e.date)) return false;
+  return (r.apple == null || typeof r.apple === 'string' && /^[a-z0-9-]+\/\d+(\?i=\d+)?$/.test(r.apple)) &&
+    (r.bandcamp == null || (!r.apple && typeof r.bandcamp === 'string' &&
+      /^https:\/\/[a-z0-9-]+\.bandcamp\.com\/(album|track)\/[a-z0-9-]+$/.test(r.bandcamp))) &&
+    (r.bandcampAlbum == null || (r.bandcamp && Number.isSafeInteger(r.bandcampAlbum) && r.bandcampAlbum > 0)) &&
+    (r.coverPage == null || /^https:\/\/klukvarock\.ru\/tproduct\/[a-z0-9-]+$/.test(r.coverPage)) &&
+    (r.photo == null || r.photo === 'atomic-heart.jpg' || typeof r.photo === 'string' && /^photos\/[\w-]+\.(webp|jpe?g|png)$/i.test(r.photo)) &&
+    (r.barcode == null || validCode(r.barcode)) &&
+    (r.musicbrainz == null || /^[\da-f]{8}(-[\da-f]{4}){3}-[\da-f]{12}$/.test(r.musicbrainz));
+}
+
+function validCode(value) {
+  return typeof value === 'string' && /^\d{12,13}$/.test(value) &&
+    [...value].reverse().reduce((sum, n, i) => sum + Number(n) * (i % 2 ? 3 : 1), 0) % 10 === 0;
+}
+
+// A UPC-A is the EAN-13 pattern with a leading zero. Preserve the printed digits.
+function drawCode(value) {
+  const box = byId('barcode');
+  box.textContent = value ? '' : 'Штрихкод пока не подтверждён.';
+  if (!value) return;
+  const n = value.padStart(13, '0');
+  const left = ['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011'];
+  const right = left.map(s => s.replace(/[01]/g, b => b === '0' ? '1' : '0'));
+  const parity = ['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL'][n[0]];
+  const first = [...n.slice(1,7)].map((d,i) => parity[i] === 'L' ? left[d] : [...right[d]].reverse().join(''));
+  const bits = '101' + first.join('') + '01010' + [...n.slice(7)].map(d => right[d]).join('') + '101';
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns,'svg');
+  svg.setAttribute('viewBox','0 0 119 26');
+  svg.setAttribute('preserveAspectRatio','none');
+  svg.setAttribute('aria-hidden','true');
+  const bars = document.createElementNS(ns,'path');
+  bars.setAttribute('d',[...bits].map((bit,i) => bit === '1' ? 'M'+(12+i)+' 1h1v24h-1z' : '').join(''));
+  svg.append(bars);
+  const number = document.createElement('code');
+  number.textContent = value;
+  box.append(svg,number);
+}
+
+function caption(record) {
+  if (record.photo) return 'Обложка издания';
+  return record.artwork.scope === 'release' ? 'Обложка издания' : 'Обложка альбома · оформление винила может отличаться';
+}
+
+function showCover(target, current) {
+  target.replaceChildren(current.querySelector('.art').cloneNode(true));
+  const img = current.querySelector('img');
+  if (target === jacket) jacket.disabled = !img;
+  if (img) {
+    const copy = img.cloneNode();
+    copy.loading = 'eager';
+    copy.onerror = () => {
+      if (!copy.isConnected) return;
+      copy.remove();
+      if (target === jacket) jacket.disabled = true;
+      if (target.id === 'coverPreview') byId('photoCaption').textContent = 'Иллюстрация к альбому';
+    };
+    target.append(copy);
+  }
+}
+
+function link(id, url) {
+  const node = byId(id);
+  node.hidden = !url;
+  if (url) node.href = url;
+  else node.removeAttribute('href');
+}
+
+function details(r, current) {
+  byId('pressTitle').textContent = r.title;
+  link('sourceCredit', !r.synthetic && r.url);
+  byId('pressInfo').textContent = [r.artist, r.label, r.edition, r.year, r.format].filter(Boolean).join(' · ');
+  showCover(byId('coverPreview'),current);
+  byId('photoCaption').textContent = current.querySelector('img') ? caption(r) : 'Иллюстрация к альбому';
+  const source = !r.photo && r.artwork?.source;
+  link('coverSource',!r.synthetic && (r.coverPage || source || r.url));
+  byId('coverSource').textContent = r.coverPage ? 'Обложка у Klukva Records ↗' : source ? 'Источник обложки ↗' : 'Обложка на Discogs ↗';
+  drawCode(r.barcode);
+  link('barcodeSource',r.musicbrainz && 'https://musicbrainz.org/release/' + r.musicbrainz);
+  const est = r.estimate;
+  byId('estimate').textContent = est
+    ? new Intl.NumberFormat('ru-RU',{style:'currency',currency:est.currency,currencyDisplay:'code'}).format(est.amount)
+      + ' · ' + est.date.split('-').reverse().join('.') + ' · Личная оценка владельца. Пластинка не продаётся.'
+    : 'Владелец пока не оценил это издание.';
+  link('sales', !r.synthetic && r.url);
+  byId('editionSheet').showModal();
+  byId('editionSheet').scrollTop = 0;
+}
+
+let playerTimer;
+function showPlayer(r) {
+  clearTimeout(playerTimer);
+  const embed = byId('embed');
+  embed.replaceChildren();
+  const url = r.apple ? apple + r.apple : r.bandcamp;
+  const service = r.apple ? 'Apple Music' : 'Bandcamp';
+  link('externalPlayer', url);
+  byId('externalPlayer').textContent = service + ' ↗';
+  player.hidden = !byId('widgets').checked || !(r.apple || r.bandcampAlbum);
+  if (player.hidden) return;
+  player.className = r.bandcampAlbum ? 'compact' : r.apple.includes('?i=') ? 'track' : 'album';
+  // Быстрый перебор не должен загружать плеер для каждого корешка.
+  playerTimer = setTimeout(() => {
+    const frame = document.createElement('iframe');
+    frame.title = service + ' — ' + r.title;
+    frame.allow = 'encrypted-media';
+    frame.referrerPolicy = 'no-referrer';
+    frame.loading = 'lazy';
+    frame.src = r.apple ? 'https://embed.music.apple.com/us/album/' + r.apple
+      : 'https://bandcamp.com/EmbeddedPlayer/album=' + r.bandcampAlbum
+        + '/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/';
+    embed.append(frame);
+  }, 420);
+}
+
+function place(current, animate) {
+  for (const element of [jacket, disc, arm]) element.getAnimations().forEach(a => a.cancel());
+  showCover(jacket,current);
+  document.body.style.setProperty('--tint', current.style.getPropertyValue('--ink'));
+  if (!animate || reduced.matches) return;
+  const source = current.getBoundingClientRect();
+  const cover = jacket.getBoundingClientRect();
+  const platter = disc.getBoundingClientRect();
+  const x = Math.max(0,Math.min(innerWidth,source.left + source.width/2));
+  const y = source.top + source.height/2;
+  const dx = x - cover.left - cover.width/2;
+  const dy = y - cover.top - cover.height/2;
+  const travel = (x,y,k,deg) => 'translate('+x+'px,'+y+'px) rotate('+deg+'deg) scale('+k+')';
+  const timing = {duration:640,easing:'cubic-bezier(.24,.62,.27,1)'};
+  jacket.animate([
+    {transform:travel(dx,dy,source.width/cover.width,1),opacity:.65},
+    {transform:travel(dx*.45,dy*.28,1.08,-10),opacity:1,offset:.46},
+    {transform:'none'}
+  ],timing);
+  const tx = x - platter.left - platter.width/2;
+  const ty = y - platter.top - platter.height/2;
+  disc.animate([
+    {transform:travel(tx,ty,Math.min(source.height/platter.width,.6),-58),opacity:.1},
+    {transform:travel(tx*.68,ty*.45,.67,-36),opacity:1,offset:.35},
+    {transform:travel(-4,-6,1.02,-4),offset:.85},
+    {transform:'none'}
+  ],timing);
+  arm.animate([{transform:'rotate(0deg)'},{transform:'rotate(-27deg)',offset:.28},
+    {transform:'rotate(-27deg)',offset:.72},{transform:'rotate(0deg)'}],{duration:710,easing:'ease-in-out'});
+}
+reduced.addEventListener('change', () => {
+  if (reduced.matches) for (const element of [jacket,disc,arm]) element.getAnimations().forEach(a => a.cancel());
+});
 load();

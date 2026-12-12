@@ -6,8 +6,10 @@
     "label": "Klukva Records",
     "edition": "Обычное",
     "format": "2LP",
-    "photo": null,
-    "note": "Чаще всего слушаю этот саундтрек за работой, а обычное издание выбрал из-за обложки."
+    "photo": "atomic-heart.jpg",
+    "note": "Чаще всего слушаю этот саундтрек за работой, а обычное издание выбрал из-за обложки.",
+    "coverPage": "https://klukvarock.ru/tproduct/728276862-704388030642-atomic-heart-original-soundtrack-2lp-reg",
+    "apple": "grass-by-the-home-geoffrey-day-remix/1674527610?i=1674527612"
   },
   {
     "artist": "Slash (3)",
@@ -17,7 +19,16 @@
     "format": "2 x Vinyl, LP, Album, Stereo",
     "releaseId": 30703639,
     "url": "https://www.discogs.com/release/30703639",
-    "historical": true
+    "historical": true,
+    "barcode": "840381600082",
+    "musicbrainz": "8f082c26-dff9-413a-8262-b48199c3e49a",
+    "apple": "orgy-of-the-damned/1728227005",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3e/e7/f4/3ee7f437-cb08-bdaa-7354-3b11cf298e22/8721056592319.png/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/orgy-of-the-damned/1728227005",
+      "tint": "#5c2035"
+    }
   },
   {
     "artist": "Electric Callboy",
@@ -27,7 +38,14 @@
     "format": "Vinyl, LP, Album, Limited Edition, Reissue Blue [Transp. Light]-Lilac Marbled, 180g, Tour Edition",
     "releaseId": 26527880,
     "url": "https://www.discogs.com/release/26527880",
-    "historical": true
+    "historical": true,
+    "apple": "tekkno/1618490079",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/aa/73/54aa7397-eb41-ce2a-a62c-d500f0afb7a8/196589066640.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/tekkno/1618490079",
+      "tint": "#8b8d85"
+    }
   },
   {
     "artist": "Pain (3)",
@@ -37,7 +55,14 @@
     "format": "Vinyl, LP, Album, Limited Edition Yellow Green Transparent / Black Marbled",
     "releaseId": 30658891,
     "url": "https://www.discogs.com/release/30658891",
-    "historical": true
+    "historical": true,
+    "apple": "i-am/1729512915",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/6e/16/f06e163f-8ad6-f24c-a444-bb3d151b2f20/cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/i-am/1729512915",
+      "tint": "#877664"
+    }
   },
   {
     "artist": "Kavinsky",
@@ -47,7 +72,14 @@
     "format": "Vinyl, 12\", 33 ⅓ RPM, EP",
     "releaseId": 11247130,
     "url": "https://www.discogs.com/release/11247130",
-    "historical": true
+    "historical": true,
+    "apple": "nightcall/1442447952",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c1/2d/fe/c12dfe8f-cdf6-e179-d69a-8ec35f760266/00602537248681.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/nightcall/1442447952",
+      "tint": "#032849"
+    }
   },
   {
     "artist": "Various",
@@ -57,7 +89,16 @@
     "format": "2 x Vinyl, LP, Compilation",
     "releaseId": 14160919,
     "url": "https://www.discogs.com/release/14160919",
-    "historical": true
+    "historical": true,
+    "barcode": "190759811016",
+    "musicbrainz": "f6680d9b-77a2-434b-9532-2b24081e2a50",
+    "apple": "clear/1533732258?i=1533732263",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/f6680d9b-77a2-434b-9532-2b24081e2a50/29479913231-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/f6680d9b-77a2-434b-9532-2b24081e2a50/cover-art",
+      "tint": "#6f7069"
+    }
   },
   {
     "artist": "Royal Blood (6)",
@@ -67,7 +108,14 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 28146511,
     "url": "https://www.discogs.com/release/28146511",
-    "historical": true
+    "historical": true,
+    "apple": "back-to-the-water-below/1687698518",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/29/f2/4029f210-d671-28cd-bc0a-e8a47d81fa8b/5054197688119.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/back-to-the-water-below/1687698518",
+      "tint": "#775035"
+    }
   },
   {
     "artist": "Beast In Black",
@@ -77,7 +125,14 @@
     "format": "2 x Vinyl, LP, Album",
     "releaseId": 20767972,
     "url": "https://www.discogs.com/release/20767972",
-    "historical": true
+    "historical": true,
+    "apple": "dark-connection/1580370124",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/0e/f1/530ef1aa-a25b-69d0-8a7c-99219739e745/cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/dark-connection/1580370124",
+      "tint": "#229be9"
+    }
   },
   {
     "artist": "Rolling Stones",
@@ -87,7 +142,16 @@
     "format": "Vinyl, LP, Album, Stereo Clear Diamond, Gatefold",
     "releaseId": 28524538,
     "url": "https://www.discogs.com/release/28524538",
-    "historical": true
+    "historical": true,
+    "barcode": "602455464606",
+    "musicbrainz": "94892ae4-9209-4e1d-bcbe-87c5d48c7921",
+    "apple": "hackney-diamonds/1712485327",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/f9/ea/55f9eaf6-b5a6-4a45-c8e5-c1d8eaa23621/23UMGIM99574.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/hackney-diamonds/1712485327",
+      "tint": "#9e232b"
+    }
   },
   {
     "artist": "A.S.M.Z.",
@@ -97,7 +161,16 @@
     "format": "Vinyl, LP, Album, Reissue",
     "releaseId": 19758481,
     "url": "https://www.discogs.com/release/19758481",
-    "historical": true
+    "historical": true,
+    "barcode": "666561000912",
+    "musicbrainz": "47ce2152-3815-468f-ad2d-2aa2dae284f7",
+    "apple": "he-has-left-us-alone-but-shafts-of-light-sometimes/479688113",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/e9/d7/20e9d77f-4ee9-5567-148f-7bc5af4e62a3/mzi.brwjculz.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/he-has-left-us-alone-but-shafts-of-light-sometimes/479688113",
+      "tint": "#9a1d27"
+    }
   },
   {
     "artist": "Franz Ferdinand",
@@ -107,7 +180,14 @@
     "format": "Vinyl, LP, Album, Reissue 180 Gram",
     "releaseId": 5953541,
     "url": "https://www.discogs.com/release/5953541",
-    "historical": true
+    "historical": true,
+    "apple": "franz-ferdinand/315843479",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/83/c6/54/83c6541f-3b90-b46a-b46a-17bf8fd9af16/5034202113645.png/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/franz-ferdinand/315843479",
+      "tint": "#9e8a64"
+    }
   },
   {
     "artist": "The Hillbilly Moon Explosion",
@@ -117,7 +197,14 @@
     "format": "Vinyl, LP, Album, Stereo 150g",
     "releaseId": 8893183,
     "url": "https://www.discogs.com/release/8893183",
-    "historical": true
+    "historical": true,
+    "apple": "with-monsters-and-gods/1082692721",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/a5/5c/fea55cc2-d3aa-899d-7177-92f6e3fb6373/cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/with-monsters-and-gods/1082692721",
+      "tint": "#928b7f"
+    }
   },
   {
     "artist": "King Dude",
@@ -127,7 +214,15 @@
     "format": "Vinyl, LP, Album, Limited Edition, Stereo White, 180g",
     "releaseId": 24526967,
     "url": "https://www.discogs.com/release/24526967",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://kingdude.bandcamp.com/album/death",
+    "bandcampAlbum": 1481713827,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a2988605351_10.jpg",
+      "scope": "album",
+      "source": "https://kingdude.bandcamp.com/album/death",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Zeal & Ardor",
@@ -137,7 +232,16 @@
     "format": "2 x Vinyl, 12\", 45 RPM, Album, Deluxe Edition, Stereo 180g",
     "releaseId": 22114627,
     "url": "https://www.discogs.com/release/22114627",
-    "historical": true
+    "historical": true,
+    "barcode": "190296780820",
+    "musicbrainz": "201fbfd5-a409-4505-84ac-d1c80a596600",
+    "apple": "zeal-ardor/1566166376",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/52/00/bf5200ae-b3b4-d95e-10c9-ceeff21be1db/190296726446.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/zeal-ardor/1566166376",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Diablo Swing Orchestra",
@@ -147,7 +251,14 @@
     "format": "2 x Vinyl, LP",
     "releaseId": 22451248,
     "url": "https://www.discogs.com/release/22451248",
-    "historical": true
+    "historical": true,
+    "apple": "swagger-stroll-down-the-rabbit-hole/1659201023",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/23/df/34/23df34b7-586e-3407-61ae-c3a0f2956dd1/5400863107109_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/swagger-stroll-down-the-rabbit-hole/1659201023",
+      "tint": "#172252"
+    }
   },
   {
     "artist": "Various",
@@ -157,7 +268,14 @@
     "format": "2 x Vinyl, LP, Compilation, Stereo",
     "releaseId": 15969349,
     "url": "https://www.discogs.com/release/15969349",
-    "historical": true
+    "historical": true,
+    "apple": "blue-note-re-imagined/1517262368",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/73/e3/e873e355-4b97-5019-4180-7f9ffa6cce9a/20UMGIM34503.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/blue-note-re-imagined/1517262368",
+      "tint": "#8f8a88"
+    }
   },
   {
     "artist": "Various",
@@ -167,7 +285,14 @@
     "format": "Vinyl, LP Red + Vinyl, LP Blue + All Media, Compilation",
     "releaseId": 21045730,
     "url": "https://www.discogs.com/release/21045730",
-    "historical": true
+    "historical": true,
+    "apple": "last-night-in-soho-original-motion-picture-soundtrack/1587737487",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/80/67/da80675b-dc98-4707-70d3-0719b23cfd09/478.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/last-night-in-soho-original-motion-picture-soundtrack/1587737487",
+      "tint": "#851b28"
+    }
   },
   {
     "artist": "Alice Cooper (2)",
@@ -177,7 +302,14 @@
     "format": "2 x Vinyl, 12\", 45 RPM, Album, Stereo Orange With Black Marble, 180g + DVD + All Media, Limited Edition",
     "releaseId": 28081822,
     "url": "https://www.discogs.com/release/28081822",
-    "historical": true
+    "historical": true,
+    "apple": "road/1690248019",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/49/22/2f/49222f6a-307c-83ed-ac35-7ca7ea97bb1b/4029759186182.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/road/1690248019",
+      "tint": "#184943"
+    }
   },
   {
     "artist": "Ghost (32)",
@@ -187,7 +319,14 @@
     "format": "Vinyl, LP, Album, Reissue",
     "releaseId": 26219288,
     "url": "https://www.discogs.com/release/26219288",
-    "historical": true
+    "historical": true,
+    "apple": "meliora/1440952111",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/70/4f/40704fd7-c415-01f1-ffd5-4cb29cdaeb6b/14CMGIM01871.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/meliora/1440952111",
+      "tint": "#482d20"
+    }
   },
   {
     "artist": "Blind Guardian",
@@ -197,7 +336,16 @@
     "format": "2 x Vinyl, LP, Album, Stereo",
     "releaseId": 24414557,
     "url": "https://www.discogs.com/release/24414557",
-    "historical": true
+    "historical": true,
+    "barcode": "727361575519",
+    "musicbrainz": "256e7c7a-a4d5-4c3a-b9fd-3c028eacdbd0",
+    "apple": "the-god-machine/1619936894",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/256e7c7a-a4d5-4c3a-b9fd-3c028eacdbd0/37106972775-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/256e7c7a-a4d5-4c3a-b9fd-3c028eacdbd0/cover-art",
+      "tint": "#8e5e59"
+    }
   },
   {
     "artist": "Beast In Black",
@@ -207,7 +355,14 @@
     "format": "2 x Vinyl, LP, Album, Limited Edition Splatter, Orange Clear w/ White",
     "releaseId": 17424136,
     "url": "https://www.discogs.com/release/17424136",
-    "historical": true
+    "historical": true,
+    "apple": "from-hell-with-love/1445209162",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/b5/d8/60b5d8c4-a7ce-3aa6-174b-0d73243731f4/cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/from-hell-with-love/1445209162",
+      "tint": "#b0874b"
+    }
   },
   {
     "artist": "Queens Of The Stone Age",
@@ -217,7 +372,14 @@
     "format": "2 x Vinyl, LP, Album, Limited Edition Green",
     "releaseId": 27377106,
     "url": "https://www.discogs.com/release/27377106",
-    "historical": true
+    "historical": true,
+    "apple": "in-times-new-roman/1676853411",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3e/4f/c2/3e4fc24f-af10-4e63-0c2f-9c70dde347ea/191401194778.png/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/in-times-new-roman/1676853411",
+      "tint": "#0c0e00"
+    }
   },
   {
     "artist": "Ghost (32)",
@@ -227,7 +389,14 @@
     "format": "Vinyl, 12\", 33 ⅓ RPM, EP, Limited Edition Silver",
     "releaseId": 27103839,
     "url": "https://www.discogs.com/release/27103839",
-    "historical": true
+    "historical": true,
+    "apple": "phantomime-ep/1678578058",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/dc/89/8fdc8942-f57a-9510-1601-69395873b660/22CRGIM34463.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/phantomime-ep/1678578058",
+      "tint": "#50372c"
+    }
   },
   {
     "artist": "Metallica",
@@ -237,7 +406,14 @@
     "format": "2 x Vinyl, LP, Album, Limited Edition, Stereo Red And Black Marbled",
     "releaseId": 26746895,
     "url": "https://www.discogs.com/release/26746895",
-    "historical": true
+    "historical": true,
+    "apple": "72-seasons/1655432387",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/50/56/f75056b7-d390-d215-51c5-3695dc6fe468/810083961095.png/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/72-seasons/1655432387",
+      "tint": "#9e9e01"
+    }
   },
   {
     "artist": "Iggy Pop",
@@ -247,7 +423,14 @@
     "format": "Vinyl, LP, Album, Stereo",
     "releaseId": 25204711,
     "url": "https://www.discogs.com/release/25204711",
-    "historical": true
+    "historical": true,
+    "apple": "every-loser/1653381058",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6d/9d/70/6d9d70c9-9ff3-167c-615a-13684c14a2e0/075679726544.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/every-loser/1653381058",
+      "tint": "#8f8b85"
+    }
   },
   {
     "artist": "Perturbator",
@@ -257,7 +440,14 @@
     "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Repress 180g",
     "releaseId": 20949847,
     "url": "https://www.discogs.com/release/20949847",
-    "historical": true
+    "historical": true,
+    "apple": "night-driving-avenger-ep/829751606",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/9c/a8/a6/9ca8a638-9ed8-6f15-a65f-dcb7baae49b1/859712163844_cover.tif/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/night-driving-avenger-ep/829751606",
+      "tint": "#556ca5"
+    }
   },
   {
     "artist": "Perturbator",
@@ -267,7 +457,16 @@
     "format": "2 x Vinyl, LP, Album, Repress",
     "releaseId": 19028329,
     "url": "https://www.discogs.com/release/19028329",
-    "historical": true
+    "historical": true,
+    "barcode": "764072823706",
+    "musicbrainz": "02510bd2-0bf3-4314-8e49-d929a7e86a5b",
+    "apple": "the-uncanny-valley/1093276294",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/d1/5b/b2d15bd9-6ade-7b4d-6426-2fa0e194a71a/764072823713_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-uncanny-valley/1093276294",
+      "tint": "#8c8b8c"
+    }
   },
   {
     "artist": "Perturbator",
@@ -277,7 +476,16 @@
     "format": "2 x Vinyl, LP, 45 RPM, Album",
     "releaseId": 19297471,
     "url": "https://www.discogs.com/release/19297471",
-    "historical": true
+    "historical": true,
+    "barcode": "0764072824918",
+    "musicbrainz": "08846141-ce08-4ad2-91e8-c8c422b17b1f",
+    "apple": "lustful-sacraments/6773785790",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/08846141-ce08-4ad2-91e8-c8c422b17b1f/41987106534-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/08846141-ce08-4ad2-91e8-c8c422b17b1f/cover-art",
+      "tint": "#ce6113"
+    }
   },
   {
     "artist": "Red Hot Chili Peppers",
@@ -287,7 +495,14 @@
     "format": "2 x Vinyl, LP, Album, Deluxe Edition, Limited Edition Gatefold",
     "releaseId": 24825920,
     "url": "https://www.discogs.com/release/24825920",
-    "historical": true
+    "historical": true,
+    "apple": "return-of-the-dream-canteen/1640116126",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/87/05/688705e6-ff03-16f6-2509-defaeea662be/093624875611.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/return-of-the-dream-canteen/1640116126",
+      "tint": "#5d70b3"
+    }
   },
   {
     "artist": "Perturbator",
@@ -297,7 +512,14 @@
     "format": "2 x Vinyl, LP, Album, Limited Edition, Repress",
     "releaseId": 11088541,
     "url": "https://www.discogs.com/release/11088541",
-    "historical": true
+    "historical": true,
+    "apple": "terror-404/968856969",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/2e/9b/6e/2e9b6e1f-8b13-5277-5ffc-d290ef4c719c/859714236089_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/terror-404/968856969",
+      "tint": "#434d72"
+    }
   },
   {
     "artist": "Perturbator",
@@ -307,7 +529,14 @@
     "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Remastered, Repress",
     "releaseId": 19452835,
     "url": "https://www.discogs.com/release/19452835",
-    "historical": true
+    "historical": true,
+    "apple": "nocturne-city-ep/829741000",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/13/15/ac/1315ac8e-0733-09f5-b922-4a654d7d63e6/859712165640_cover.tif/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/nocturne-city-ep/829741000",
+      "tint": "#5c454a"
+    }
   },
   {
     "artist": "Perturbator",
@@ -317,7 +546,14 @@
     "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Repress",
     "releaseId": 19331104,
     "url": "https://www.discogs.com/release/19331104",
-    "historical": true
+    "historical": true,
+    "apple": "sexualizer-ep/829738971",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/af/e1/ce/afe1ce65-820b-e6bf-5175-34ed76b85d64/859712163943_cover.tif/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/sexualizer-ep/829738971",
+      "tint": "#cb123e"
+    }
   },
   {
     "artist": "Muse",
@@ -327,7 +563,14 @@
     "format": "Vinyl, LP, Album Red Opaque",
     "releaseId": 24314135,
     "url": "https://www.discogs.com/release/24314135",
-    "historical": true
+    "historical": true,
+    "apple": "will-of-the-people/1613405576",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/36/c5/5c36c547-c6fb-5716-d192-c664cd20954f/190296182945.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/will-of-the-people/1613405576",
+      "tint": "#d65426"
+    }
   },
   {
     "artist": "The Doors",
@@ -337,7 +580,14 @@
     "format": "Vinyl, LP, Album, Reissue, Remastered, Stereo Translucent Green",
     "releaseId": 23663993,
     "url": "https://www.discogs.com/release/23663993",
-    "historical": true
+    "historical": true,
+    "apple": "the-doors/1622368510",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-doors/1622368510",
+      "tint": "#6d592f"
+    }
   },
   {
     "artist": "Seatbelts",
@@ -347,7 +597,16 @@
     "format": "Vinyl, LP Purple Translucent Marbled + Vinyl, LP Red/Gold Translucent Marbled + All Media, Limited Edition, Stereo",
     "releaseId": 16328898,
     "url": "https://www.discogs.com/release/16328898",
-    "historical": true
+    "historical": true,
+    "barcode": "194397876819",
+    "musicbrainz": "6edfd41d-ae4f-40a1-8022-aac1e25f25f7",
+    "apple": "cowboy-bebop-original-motion-picture-soundtrack/1521453383",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/bb/df/5abbdf28-bf0e-0530-e5f8-0f0ca3150e0a/195081633657.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/cowboy-bebop-original-motion-picture-soundtrack/1521453383",
+      "tint": "#ad1f18"
+    }
   },
   {
     "artist": "Red Hot Chili Peppers",
@@ -357,7 +616,14 @@
     "format": "2 x Vinyl, LP, Album Optimal Media Pressing",
     "releaseId": 22727252,
     "url": "https://www.discogs.com/release/22727252",
-    "historical": true
+    "historical": true,
+    "apple": "unlimited-love/1608013512",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/f5/6b/6af56b1d-1cc8-68e8-a428-5caccf20e69a/093624880639.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/unlimited-love/1608013512",
+      "tint": "#8c281f"
+    }
   },
   {
     "artist": "Boris (3) / Merzbow",
@@ -367,7 +633,16 @@
     "format": "2 x Vinyl, LP, Album, Stereo Magenta Neon",
     "releaseId": 16419159,
     "url": "https://www.discogs.com/release/16419159",
-    "historical": true
+    "historical": true,
+    "barcode": "781676747115",
+    "musicbrainz": "d8b8e2e2-f726-4c92-bbf4-602965e9ec62",
+    "apple": "2r0i2p0/1531539922",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/d8b8e2e2-f726-4c92-bbf4-602965e9ec62/28204333480-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/d8b8e2e2-f726-4c92-bbf4-602965e9ec62/cover-art",
+      "tint": "#b80341"
+    }
   },
   {
     "artist": "Black Rebel Motorcycle Club",
@@ -377,7 +652,14 @@
     "format": "2 x Vinyl, LP, Album, Limited Edition, Reissue, Stereo Clear w/ Black Splatter",
     "releaseId": 21445423,
     "url": "https://www.discogs.com/release/21445423",
-    "historical": true
+    "historical": true,
+    "apple": "beat-the-devils-tattoo/1766309339",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/33/7f/4a337f3c-b406-5a5f-124d-e0bea102f02a/0601091058651.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/beat-the-devils-tattoo/1766309339",
+      "tint": "#918b82"
+    }
   },
   {
     "artist": "BRMC",
@@ -387,7 +669,14 @@
     "format": "2 x Vinyl, LP, Album, Reissue, Stereo Red",
     "releaseId": 21100495,
     "url": "https://www.discogs.com/release/21100495",
-    "historical": true
+    "historical": true,
+    "apple": "baby-81/252436550",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/fa/44/ecfa44e6-26d3-5010-4247-e4816a50d320/mzi.zovxlgpm.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/baby-81/252436550",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Ghost (32)",
@@ -397,7 +686,16 @@
     "format": "Vinyl, 7\", 45 RPM, Single, Limited Edition Orange [Halloween Kills Orange]",
     "releaseId": 21822865,
     "url": "https://www.discogs.com/release/21822865",
-    "historical": true
+    "historical": true,
+    "barcode": "888072266636",
+    "musicbrainz": "51309254-735f-411e-9c5e-b901e211265a",
+    "apple": "hunters-moon-single/1586076161",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/af/94/39/af943982-95b4-80fa-2db9-804c5c8e7126/21CRGIM27702.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/hunters-moon-single/1586076161",
+      "tint": "#851111"
+    }
   },
   {
     "artist": "Ghost (32)",
@@ -407,7 +705,16 @@
     "format": "Vinyl, LP, Album, Limited Edition Gold [Metallic Gold]",
     "releaseId": 22207570,
     "url": "https://www.discogs.com/release/22207570",
-    "historical": true
+    "historical": true,
+    "barcode": "888072407237",
+    "musicbrainz": "1118a55a-8ca9-4f94-9d2b-3929857d95e3",
+    "apple": "impera/1603122391",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/1118a55a-8ca9-4f94-9d2b-3929857d95e3/32900558768-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/1118a55a-8ca9-4f94-9d2b-3929857d95e3/cover-art",
+      "tint": "#6b594b"
+    }
   },
   {
     "artist": "Alexey Omelchuk",
@@ -417,7 +724,14 @@
     "format": "Vinyl, LP, Album, Limited Edition, Picture Disc",
     "releaseId": 6150666,
     "url": "https://www.discogs.com/release/6150666",
-    "historical": true
+    "historical": true,
+    "apple": "exodus-feat-alexey-omelchuk/1469220386?i=1469220441",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/995a6f1f-88f1-4ca4-9093-fc3d2aa2d7af/25068541601-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/995a6f1f-88f1-4ca4-9093-fc3d2aa2d7af/cover-art",
+      "tint": "#7f858c"
+    }
   },
   {
     "artist": "Akira Yamaoka / Arkadiusz Reikowski",
@@ -427,7 +741,14 @@
     "format": "2 x Vinyl, LP, Limited Edition Brown and Oxblood",
     "releaseId": 21272860,
     "url": "https://www.discogs.com/release/21272860",
-    "historical": true
+    "historical": true,
+    "apple": "the-medium-original-game-soundtrack/1746308052",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/b9/78/76b97813-cc96-c825-8999-c7bf738fa9aa/3616552673899.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-medium-original-game-soundtrack/1746308052",
+      "tint": "#6c5b4b"
+    }
   },
   {
     "artist": "Billy Talent",
@@ -437,7 +758,14 @@
     "format": "Box Set, Deluxe Edition, Limited Edition + Vinyl, LP, Album White",
     "releaseId": 21819700,
     "url": "https://www.discogs.com/release/21819700",
-    "historical": true
+    "historical": true,
+    "apple": "crisis-of-faith/1669849712",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/1e/be/211ebecc-bb59-4348-0690-2139d0b24e25/5400863127169_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/crisis-of-faith/1669849712",
+      "tint": "#709d73"
+    }
   },
   {
     "artist": "Konami Digital Entertainment",
@@ -447,7 +775,16 @@
     "format": "Vinyl, LP White/Gray Splatter w/Black Blob, 180 Gram + Vinyl, LP White/Silver Tri, 180 Gram + All Media, Album, Limited Edition, Reissue, Remastered",
     "releaseId": 20752507,
     "url": "https://www.discogs.com/release/20752507",
-    "historical": true
+    "historical": true,
+    "barcode": "810041486752",
+    "musicbrainz": "e66aaad9-d122-4169-8aab-fda5152bb49f",
+    "apple": "silent-hill-4-the-room-original-soundtrack/528471384",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/e66aaad9-d122-4169-8aab-fda5152bb49f/31958400550-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/e66aaad9-d122-4169-8aab-fda5152bb49f/cover-art",
+      "tint": "#c98321"
+    }
   },
   {
     "artist": "Konami Digital Entertainment",
@@ -457,7 +794,16 @@
     "format": "Vinyl, LP Clear w/ Red + Vinyl, LP Black w/ Red + All Media, Remastered, Repress 180 Gram",
     "releaseId": 20954890,
     "url": "https://www.discogs.com/release/20954890",
-    "historical": true
+    "historical": true,
+    "barcode": "810041486738",
+    "musicbrainz": "0874c1ca-18e8-4812-9923-76b89f5532b4",
+    "apple": "silent-hill-3-original-game-soundtrack/163511973",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/0874c1ca-18e8-4812-9923-76b89f5532b4/43131536436-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/0874c1ca-18e8-4812-9923-76b89f5532b4/cover-art",
+      "tint": "#c36331"
+    }
   },
   {
     "artist": "Blues Pills",
@@ -467,7 +813,16 @@
     "format": "2 x Vinyl, LP, Album",
     "releaseId": 5911812,
     "url": "https://www.discogs.com/release/5911812",
-    "historical": true
+    "historical": true,
+    "barcode": "727361319113",
+    "musicbrainz": "841cc194-afc6-4a4d-bf24-4a61ede48595",
+    "apple": "blues-pills/1458644116",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/22/93/b1/2293b171-eecb-b957-5ac0-3d29a5c12794/cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/blues-pills/1458644116",
+      "tint": "#b87e65"
+    }
   },
   {
     "artist": "The Saboteurs",
@@ -477,7 +832,14 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 14763084,
     "url": "https://www.discogs.com/release/14763084",
-    "historical": true
+    "historical": true,
+    "apple": "help-us-stranger/1823158759",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/75/7c/9d757c8a-951c-2852-01d9-ceabe916ad84/196872932683.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/help-us-stranger/1823158759",
+      "tint": "#1c8f3a"
+    }
   },
   {
     "artist": "Kenji Kawai",
@@ -487,7 +849,16 @@
     "format": "Vinyl, LP, Album, Reissue",
     "releaseId": 10522015,
     "url": "https://www.discogs.com/release/10522015",
-    "historical": true
+    "historical": true,
+    "barcode": "7640153366719",
+    "musicbrainz": "3de6e4cc-edf0-41a6-8488-8fa732a0ee5f",
+    "apple": "ghost-in-the-shell-koukaku-kidoutai-original-soundtrack/910532068",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/3de6e4cc-edf0-41a6-8488-8fa732a0ee5f/26680584652-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/3de6e4cc-edf0-41a6-8488-8fa732a0ee5f/cover-art",
+      "tint": "#7d544f"
+    }
   },
   {
     "artist": "Iron Maiden",
@@ -497,7 +868,16 @@
     "format": "2 x Vinyl, LP, Album, Limited Edition, Picture Disc",
     "releaseId": 515799,
     "url": "https://www.discogs.com/release/515799",
-    "historical": true
+    "historical": true,
+    "barcode": "094633643710",
+    "musicbrainz": "2d470571-73c2-45c0-964d-fa15836873f6",
+    "apple": "death-on-the-road/1713865141",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/2d470571-73c2-45c0-964d-fa15836873f6/21650943289-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/2d470571-73c2-45c0-964d-fa15836873f6/cover-art",
+      "tint": "#81432e"
+    }
   },
   {
     "artist": "Various",
@@ -507,7 +887,14 @@
     "format": "2 x Vinyl, LP, Compilation, Limited Edition Black Marbled [Black Marble]",
     "releaseId": 19717348,
     "url": "https://www.discogs.com/release/19717348",
-    "historical": true
+    "historical": true,
+    "apple": "dark-nights-death-metal-soundtrack/1564187546",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/d1/7e/7bd17ef1-46de-b454-46c6-719927f8b987/21CRGIM27655.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/dark-nights-death-metal-soundtrack/1564187546",
+      "tint": "#aa8c3f"
+    }
   },
   {
     "artist": "Joe Bonamassa",
@@ -517,7 +904,16 @@
     "format": "2 x Vinyl, LP, Album, Stereo 180g",
     "releaseId": 8299560,
     "url": "https://www.discogs.com/release/8299560",
-    "historical": true
+    "historical": true,
+    "barcode": "819873012702",
+    "musicbrainz": "743d2475-bee6-4118-8ea8-aa5a78c07a72",
+    "apple": "blues-of-desperation/1076032488",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/743d2475-bee6-4118-8ea8-aa5a78c07a72/13250129013-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/743d2475-bee6-4118-8ea8-aa5a78c07a72/cover-art",
+      "tint": "#8b8a91"
+    }
   },
   {
     "artist": "The Electric Swing Circus",
@@ -527,7 +923,15 @@
     "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition",
     "releaseId": 8567513,
     "url": "https://www.discogs.com/release/8567513",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://electricswingcircus.bandcamp.com/album/empires-e-p-swingamajig-edition",
+    "bandcampAlbum": 3828630346,
+    "artwork": {
+      "file": "https://coverartarchive.org/release/222c3ced-69ad-4447-8fa6-f8efa209b67d/26507862545-1200.jpg",
+      "scope": "album",
+      "source": "https://musicbrainz.org/release/222c3ced-69ad-4447-8fa6-f8efa209b67d/cover-art",
+      "tint": "#808ca4"
+    }
   },
   {
     "artist": "Electric Swing Circus",
@@ -537,7 +941,15 @@
     "format": "Vinyl, 7\", 45 RPM, Single, Limited Edition Pink",
     "releaseId": 15652229,
     "url": "https://www.discogs.com/release/15652229",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
+    "bandcampAlbum": 3062616181,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a3388725208_10.jpg",
+      "scope": "album",
+      "source": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
+      "tint": "#a18964"
+    }
   },
   {
     "artist": "Royal Blood (6)",
@@ -547,7 +959,14 @@
     "format": "Vinyl, LP, Album, Limited Edition Blue [Transparent]",
     "releaseId": 17874094,
     "url": "https://www.discogs.com/release/17874094",
-    "historical": true
+    "historical": true,
+    "apple": "typhoons/1547968624",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9c/7a/dc/9c7adc95-3e2f-26c9-1ff4-c9eab87386eb/190295028060.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/typhoons/1547968624",
+      "tint": "#9e828d"
+    }
   },
   {
     "artist": "Till Lindemann",
@@ -557,7 +976,16 @@
     "format": "Vinyl, 7\", 45 RPM, Single, Limited Edition, Stereo Red",
     "releaseId": 19421581,
     "url": "https://www.discogs.com/release/19421581",
-    "historical": true
+    "historical": true,
+    "barcode": "0602438310173",
+    "musicbrainz": "8cf33b78-4b26-4cc2-88f8-767be7f6de2d",
+    "apple": "ich-hasse-kinder-single/1568745133",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/a6/b8/b0a6b839-7356-9fb8-8754-9befce010a1d/21UMGIM40540.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/ich-hasse-kinder-single/1568745133",
+      "tint": "#948c72"
+    }
   },
   {
     "artist": "Артек Электроника",
@@ -567,7 +995,15 @@
     "format": "Vinyl, LP, Compilation, Limited Edition, Numbered",
     "releaseId": 10740135,
     "url": "https://www.discogs.com/release/10740135",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://sealtlab.bandcamp.com/album/s29-artek-elektronika",
+    "bandcampAlbum": 1143599292,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a3372782307_10.jpg",
+      "scope": "album",
+      "source": "https://sealtlab.bandcamp.com/album/s29-artek-elektronika",
+      "tint": "#0156a7"
+    }
   },
   {
     "artist": "Daniel Deluxe",
@@ -577,7 +1013,14 @@
     "format": "Vinyl, LP, Album, Limited Edition, Reissue Magenta & Hot Pink Splatter",
     "releaseId": 12278390,
     "url": "https://www.discogs.com/release/12278390",
-    "historical": true
+    "historical": true,
+    "apple": "corruptor/1510546977",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b1/47/d2/b147d2c6-271b-fbc2-61db-d0c0586355ec/artwork.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/corruptor/1510546977",
+      "tint": "#ad376d"
+    }
   },
   {
     "artist": "Daniel Deluxe",
@@ -587,7 +1030,14 @@
     "format": "Vinyl, LP, Album, Limited Edition",
     "releaseId": 17813332,
     "url": "https://www.discogs.com/release/17813332",
-    "historical": true
+    "historical": true,
+    "apple": "exile/1490435581",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/84/a0/67/84a06734-5e4f-7002-9f13-504c0f609c2a/artwork.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/exile/1490435581",
+      "tint": "#c02a25"
+    }
   },
   {
     "artist": "Daniel Deluxe",
@@ -597,7 +1047,14 @@
     "format": "Vinyl, LP, Album, Limited Edition Pink & White Marbled",
     "releaseId": 12463778,
     "url": "https://www.discogs.com/release/12463778",
-    "historical": true
+    "historical": true,
+    "apple": "instruments-of-retribution/6833218069",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/71/9b/7a719bef-c1ee-4101-f14b-f4df5d28cd41/192378500395.png/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/instruments-of-retribution/6833218069",
+      "tint": "#a12c48"
+    }
   },
   {
     "artist": "Alice Cooper (2)",
@@ -607,7 +1064,16 @@
     "format": "Vinyl, LP, Album Carrollton Press",
     "releaseId": 5038343,
     "url": "https://www.discogs.com/release/5038343",
-    "historical": true
+    "historical": true,
+    "barcode": "074644513714",
+    "musicbrainz": "2f7fbad4-cd9e-4cc8-b28f-a6f29532a9ce",
+    "apple": "trash/191035813",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/86/46/208646e0-5959-1699-1db5-5e2b9a4c3e5f/mzi.kvmupcyx.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/trash/191035813",
+      "tint": "#a08673"
+    }
   },
   {
     "artist": "Muse",
@@ -617,7 +1083,16 @@
     "format": "Vinyl, LP, Album, Reissue, Repress, Stereo",
     "releaseId": 15996141,
     "url": "https://www.discogs.com/release/15996141",
-    "historical": true
+    "historical": true,
+    "barcode": "0825646350919",
+    "musicbrainz": "ef15394f-279c-4805-bde8-05fe04dcac2c",
+    "apple": "black-holes-and-revelations/992221994",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/ef15394f-279c-4805-bde8-05fe04dcac2c/32776529871-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/ef15394f-279c-4805-bde8-05fe04dcac2c/cover-art",
+      "tint": "#bd5b3b"
+    }
   },
   {
     "artist": "Metallica",
@@ -627,7 +1102,14 @@
     "format": "2 x Vinyl, LP, Album, Reissue Gatefold",
     "releaseId": 6165997,
     "url": "https://www.discogs.com/release/6165997",
-    "historical": true
+    "historical": true,
+    "apple": "st-anger/579378997",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2f/79/91/2f79911f-02cf-79df-fee1-c501fd1f3ac3/0075596285360.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/st-anger/579378997",
+      "tint": "#d11e35"
+    }
   },
   {
     "artist": "The White Stripes",
@@ -637,7 +1119,14 @@
     "format": "2 x Vinyl, LP, Compilation, Stereo",
     "releaseId": 16291048,
     "url": "https://www.discogs.com/release/16291048",
-    "historical": true
+    "historical": true,
+    "apple": "the-white-stripes-greatest-hits/1534387685",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f0/0f/a1/f00fa18e-dc2d-8cf1-50ad-0485099f8214/886448804529.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-white-stripes-greatest-hits/1534387685",
+      "tint": "#422324"
+    }
   },
   {
     "artist": "Misfits",
@@ -647,7 +1136,14 @@
     "format": "Vinyl, LP, Album, Reissue",
     "releaseId": 12420280,
     "url": "https://www.discogs.com/release/12420280",
-    "historical": true
+    "historical": true,
+    "apple": "famous-monsters/215211646",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/51/29/eb512921-3649-954b-9625-289927587f9b/mzi.ljuphypd.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/famous-monsters/215211646",
+      "tint": "#91375b"
+    }
   },
   {
     "artist": "Various",
@@ -657,7 +1153,14 @@
     "format": "Vinyl, LP + Vinyl, LP, Single Sided, Etched + All Media, Album, Limited Edition, Reissue, Repress, Stereo Red Text Labels",
     "releaseId": 16132654,
     "url": "https://www.discogs.com/release/16132654",
-    "historical": true
+    "historical": true,
+    "apple": "the-crow-original-motion-picture-soundtrack/322025243",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/0b/ed/0c0bed7f-c64b-7cdc-e214-ed47c6957114/mzi.ntfgcage.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-crow-original-motion-picture-soundtrack/322025243",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Diablo Swing Orchestra",
@@ -667,7 +1170,14 @@
     "format": "2 x Vinyl, LP, Album 180g, Light Blue",
     "releaseId": 3825515,
     "url": "https://www.discogs.com/release/3825515",
-    "historical": true
+    "historical": true,
+    "apple": "pandoras-pinata/1201984804",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/b0/f9/31/b0f9312a-b47f-7b71-04ff-7ecc70f87b07/763232306127.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/pandoras-pinata/1201984804",
+      "tint": "#7e8653"
+    }
   },
   {
     "artist": "Pink Floyd / ピンク・フロイド",
@@ -677,7 +1187,14 @@
     "format": "Vinyl, LP, Album, Stereo Gatefold",
     "releaseId": 2436741,
     "url": "https://www.discogs.com/release/2436741",
-    "historical": true
+    "historical": true,
+    "apple": "animals/1065974284",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/39baaf5b-acae-457c-b2a4-07149f9017e3/8226093639-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/39baaf5b-acae-457c-b2a4-07149f9017e3/cover-art",
+      "tint": "#4b9e4f"
+    }
   },
   {
     "artist": "Esplendor Geométrico",
@@ -687,7 +1204,15 @@
     "format": "Vinyl, LP, Album, Limited Edition, Numbered",
     "releaseId": 14663904,
     "url": "https://www.discogs.com/release/14663904",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://esplendorgeometrico.bandcamp.com/album/cin-tica",
+    "bandcampAlbum": 3856766184,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a1028901649_10.jpg",
+      "scope": "album",
+      "source": "https://esplendorgeometrico.bandcamp.com/album/cin-tica",
+      "tint": "#aa4144"
+    }
   },
   {
     "artist": "Slade",
@@ -697,7 +1222,14 @@
     "format": "Vinyl, LP, Album, Deluxe Edition, Reissue Gatefold, 180g",
     "releaseId": 10926182,
     "url": "https://www.discogs.com/release/10926182",
-    "historical": true
+    "historical": true,
+    "apple": "slade-alive-live-2009-remaster/6781682641",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/88/d3/f988d326-79ad-2a3e-78bc-c9f7edcb8a19/4050538476408_Cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/slade-alive-live-2009-remaster/6781682641",
+      "tint": "#e8244c"
+    }
   },
   {
     "artist": "Ghost (32)",
@@ -707,7 +1239,16 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 12079465,
     "url": "https://www.discogs.com/release/12079465",
-    "historical": true
+    "historical": true,
+    "barcode": "888072053885",
+    "musicbrainz": "55e433a9-1497-4596-9cf3-79ffbcf2cc22",
+    "apple": "prequelle/1368196699",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f6/bf/f3/f6bff353-da49-26a4-9d3f-90b4d5a8898c/18CRGIM05536.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/prequelle/1368196699",
+      "tint": "#663b2e"
+    }
   },
   {
     "artist": "Me And That Man",
@@ -717,7 +1258,16 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 14991480,
     "url": "https://www.discogs.com/release/14991480",
-    "historical": true
+    "historical": true,
+    "barcode": "840588131600",
+    "musicbrainz": "da78a8a2-c390-40bb-9674-7504d5cd76fb",
+    "apple": "new-man-new-songs-same-shit-vol-1/1491503190",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/34/a5/d434a5d0-dfd5-d55f-31d8-a9bbe60bc811/840588131624.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/new-man-new-songs-same-shit-vol-1/1491503190",
+      "tint": "#938a7d"
+    }
   },
   {
     "artist": "The Beat (2)",
@@ -727,7 +1277,14 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 599391,
     "url": "https://www.discogs.com/release/599391",
-    "historical": true
+    "historical": true,
+    "apple": "i-just-cant-stop-it-2012-remaster/1714521032",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e3/96/5e/e3965e7e-3840-eaac-c24c-c177800cc288/603497828357.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/i-just-cant-stop-it-2012-remaster/1714521032",
+      "tint": "#ed0261"
+    }
   },
   {
     "artist": "AC/DC",
@@ -737,7 +1294,16 @@
     "format": "Vinyl, LP, Album 180g",
     "releaseId": 16191377,
     "url": "https://www.discogs.com/release/16191377",
-    "historical": true
+    "historical": true,
+    "barcode": "194397255614",
+    "musicbrainz": "c70eab4c-070f-452a-acf6-9bab36581a90",
+    "apple": "power-up/1533816185",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/c70eab4c-070f-452a-acf6-9bab36581a90/27871054222-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/c70eab4c-070f-452a-acf6-9bab36581a90/cover-art",
+      "tint": "#c31120"
+    }
   },
   {
     "artist": "Godspeed You Black Emperor!",
@@ -747,7 +1313,17 @@
     "format": "2 x Vinyl, LP, Album",
     "releaseId": 74260,
     "url": "https://www.discogs.com/release/74260",
-    "historical": true
+    "historical": true,
+    "barcode": "666561001216",
+    "musicbrainz": "e3334c4e-9612-43a2-923b-27e33acbd705",
+    "bandcamp": "https://godspeedyoublackemperor.bandcamp.com/album/lift-your-skinny-fists-like-antennas-to-heaven",
+    "bandcampAlbum": 1751605820,
+    "artwork": {
+      "file": "https://coverartarchive.org/release/e3334c4e-9612-43a2-923b-27e33acbd705/22376879958-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/e3334c4e-9612-43a2-923b-27e33acbd705/cover-art",
+      "tint": "#ad8457"
+    }
   },
   {
     "artist": "Dance With The Dead",
@@ -757,7 +1333,14 @@
     "format": "Vinyl, LP, Album, Limited Edition Blue, Black & Clear Mixed",
     "releaseId": 13254034,
     "url": "https://www.discogs.com/release/13254034",
-    "historical": true
+    "historical": true,
+    "apple": "loved-to-death/1411853673",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3d/00/c1/3d00c151-0354-e67a-2d8b-d0d7e2022c7c/859727665197_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/loved-to-death/1411853673",
+      "tint": "#741934"
+    }
   },
   {
     "artist": "Deep Purple",
@@ -767,7 +1350,16 @@
     "format": "2 x Vinyl, LP, Album",
     "releaseId": 15762255,
     "url": "https://www.discogs.com/release/15762255",
-    "historical": true
+    "historical": true,
+    "barcode": "4029759147633",
+    "musicbrainz": "0ce8fb2b-ec32-47a3-b2f8-b600a319f96f",
+    "apple": "whoosh/1500666439",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/c4/e1/05c4e15e-6b60-06a7-f4e0-a58560dbe9f5/4029759147459.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/whoosh/1500666439",
+      "tint": "#2d203c"
+    }
   },
   {
     "artist": "Ghost (32)",
@@ -777,7 +1369,14 @@
     "format": "Vinyl, 7\", 45 RPM, Single",
     "releaseId": 14188786,
     "url": "https://www.discogs.com/release/14188786",
-    "historical": true
+    "historical": true,
+    "apple": "seven-inches-of-satanic-panic-single/1767041429?i=1767041430",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/1774608c-698c-49ac-a4fa-6c68b5a825eb/26016748066-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/1774608c-698c-49ac-a4fa-6c68b5a825eb/cover-art",
+      "tint": "#ad554b"
+    }
   },
   {
     "artist": "Quarter To Africa",
@@ -787,7 +1386,15 @@
     "format": "Vinyl, 7\", 45 RPM, Stereo",
     "releaseId": 14658468,
     "url": "https://www.discogs.com/release/14658468",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://quartertoafrica.bandcamp.com/album/tanko-bushi-like-a-child",
+    "bandcampAlbum": 754230118,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a3968121671_10.jpg",
+      "scope": "album",
+      "source": "https://quartertoafrica.bandcamp.com/album/tanko-bushi-like-a-child",
+      "tint": "#a62c26"
+    }
   },
   {
     "artist": "Moon Hooch",
@@ -797,7 +1404,14 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 14687644,
     "url": "https://www.discogs.com/release/14687644",
-    "historical": true
+    "historical": true,
+    "apple": "life-on-other-planets/1823030887",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/34/8b/9d348b21-596a-9013-5894-7112c5783e9c/194491564346_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/life-on-other-planets/1823030887",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Moon Hooch",
@@ -807,7 +1421,14 @@
     "format": "Vinyl, LP, Album, Stereo",
     "releaseId": 8633842,
     "url": "https://www.discogs.com/release/8633842",
-    "historical": true
+    "historical": true,
+    "apple": "red-sky/1106016233",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/5c/cf/25/5ccf255c-1c3f-d547-875e-6dcd1071de9a/dj.rptduqlc.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/red-sky/1106016233",
+      "tint": "#9d8873"
+    }
   },
   {
     "artist": "The Rolling Stones",
@@ -817,7 +1438,14 @@
     "format": "Vinyl, 10\", 45 RPM, Single Sided, Single, Limited Edition, Stereo Orange Transparent",
     "releaseId": 15524758,
     "url": "https://www.discogs.com/release/15524758",
-    "historical": true
+    "historical": true,
+    "apple": "living-in-a-ghost-town-single/1508169059",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/dc/fb/7bdcfb25-bf02-7fdd-8baa-f37fa88624c5/20UMGIM26495.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/living-in-a-ghost-town-single/1508169059",
+      "tint": "#be8f00"
+    }
   },
   {
     "artist": "Radiohead",
@@ -827,7 +1455,14 @@
     "format": "Vinyl, 12\", 45 RPM, EP, Reissue",
     "releaseId": 4461076,
     "url": "https://www.discogs.com/release/4461076",
-    "historical": true
+    "historical": true,
+    "apple": "paranoid-android/1097861387?i=1097861770",
+    "artwork": {
+      "file": "https://images.eil.com/large_image/RADIOHEAD_PARANOID%2BANDROID%2BEP1-732453.jpg",
+      "scope": "album",
+      "source": "https://eil.com/shop/moreinfo.asp?catalogid=732453",
+      "tint": "#96897a"
+    }
   },
   {
     "artist": "The Poppy Family / Susan Jacks",
@@ -837,7 +1472,14 @@
     "format": "Vinyl, LP, Album, Reissue, Unofficial Release",
     "releaseId": 7709157,
     "url": "https://www.discogs.com/release/7709157",
-    "historical": true
+    "historical": true,
+    "apple": "which-way-you-goin-billy-feat-terry-jacks-susan-jacks/1348183546?i=1348183568",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/167e8962-745e-4e35-9543-94b996339d31/31497511972-1200.jpg",
+      "scope": "album",
+      "source": "https://musicbrainz.org/release-group/36198aeb-fd0e-3660-93f0-511c048a6fd9/cover-art",
+      "tint": "#a18670"
+    }
   },
   {
     "artist": "Godspeed You! Black Emperor",
@@ -847,7 +1489,17 @@
     "format": "Vinyl, LP, Album 180 Gram",
     "releaseId": 6802242,
     "url": "https://www.discogs.com/release/6802242",
-    "historical": true
+    "historical": true,
+    "barcode": "666561011116",
+    "musicbrainz": "64264588-de7a-4bcc-89ec-510c2074bf7d",
+    "bandcamp": "https://godspeedyoublackemperor.bandcamp.com/album/asunder-sweet-and-other-distress",
+    "bandcampAlbum": 1190052387,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a2430150895_10.jpg",
+      "scope": "album",
+      "source": "https://godspeedyoublackemperor.bandcamp.com/album/asunder-sweet-and-other-distress",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Bob Marley & The Wailers",
@@ -857,7 +1509,16 @@
     "format": "Vinyl, LP, Compilation, Reissue 180 Gram",
     "releaseId": 4418438,
     "url": "https://www.discogs.com/release/4418438",
-    "historical": true
+    "historical": true,
+    "barcode": "0600753030523",
+    "musicbrainz": "358b9f31-f3d4-47f7-80cd-5d062d56f570",
+    "apple": "legend-the-best-of-bob-marley-the-wailers/1469575763",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/c2/0d/3cc20dcc-8f4e-f060-36dd-7de52a7ec8fe/12UMGIM14712.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/legend-the-best-of-bob-marley-the-wailers/1469575763",
+      "tint": "#bd804c"
+    }
   },
   {
     "artist": "Godspeed You Black Emperor!",
@@ -867,7 +1528,15 @@
     "format": "Vinyl, 12\", 33 ⅓ RPM, 45 RPM, EP Dark Gray Insert",
     "releaseId": 8467503,
     "url": "https://www.discogs.com/release/8467503",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://godspeedyoublackemperor.bandcamp.com/album/slow-riot-for-new-zero-kanada",
+    "bandcampAlbum": 3803531554,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a0565708888_10.jpg",
+      "scope": "album",
+      "source": "https://godspeedyoublackemperor.bandcamp.com/album/slow-riot-for-new-zero-kanada",
+      "tint": "#533d39"
+    }
   },
   {
     "artist": "Mötley Crüe",
@@ -877,7 +1546,14 @@
     "format": "Vinyl, LP, Album, Reissue",
     "releaseId": 14496976,
     "url": "https://www.discogs.com/release/14496976",
-    "historical": true
+    "historical": true,
+    "apple": "dr-feelgood/1764395673",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/50/bf/0250bf84-234b-861b-5a36-fa23662b1088/4099964124477.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/dr-feelgood/1764395673",
+      "tint": "#6f9c77"
+    }
   },
   {
     "artist": "Carpenter Brut",
@@ -887,7 +1563,14 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 11879851,
     "url": "https://www.discogs.com/release/11879851",
-    "historical": true
+    "historical": true,
+    "apple": "leather-teeth/1440910081",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/27/35/c12735d5-1679-4b7e-867f-41ef3ce3e0a2/00602567384854.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/leather-teeth/1440910081",
+      "tint": "#981b43"
+    }
   },
   {
     "artist": "Dead Can Dance",
@@ -897,7 +1580,16 @@
     "format": "Vinyl, LP, Album, Reissue, Remastered",
     "releaseId": 9330539,
     "url": "https://www.discogs.com/release/9330539",
-    "historical": true
+    "historical": true,
+    "barcode": "652637362916",
+    "musicbrainz": "19ebebd4-72fa-4229-9d74-ac3d34c1a94d",
+    "apple": "within-the-realm-of-a-dying-sun-remastered/277713481",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/19ebebd4-72fa-4229-9d74-ac3d34c1a94d/19175565446-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/19ebebd4-72fa-4229-9d74-ac3d34c1a94d/cover-art",
+      "tint": "#7c866e"
+    }
   },
   {
     "artist": "Pink Floyd",
@@ -907,7 +1599,14 @@
     "format": "Vinyl, LP, Album, Repress, Stereo Gatefold",
     "releaseId": 767486,
     "url": "https://www.discogs.com/release/767486",
-    "historical": true
+    "historical": true,
+    "apple": "the-dark-side-of-the-moon-50th-anniversary-remastered/1665303755",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/86/18/49861852-877b-0992-fa27-58b25fa032b5/196589805232.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-dark-side-of-the-moon-50th-anniversary-remastered/1665303755",
+      "tint": "#829a56"
+    }
   },
   {
     "artist": "Sex Pistols",
@@ -917,7 +1616,14 @@
     "format": "Vinyl, LP, Album, Reissue, Repress, Stereo 180 Gram",
     "releaseId": 13043632,
     "url": "https://www.discogs.com/release/13043632",
-    "historical": true
+    "historical": true,
+    "apple": "never-mind-the-bollocks-heres-the-sex-pistols/266317242",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/76027889-58f2-4271-b84c-5a1f6b0acd49/32621989574-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/76027889-58f2-4271-b84c-5a1f6b0acd49/cover-art",
+      "tint": "#9e9e00"
+    }
   },
   {
     "artist": "Led Zeppelin",
@@ -927,7 +1633,14 @@
     "format": "Vinyl, LP, Album, Reissue, Remastered, Stereo 180 Gram",
     "releaseId": 5734419,
     "url": "https://www.discogs.com/release/5734419",
-    "historical": true
+    "historical": true,
+    "apple": "led-zeppelin-remastered/580708520",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/7b/80/4c7b80b4-ed35-4e06-ec80-2f7aaaabb5c5/dj.pjjmtwdc.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/led-zeppelin-remastered/580708520",
+      "tint": "#8f8c83"
+    }
   },
   {
     "artist": "Joy Division",
@@ -937,7 +1650,14 @@
     "format": "Vinyl, LP, Album, Reissue, Remastered, Stereo 180g",
     "releaseId": 7132429,
     "url": "https://www.discogs.com/release/7132429",
-    "historical": true
+    "historical": true,
+    "apple": "closer-40th-anniversary-2020-digital-master/1512129942",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a9/7a/c0/a97ac0aa-33c9-af46-c4f8-d46d5d6e233c/190295264437.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/closer-40th-anniversary-2020-digital-master/1512129942",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Greta Van Fleet",
@@ -947,7 +1667,14 @@
     "format": "Vinyl, LP, Album, Stereo",
     "releaseId": 12689739,
     "url": "https://www.discogs.com/release/12689739",
-    "historical": true
+    "historical": true,
+    "apple": "anthem-of-the-peaceful-army/1435351050",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/72/c7/e9/72c7e9db-75ce-ffc2-6bec-dceee843adb9/18UMGIM53994.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/anthem-of-the-peaceful-army/1435351050",
+      "tint": "#976a50"
+    }
   },
   {
     "artist": "Depeche Mode",
@@ -957,7 +1684,14 @@
     "format": "Vinyl, LP, Album, Reissue, Remastered Gatefold, 180 gram",
     "releaseId": 9180670,
     "url": "https://www.discogs.com/release/9180670",
-    "historical": true
+    "historical": true,
+    "apple": "songs-of-faith-and-devotion-deluxe/665414502",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/e0/ed/d0e0edf6-68d3-d385-5067-4317d47f70f0/0094637006757.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/songs-of-faith-and-devotion-deluxe/665414502",
+      "tint": "#4f3873"
+    }
   },
   {
     "artist": "Billie Holiday",
@@ -967,7 +1701,14 @@
     "format": "Vinyl, LP, Compilation, Mono",
     "releaseId": 11733342,
     "url": "https://www.discogs.com/release/11733342",
-    "historical": true
+    "historical": true,
+    "apple": "miss-brown-to-you-with-teddy-wilson-and-his-orchestra/580108913?i=580108970",
+    "artwork": {
+      "file": "https://cdn11.bigcommerce.com/s-4tttfnu09c/images/stencil/960w/products/429389/2728596/Mi00MjE1LmpwZWc__25663.1697210334.jpg?c=1",
+      "scope": "album",
+      "source": "https://bulltraxrecords.com/billie-holiday-billie-holidays-greatest-hits-columbia-cl-2666-lp-comp-mono-892392939/",
+      "tint": "#9c896e"
+    }
   },
   {
     "artist": "Guns N' Roses",
@@ -977,7 +1718,14 @@
     "format": "2 x Vinyl, LP, Album, Unofficial Release",
     "releaseId": 3818384,
     "url": "https://www.discogs.com/release/3818384",
-    "historical": true
+    "historical": true,
+    "apple": "use-your-illusion-ii/1389971138",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/8e/35/db8e356d-76e8-1e10-d7cb-87870bdbfad2/18UMGIM31437.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/use-your-illusion-ii/1389971138",
+      "tint": "#0195da"
+    }
   },
   {
     "artist": "Ouzo Bazooka",
@@ -987,7 +1735,15 @@
     "format": "Vinyl, LP, Limited Edition Red, Black Splattered, Red Cover Art",
     "releaseId": 13369068,
     "url": "https://www.discogs.com/release/13369068",
-    "historical": true
+    "historical": true,
+    "bandcamp": "https://ouzobazooka.bandcamp.com/album/transporter",
+    "bandcampAlbum": 1451135164,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a0675183942_10.jpg",
+      "scope": "album",
+      "source": "https://ouzobazooka.bandcamp.com/album/transporter",
+      "tint": "#8b8b8b"
+    }
   },
   {
     "artist": "Jack White (2)",
@@ -997,7 +1753,16 @@
     "format": "Vinyl, LP, Album",
     "releaseId": 3566352,
     "url": "https://www.discogs.com/release/3566352",
-    "historical": true
+    "historical": true,
+    "barcode": "886919599312",
+    "musicbrainz": "04d7cbb4-0ff8-4e7a-ab38-53ffaf0667ab",
+    "apple": "blunderbuss/519241667",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/04d7cbb4-0ff8-4e7a-ab38-53ffaf0667ab/12471983296.png",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/04d7cbb4-0ff8-4e7a-ab38-53ffaf0667ab/cover-art",
+      "tint": "#4f75a4"
+    }
   },
   {
     "artist": "Ghost B.C.",
@@ -1007,6 +1772,13 @@
     "format": "Vinyl, LP, Album, Stereo Red Translucent",
     "releaseId": 4529587,
     "url": "https://www.discogs.com/release/4529587",
-    "historical": true
+    "historical": true,
+    "apple": "infestissumam/1440870903",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/78/d4/25/78d42534-e250-221d-e053-d0391cca1c8a/13UMGIM15963.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/infestissumam/1440870903",
+      "tint": "#bf712b"
+    }
   }
 ]

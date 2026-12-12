@@ -167,14 +167,11 @@
   </defs>
   <g transform="translate(508 110)">
     <g filter="url(#shadow)" opacity=".85">
-      <use xlink:href="#mount" x="4" y="6"/>
       <use xlink:href="#arm" x="9" y="10"/>
     </g>
     <g filter="url(#contact)" opacity=".75">
-      <use xlink:href="#mount" x="1" y="2"/>
       <use xlink:href="#arm" x="3" y="4"/>
     </g>
-    <use xlink:href="#mount"/>
     <use xlink:href="#arm"/>
   </g>
 </svg>

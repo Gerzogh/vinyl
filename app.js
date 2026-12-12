@@ -261,9 +261,9 @@ function validExtras(r) {
       r.url === 'https://www.discogs.com/release/' + r.releaseId)) return false;
   const art = r.artwork;
   if (art && (!/^covers\/\d+\.(jpg|png|webp)$/.test(art.file) &&
-      !/^https:\/\/(is1-ssl\.mzstatic\.com|coverartarchive\.org|f4\.bcbits\.com|images\.eil\.com|cdn11\.bigcommerce\.com|cdn-p\.smehost\.net|images\.squarespace-cdn\.com|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com)\//.test(art.file) ||
+      !/^https:\/\/(is1-ssl\.mzstatic\.com|coverartarchive\.org|f4\.bcbits\.com|images\.eil\.com|cdn11\.bigcommerce\.com|cdn-p\.smehost\.net|images\.squarespace-cdn\.com|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com|www\.recordpalace\.com|www\.soundohm\.com|www\.newburycomics\.com|usstore\.muse\.mu|slt\.cdn-chatium\.io|meshok\.net|i\.ebayimg\.com)\//.test(art.file) ||
       !['release','album','package'].includes(art.scope) || !/^#[a-f0-9]{6}$/i.test(art.tint) ||
-      !/^https:\/\/(music\.apple\.com|musicbrainz\.org|[a-z0-9-]+\.bandcamp\.com|eil\.com|bulltraxrecords\.com|www\.milanrecords\.com|www\.stolenbodyrecords\.co\.uk|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com)\//.test(art.source))) return false;
+      !/^https:\/\/(music\.apple\.com|musicbrainz\.org|[a-z0-9-]+\.bandcamp\.com|eil\.com|bulltraxrecords\.com|www\.milanrecords\.com|www\.stolenbodyrecords\.co\.uk|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com|www\.recordpalace\.com|www\.soundohm\.com|www\.newburycomics\.com|usstore\.muse\.mu|kgzvuk\.online|meshok\.net|i\.ebayimg\.com)\//.test(art.source))) return false;
   const e = r.estimate;
   if (e != null && !(e.amount > 0 && Number.isFinite(e.amount) &&
       ['USD','RUB','EUR','GBP','JPY','CAD'].includes(e.currency) &&
@@ -310,6 +310,11 @@ function drawCode(value) {
 }
 
 function caption(record) {
+  const source = record.artwork?.source;
+  if (source?.startsWith('https://kgzvuk.online/')) return 'Макет «КГ-Звук» · надпись на тираже может отличаться';
+  if (source?.startsWith('https://meshok.net/')) return 'Апрелевка, 1989 · тот же рисунок, другой заказ';
+  if (source?.startsWith('https://i.ebayimg.com/')) return 'WordSound WSLP028 · конверт и диск';
+  if (record.artwork?.source.startsWith('https://www.newburycomics.com/')) return 'Упаковка издания · Newbury Comics';
   if (record.artwork?.scope === 'package') return 'Упаковка издания · фото лейбла';
   if (record.photo) return 'Обложка издания';
   return record.artwork.scope === 'release' ? 'Обложка издания' : 'Обложка альбома · оформление винила может отличаться';

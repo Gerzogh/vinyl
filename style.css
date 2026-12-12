@@ -354,3 +354,20 @@ dd{font-weight:600}
 article:not(.wide-facts) dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 20px}
 article:not(.wide-facts) dl:has(> div[hidden]){display:flex;flex-wrap:wrap}
 article:not(.wide-facts) dd{line-height:1.32}
+
+/* Frame the front on two pack shots. Details and zoom show the full original. */
+:is(.sleeve,#jacket) img[src*="/Muse_WOW_LP_Edition-Deluxe-Vinyl-02-grey_updated.png"] {
+  clip-path: inset(17.88% 31.72% 19.4% 5.56%);
+  transform-origin: top left;
+  transform: scale(1.595) translate(-5.56%, -17.88%);
+}
+:is(.sleeve,#jacket) img[src*="/Various-Artists-Dark-Nights-Death-Metal-Exclusive-Color-Vinyl-LP-2520813.jpg"] {
+  object-position: center 70%;
+  clip-path: inset(4.15% 4.58% 5.01% 4.58%);
+  transform-origin: top left;
+  transform: scale(1.101) translate(-4.58%, -4.15%);
+}
+
+/* The first square in the WordSound photograph shows the sleeve. */
+:is(.sleeve,#jacket) img[src*="/D-kAAOSwYAhnl9VX/"] { object-position: center top; }
+:is(.sleeve,#jacket) img[src*="/370825717.0.jpg"] { object-position: 66% center; }

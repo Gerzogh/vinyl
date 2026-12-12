@@ -116,6 +116,9 @@ function display(records, source) {
     const spines = shelf.classList.toggle('spines');
     const name = spines ? 'Показать обложки' : 'Показать корешки';
     byId('mode').title = name;
+    byId('mode').querySelector('path').setAttribute('d',spines
+      ? 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'
+      : 'M3 4v16h4V4zM10 4v16h4V4zM17 5l3 15');
     byId('mode').setAttribute('aria-label', name);
     reveal(false);
   };
@@ -140,7 +143,7 @@ function display(records, source) {
   shelf.addEventListener('keydown', event => {
     if (event.code === 'Space' && !event.repeat && event.target === buttons[index]) {
       event.preventDefault();
-      const target = byId('embed').firstElementChild || byId('externalPlayer');
+      const target = audio ? play : byId('embed').firstElementChild || byId('externalPlayer');
       if (!target.hidden) {
         target.scrollIntoView({block:'nearest'});
         target.focus();
@@ -163,7 +166,7 @@ function display(records, source) {
   byId('prev').onclick = () => choose(index - 1);
   byId('shuffle').onclick = () => choose(index + 1 + Math.floor(Math.random() * (total - 1)));
   document.addEventListener('keydown', event => {
-    if (document.querySelector('dialog[open]') || event.altKey || event.metaKey || event.ctrlKey) return;
+    if (event.target === seek || event.target === tracks || document.querySelector('dialog[open]') || event.altKey || event.metaKey || event.ctrlKey) return;
     const keys = {ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: total - 1};
     if (!Object.hasOwn(keys, event.key)) return;
     if (['Home', 'End'].includes(event.key) && !shelf.contains(event.target)) return;
@@ -346,30 +349,131 @@ function details(r, current) {
   byId('editionSheet').scrollTop = 0;
 }
 
-let playerTimer;
+let playerTimer, lookup, audio;
+const play = byId('play');
+const seek = byId('seek');
+const tracks = byId('tracks');
+const notice = byId('notice');
+const clock = seconds => Math.floor(seconds/60) + ':' + pad(Math.floor(seconds%60));
+
+function stopAudio() {
+  if (audio) {
+    audio.pause();
+    audio.removeAttribute('src');
+    audio.load();
+    audio = null;
+  }
+  player.classList.remove('playing','waiting');
+  document.body.classList.remove('spinning');
+  play.setAttribute('aria-label','Слушать фрагмент');
+}
+
+function cue(song) {
+  stopAudio();
+  const clip = audio = new Audio();
+  byId('track').textContent = byId('track').title = song.trackName;
+  byId('performer').textContent = byId('performer').title = song.artistName;
+  byId('trackCount').textContent = pad(tracks.selectedIndex+1) + '/' + pad(tracks.length);
+  const store = new URL(song.trackViewUrl);
+  store.searchParams.set('app','itunes');
+  link('store', store.href);
+  notice.textContent = '';
+  function update() {
+    if (clip !== audio) return;
+    const duration = Number.isFinite(clip.duration) ? clip.duration : 0;
+    seek.disabled = !duration;
+    seek.max = duration;
+    seek.value = clip.currentTime;
+    seek.style.setProperty('--played', (duration ? clip.currentTime/duration*100 : 0) + '%');
+    const time = duration ? clock(clip.currentTime) + ' / ' + clock(duration) : '0:00';
+    byId('elapsed').textContent = time;
+    seek.setAttribute('aria-valuetext',time);
+  }
+  function state() {
+    if (clip !== audio) return;
+    const active = !clip.paused && !clip.ended;
+    player.classList.toggle('playing',active);
+    player.classList.toggle('waiting',active && clip.readyState < 3);
+    document.body.classList.toggle('spinning',active && clip.readyState >= 3);
+    play.setAttribute('aria-label',active ? 'Пауза' : 'Слушать фрагмент');
+  }
+  function failed() {
+    if (clip !== audio) return;
+    clip.pause();
+    state();
+    notice.textContent = 'Фрагмент недоступен. Повторите попытку или откройте Apple Music.';
+  }
+  clip.ontimeupdate = clip.ondurationchange = update;
+  clip.onplaying = clip.onplay = clip.onwaiting = clip.onpause = clip.onended = state;
+  clip.onerror = failed;
+  seek.oninput = () => { clip.currentTime = Number(seek.value); update(); };
+  play.onclick = () => {
+    if (!clip.paused) return clip.pause();
+    notice.textContent = '';
+    if (clip.error) clip.load();
+    clip.play().catch(error => { if (error.name !== 'AbortError') failed(); });
+  };
+  update();
+  clip.preload = 'metadata';
+  clip.src = song.previewUrl;
+}
+
+async function loadClips(path) {
+  const [album, track] = path.split('/')[1].split('?i=');
+  const request = lookup = new AbortController();
+  const timeout = setTimeout(() => request.abort(), 10000);
+  try {
+    const response = await fetch('https://itunes.apple.com/lookup?id=' + (track || album) +
+      '&country=US&entity=song&limit=200', {signal:request.signal,referrerPolicy:'no-referrer'});
+    if (!response.ok) throw Error();
+    const {results} = await response.json();
+    if (lookup !== request) return;
+    const songs = results.filter(s => s.kind === 'song' && String(s.collectionId) === album &&
+      (!track || String(s.trackId) === track) && /^https:\/\/audio-ssl\.itunes\.apple\.com\//.test(s.previewUrl) &&
+      /^https:\/\/music\.apple\.com\//.test(s.trackViewUrl));
+    if (!songs.length) throw Error();
+    tracks.replaceChildren(...songs.map((s,i) => new Option(pad(i+1) + ' · ' + s.trackName + ' — ' + s.artistName,i)));
+    byId('picker').hidden = songs.length < 2;
+    tracks.onchange = () => {
+      const resume = audio && !audio.paused;
+      cue(songs[tracks.selectedIndex]);
+      if (resume) play.click();
+    };
+    byId('transport').hidden = false;
+    cue(songs[0]);
+  } catch {
+    if (lookup === request) notice.textContent = 'Превью недоступно. Откройте запись в Apple Music.';
+  } finally { clearTimeout(timeout); }
+}
+
 function showPlayer(r) {
   clearTimeout(playerTimer);
+  lookup?.abort();
+  lookup = null;
+  stopAudio();
+  tracks.onchange = play.onclick = seek.oninput = null;
+  tracks.replaceChildren();
+  byId('transport').hidden = true;
   const embed = byId('embed');
   embed.replaceChildren();
+  embed.hidden = true;
   const url = r.apple ? apple + r.apple : r.bandcamp;
-  const service = r.apple ? 'Apple Music' : 'Bandcamp';
   link('externalPlayer', url);
-  byId('externalPlayer').textContent = service + ' ↗';
+  byId('externalPlayer').textContent = (r.apple ? 'Apple Music' : 'Bandcamp') + ' ↗';
   player.hidden = !byId('widgets').checked || !(r.apple || r.bandcampAlbum);
   if (player.hidden) return;
-  player.className = r.bandcampAlbum ? 'compact' : r.apple.includes('?i=') ? 'track' : 'album';
-  // Быстрый перебор не должен загружать плеер для каждого корешка.
+  notice.textContent = 'Загружаю превью…';
   playerTimer = setTimeout(() => {
+    if (r.apple) return loadClips(r.apple);
     const frame = document.createElement('iframe');
-    frame.title = service + ' — ' + r.title;
-    frame.allow = 'encrypted-media';
+    frame.title = 'Bandcamp — ' + r.title;
     frame.referrerPolicy = 'no-referrer';
-    frame.loading = 'lazy';
-    frame.src = r.apple ? 'https://embed.music.apple.com/us/album/' + r.apple
-      : 'https://bandcamp.com/EmbeddedPlayer/album=' + r.bandcampAlbum
-        + '/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/';
+    frame.src = 'https://bandcamp.com/EmbeddedPlayer/album=' + r.bandcampAlbum +
+      '/size=small/bgcol=333333/linkcol=ff855b/transparent=true/';
+    notice.textContent = '';
+    embed.hidden = false;
     embed.append(frame);
-  }, 420);
+  }, 360);
 }
 
 function place(current, animate) {

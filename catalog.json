@@ -2,14 +2,51 @@
   {
     "artist": "Various Artists",
     "title": "Atomic Heart OST",
-    "year": null,
+    "year": 2026,
     "label": "Klukva Records",
     "edition": "Обычное",
     "format": "2LP",
     "photo": "atomic-heart.jpg",
     "note": "Чаще всего слушаю этот саундтрек за работой, а обычное издание выбрал из-за обложки.",
     "coverPage": "https://klukvarock.ru/tproduct/728276862-704388030642-atomic-heart-original-soundtrack-2lp-reg",
-    "apple": "grass-by-the-home-geoffrey-day-remix/1674527610?i=1674527612"
+    "apple": "grass-by-the-home-geoffrey-day-remix/1674527610?i=1674527612",
+    "releaseId": 39148011,
+    "url": "https://www.discogs.com/release/39148011",
+    "historical": false
+  },
+  {
+    "artist": "Billie Holiday",
+    "title": "Billie Holiday's Greatest Hits",
+    "year": 1967,
+    "label": "Columbia",
+    "format": "Vinyl, LP, Compilation, Mono",
+    "releaseId": 11733342,
+    "url": "https://www.discogs.com/release/11733342",
+    "historical": false,
+    "apple": "miss-brown-to-you-with-teddy-wilson-and-his-orchestra/580108913?i=580108970",
+    "artwork": {
+      "file": "https://cdn11.bigcommerce.com/s-4tttfnu09c/images/stencil/960w/products/429389/2728596/Mi00MjE1LmpwZWc__25663.1697210334.jpg?c=1",
+      "scope": "album",
+      "source": "https://bulltraxrecords.com/billie-holiday-billie-holidays-greatest-hits-columbia-cl-2666-lp-comp-mono-892392939/",
+      "tint": "#9c896e"
+    }
+  },
+  {
+    "artist": "Moon Hooch",
+    "title": "Red Sky",
+    "year": 2016,
+    "label": "Hornblow Recordings",
+    "format": "Vinyl, LP, Album, Stereo",
+    "releaseId": 8633842,
+    "url": "https://www.discogs.com/release/8633842",
+    "historical": false,
+    "apple": "red-sky/1106016233",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/5c/cf/25/5ccf255c-1c3f-d547-875e-6dcd1071de9a/dj.rptduqlc.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/red-sky/1106016233",
+      "tint": "#9d8873"
+    }
   },
   {
     "artist": "Slash (3)",
@@ -19,7 +56,7 @@
     "format": "2 x Vinyl, LP, Album, Stereo",
     "releaseId": 30703639,
     "url": "https://www.discogs.com/release/30703639",
-    "historical": true,
+    "historical": false,
     "barcode": "840381600082",
     "musicbrainz": "8f082c26-dff9-413a-8262-b48199c3e49a",
     "apple": "orgy-of-the-damned/1728227005",
@@ -29,6 +66,1089 @@
       "source": "https://music.apple.com/us/album/orgy-of-the-damned/1728227005",
       "tint": "#5c2035"
     }
+  },
+  {
+    "artist": "Seatbelts",
+    "title": "Cowboy Bebop (Original Series Soundtrack)",
+    "year": 2020,
+    "label": "Milan / Masterworks (3)",
+    "format": "2 × Vinyl, LP, Album, Stereo, Purple Translucent Marbled",
+    "releaseId": 22605056,
+    "url": "https://www.discogs.com/release/22605056",
+    "historical": false,
+    "barcode": "194397876819",
+    "apple": "cowboy-bebop-original-motion-picture-soundtrack/1521453383",
+    "artwork": {
+      "file": "https://cdn-p.smehost.net/sites/af0adc8ea1314bfb8328afdc06ce1e06/wp-content/uploads/2020/07/Final-Cover_Cowboy-Bebop-2048x2048.jpg",
+      "scope": "release",
+      "source": "https://www.milanrecords.com/release/cowboy-bebop-vinyl/",
+      "tint": "#ad1f18"
+    }
+  },
+  {
+    "artist": "Чёртово колесо инженера Ферриса",
+    "title": "Левиафан",
+    "year": 2022,
+    "label": "Самиздат",
+    "format": "Lathe Cut",
+    "releaseId": 22745693,
+    "url": "https://www.discogs.com/release/22745693",
+    "historical": false,
+    "apple": "%D0%BB%D0%B5%D0%B2%D0%B8%D0%B0%D1%84%D0%B0%D0%BD/1829749408",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/71/31/b4713147-d3f0-6b16-885c-a115f983fc21/5400944971346.jpg/1200x1200bb.jpg",
+      "source": "https://music.apple.com/us/album/%D0%BB%D0%B5%D0%B2%D0%B8%D0%B0%D1%84%D0%B0%D0%BD/1829749408",
+      "tint": "#794137",
+      "scope": "album"
+    }
+  },
+  {
+    "artist": "Benyamin Nuss / Ramon van Engelenhoven",
+    "title": "Castlevania: Piano Collections",
+    "year": 2026,
+    "label": "Mana Wave Media",
+    "format": "2LP · Mondo Exclusive · Splatter",
+    "releaseId": 37623678,
+    "url": "https://www.discogs.com/release/37623678",
+    "historical": false,
+    "edition": "MANA-002",
+    "listen": "https://www.youtube.com/playlist?list=PLQADxHdnosTLPrRaoqXL7kktoNDzCdnBI",
+    "artwork": {
+      "file": "https://manawave.co/cdn/shop/files/CV_Moons_Variant_2_fix_1024x1024%402x.jpg?v=1761724674",
+      "source": "https://manawave.co/products/castlevania",
+      "tint": "#746249",
+      "scope": "package"
+    }
+  },
+  {
+    "artist": "Capcom Sound Team",
+    "title": "Resident Evil Village — Original Soundtrack",
+    "year": 2022,
+    "label": "Laced Records",
+    "format": "2LP · Black",
+    "releaseId": 25190944,
+    "url": "https://www.discogs.com/release/25190944",
+    "historical": false,
+    "apple": "biohazard-village-original-soundtrack/1564016784",
+    "artwork": {
+      "file": "https://www.lacedrecords.com/cdn/shop/products/RE-VILLAGE-front-BLACK-render.jpg?v=1650624847",
+      "source": "https://www.lacedrecords.com/products/resident-evil-village-deluxe-double-vinyl",
+      "tint": "#743b32",
+      "scope": "package"
+    }
+  },
+  {
+    "artist": "F.P.G.",
+    "title": "Punk Jazz",
+    "year": 2026,
+    "label": "КГ-Звук",
+    "format": "LP · Stereo",
+    "releaseId": 37253250,
+    "url": "https://www.discogs.com/release/37253250",
+    "historical": false,
+    "apple": "punk-jazz-live/1457320293",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d1/b7/b2/d1b7b2e9-fca5-95f7-8cf8-76b8703ca3f5/cover.jpg/1200x1200bb.jpg",
+      "source": "https://music.apple.com/us/album/punk-jazz-live/1457320293",
+      "tint": "#794137",
+      "scope": "album"
+    }
+  },
+  {
+    "artist": "F.P.G.",
+    "title": "Гонщики: Песни в стиле еблобилли",
+    "year": 2026,
+    "label": "КГ-Звук",
+    "format": "LP",
+    "releaseId": 38753919,
+    "url": "https://www.discogs.com/release/38753919",
+    "historical": false,
+    "apple": "%D0%B3%D0%BE%D0%BD%D1%89%D0%B8%D0%BA%D0%B8-%D0%BF%D0%B5%D1%81%D0%BD%D0%B8-%D0%B2-%D1%81%D1%82%D0%B8%D0%BB%D0%B5-%D0%B5%D0%B1%D0%BB%D0%BE%D0%B1%D0%B8%D0%BB%D0%BB%D0%B8/1462261319"
+  },
+  {
+    "artist": "Кино",
+    "title": "Кино (Чёрный альбом)",
+    "year": 1991,
+    "label": "Метадиджитал",
+    "format": "LP · Misprint",
+    "releaseId": 3852267,
+    "url": "https://www.discogs.com/release/3852267",
+    "historical": false,
+    "apple": "%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9-%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC/1333012313",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ab/e9/ed/abe9eddc-1952-e7c5-c8d9-58176707e439/cover.jpg/1200x1200bb.jpg",
+      "source": "https://music.apple.com/us/album/%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9-%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC/1333012313",
+      "tint": "#794137",
+      "scope": "album"
+    }
+  },
+  {
+    "artist": "Король и Шут",
+    "title": "Жаль, нет ружья",
+    "year": 2023,
+    "label": "United Music Group",
+    "format": "LP · Black · Gatefold",
+    "releaseId": 29346193,
+    "url": "https://www.discogs.com/release/29346193",
+    "historical": false,
+    "barcode": "4606344052642",
+    "apple": "%D0%B6%D0%B0%D0%BB%D1%8C-%D0%BD%D0%B5%D1%82-%D1%80%D1%83%D0%B6%D1%8C%D1%8F/1723341986",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/fe/43/5efe4315-7321-a679-9b9d-5e5c194997a7/cover.jpg/1200x1200bb.jpg",
+      "source": "https://music.apple.com/us/album/%D0%B6%D0%B0%D0%BB%D1%8C-%D0%BD%D0%B5%D1%82-%D1%80%D1%83%D0%B6%D1%8C%D1%8F/1723341986",
+      "tint": "#794137",
+      "scope": "album"
+    }
+  },
+  {
+    "artist": "Moon Hooch",
+    "title": "Life On Other Planets",
+    "year": 2020,
+    "label": "Not On Label (Moon Hooch Self-released)",
+    "format": "Vinyl, LP, Album",
+    "releaseId": 14687644,
+    "url": "https://www.discogs.com/release/14687644",
+    "historical": false,
+    "apple": "life-on-other-planets/1823030887",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/34/8b/9d348b21-596a-9013-5894-7112c5783e9c/194491564346_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/life-on-other-planets/1823030887",
+      "tint": "#8b8b8b"
+    }
+  },
+  {
+    "artist": "The Hillbilly Moon Explosion",
+    "title": "With Monsters And Gods",
+    "year": 2016,
+    "label": "Jungle Records / The Freed",
+    "format": "Vinyl, LP, Album, Stereo 150g",
+    "releaseId": 8893183,
+    "url": "https://www.discogs.com/release/8893183",
+    "historical": false,
+    "apple": "with-monsters-and-gods/1082692721",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/a5/5c/fea55cc2-d3aa-899d-7177-92f6e3fb6373/cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/with-monsters-and-gods/1082692721",
+      "tint": "#928b7f"
+    }
+  },
+  {
+    "artist": "Various",
+    "title": "Last Night In Soho (Original Motion Picture Soundtrack)",
+    "year": 2021,
+    "label": "Mondo (3)",
+    "format": "Vinyl, LP Red + Vinyl, LP Blue + All Media, Compilation",
+    "releaseId": 21045730,
+    "url": "https://www.discogs.com/release/21045730",
+    "historical": false,
+    "apple": "last-night-in-soho-original-motion-picture-soundtrack/1587737487",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/80/67/da80675b-dc98-4707-70d3-0719b23cfd09/478.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/last-night-in-soho-original-motion-picture-soundtrack/1587737487",
+      "tint": "#851b28"
+    }
+  },
+  {
+    "artist": "Ouzo Bazooka",
+    "title": "Transporter",
+    "year": 2019,
+    "label": "Stolen Body Records",
+    "format": "Vinyl, LP, Limited Edition Red, Black Splattered, Red Cover Art",
+    "releaseId": 13369068,
+    "url": "https://www.discogs.com/release/13369068",
+    "historical": false,
+    "bandcamp": "https://ouzobazooka.bandcamp.com/album/transporter",
+    "bandcampAlbum": 1451135164,
+    "artwork": {
+      "file": "https://images.squarespace-cdn.com/content/v1/5b60d40b5417fcb433b1d083/1552923914280-3REOFLLDIEPV3E0UOGML/Ouzo-Bazooka-Transporter-Front-Red-Cover-1500x1500-72dpi.jpg",
+      "source": "https://www.stolenbodyrecords.co.uk/shop/p/ouzo-bazooka-transporter",
+      "tint": "#98332d",
+      "scope": "album"
+    }
+  },
+  {
+    "artist": "Danny Elfman",
+    "title": "The Nightmare Before Christmas",
+    "year": 2023,
+    "label": "Walt Disney Records",
+    "format": "2LP · Zoetrope Picture Disc",
+    "releaseId": 28445617,
+    "url": "https://www.discogs.com/release/28445617",
+    "historical": false,
+    "barcode": "050087534707",
+    "apple": "the-nightmare-before-christmas-original-motion/1708180628",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/7a98eb93-29e1-410b-ad7b-c5e4e48d68d4/cover-art",
+      "file": "https://coverartarchive.org/release/7a98eb93-29e1-410b-ad7b-c5e4e48d68d4/36902078007-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "C.C.C.P.",
+    "title": "American-Soviets",
+    "year": 1986,
+    "label": "Clockwork Records",
+    "format": "7″ · 45 RPM",
+    "releaseId": 181351,
+    "url": "https://www.discogs.com/release/181351",
+    "historical": false,
+    "edition": "01-5579",
+    "apple": "american-soviets-original-1985/378333095?i=378333105",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/ad674e75-30ec-4c1b-a9e8-a7c5b3d003fa/cover-art",
+      "file": "https://coverartarchive.org/release/ad674e75-30ec-4c1b-a9e8-a7c5b3d003fa/32630800198-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "The Rolling Stones",
+    "title": "Игра с огнём (Play With Fire)",
+    "year": 1988,
+    "label": "Мелодия",
+    "format": "LP · Mono · Москва",
+    "releaseId": 7681644,
+    "url": "https://www.discogs.com/release/7681644",
+    "historical": false,
+    "apple": "play-with-fire-mono/1440764786?i=1440765085",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/54b09537-cd22-4748-bcae-4848c671c68a/cover-art",
+      "file": "https://coverartarchive.org/release/54b09537-cd22-4748-bcae-4848c671c68a/36079568543-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "Kim & Buran",
+    "title": "Orbita",
+    "year": 2023,
+    "label": "Maschina Records",
+    "format": "LP · Black",
+    "releaseId": 28066423,
+    "url": "https://www.discogs.com/release/28066423",
+    "historical": false,
+    "bandcamp": "https://kimburan.bandcamp.com/album/orbita",
+    "bandcampAlbum": 4274172951,
+    "artwork": {
+      "source": "https://kimburan.bandcamp.com/album/orbita",
+      "file": "https://f4.bcbits.com/img/a4168721385_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    },
+    "note": "Конверт подписан Kim & Buran."
+  },
+  {
+    "artist": "Kim & Buran",
+    "title": "Tramplin",
+    "year": 2022,
+    "label": "Maschina Records",
+    "format": "LP · Black",
+    "releaseId": 25347178,
+    "url": "https://www.discogs.com/release/25347178",
+    "historical": false,
+    "bandcamp": "https://nangrecords.bandcamp.com/album/tramplin",
+    "bandcampAlbum": 632039648,
+    "artwork": {
+      "source": "https://nangrecords.bandcamp.com/album/tramplin",
+      "file": "https://f4.bcbits.com/img/a2660158304_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    },
+    "note": "Конверт подписан Kim & Buran."
+  },
+  {
+    "artist": "Kim & Buran",
+    "title": "Mama",
+    "year": 2025,
+    "label": "Maschina Records",
+    "format": "LP · Black · 200 г",
+    "releaseId": 35438623,
+    "url": "https://www.discogs.com/release/35438623",
+    "historical": false,
+    "bandcamp": "https://kimburan.bandcamp.com/album/mama-2",
+    "bandcampAlbum": 671879490,
+    "artwork": {
+      "source": "https://kimburan.bandcamp.com/album/mama-2",
+      "file": "https://f4.bcbits.com/img/a4111647656_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    },
+    "note": "Конверт подписан Kim & Buran."
+  },
+  {
+    "artist": "Наутилус Помпилиус / Бригада С",
+    "title": "Наутилус Помпилиус / Бригада С",
+    "year": 1989,
+    "label": "Мелодия",
+    "format": "LP · Stereo · Апрелевка",
+    "releaseId": 3735183,
+    "url": "https://www.discogs.com/release/3735183",
+    "historical": false,
+    "apple": "%D1%8D%D1%82%D0%B0-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0-%D0%B1%D1%83%D0%B4%D0%B5%D1%82-%D0%B2%D0%B5%D1%87%D0%BD%D0%BE%D0%B9/1079869414?i=1079869415"
+  },
+  {
+    "artist": "Led Zeppelin",
+    "title": "Лестница на небеса (Stairway to Heaven)",
+    "year": 1988,
+    "label": "Мелодия",
+    "format": "LP · Stereo · Ташкент",
+    "releaseId": 3907791,
+    "url": "https://www.discogs.com/release/3907791",
+    "historical": false,
+    "apple": "stairway-to-heaven/580708175?i=580708180",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/bec9f734-56bd-43ab-a5cc-59e93d0f08ce/cover-art",
+      "file": "https://coverartarchive.org/release/bec9f734-56bd-43ab-a5cc-59e93d0f08ce/36310764914-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "Dire Straits",
+    "title": "Love Over Gold (Любовь дороже золота)",
+    "year": 1987,
+    "label": "Мелодия / Vertigo",
+    "format": "LP · Москва",
+    "releaseId": 6772874,
+    "url": "https://www.discogs.com/release/6772874",
+    "historical": false,
+    "apple": "love-over-gold/73260020",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/0764ca4d-c17b-4402-aa0c-7d1303627e87/cover-art",
+      "file": "https://coverartarchive.org/release/0764ca4d-c17b-4402-aa0c-7d1303627e87/44432060752-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "Electric Swing Circus",
+    "title": "Connected / Invisible Man",
+    "year": 2019,
+    "label": "Ragtime Records (2)",
+    "format": "Vinyl, 7\", 45 RPM, Single, Limited Edition Pink",
+    "releaseId": 15652229,
+    "url": "https://www.discogs.com/release/15652229",
+    "historical": false,
+    "bandcamp": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
+    "bandcampAlbum": 3062616181,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a3388725208_10.jpg",
+      "scope": "album",
+      "source": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
+      "tint": "#a18964"
+    },
+    "note": "Конверт подписан музыкантами Electric Swing Circus."
+  },
+  {
+    "artist": "Quarter To Africa",
+    "title": "Tanko Bushi",
+    "year": 2017,
+    "label": "Tuff Beats",
+    "format": "Vinyl, 7\", 45 RPM, Stereo",
+    "releaseId": 14658468,
+    "url": "https://www.discogs.com/release/14658468",
+    "historical": false,
+    "bandcamp": "https://quartertoafrica.bandcamp.com/album/tanko-bushi-like-a-child",
+    "bandcampAlbum": 754230118,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a3968121671_10.jpg",
+      "scope": "album",
+      "source": "https://quartertoafrica.bandcamp.com/album/tanko-bushi-like-a-child",
+      "tint": "#a62c26"
+    },
+    "note": "На конверте автографы Quarter to Africa и надпись “peace and love”."
+  },
+  {
+    "artist": "Dance With The Dead",
+    "title": "Loved To Death",
+    "year": 2019,
+    "label": "Neuropa Records",
+    "format": "LP · Turquoise · Limited Edition",
+    "releaseId": 13254048,
+    "url": "https://www.discogs.com/release/13254048",
+    "historical": false,
+    "apple": "loved-to-death/1411853673",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3d/00/c1/3d00c151-0354-e67a-2d8b-d0d7e2022c7c/859727665197_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/loved-to-death/1411853673",
+      "tint": "#741934"
+    }
+  },
+  {
+    "artist": "Konami Digital Entertainment",
+    "title": "Silent Hill 3 - Original Video Game Soundtrack",
+    "year": 2021,
+    "label": "Mondo (3)",
+    "format": "Vinyl, LP Clear w/ Red + Vinyl, LP Black w/ Red + All Media, Remastered, Repress 180 Gram",
+    "releaseId": 20954890,
+    "url": "https://www.discogs.com/release/20954890",
+    "historical": false,
+    "barcode": "810041486738",
+    "musicbrainz": "0874c1ca-18e8-4812-9923-76b89f5532b4",
+    "apple": "silent-hill-3-original-game-soundtrack/163511973",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/0874c1ca-18e8-4812-9923-76b89f5532b4/43131536436-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/0874c1ca-18e8-4812-9923-76b89f5532b4/cover-art",
+      "tint": "#c36331"
+    }
+  },
+  {
+    "artist": "Konami Digital Entertainment",
+    "title": "Silent Hill 4: The Room - Original Video Game Soundtrack",
+    "year": 2021,
+    "label": "Mondo (3)",
+    "format": "Vinyl, LP White/Gray Splatter w/Black Blob, 180 Gram + Vinyl, LP White/Silver Tri, 180 Gram + All Media, Album, Limited Edition, Reissue, Remastered",
+    "releaseId": 20752507,
+    "url": "https://www.discogs.com/release/20752507",
+    "historical": false,
+    "barcode": "810041486752",
+    "musicbrainz": "e66aaad9-d122-4169-8aab-fda5152bb49f",
+    "apple": "silent-hill-4-the-room-original-soundtrack/528471384",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/e66aaad9-d122-4169-8aab-fda5152bb49f/31958400550-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/e66aaad9-d122-4169-8aab-fda5152bb49f/cover-art",
+      "tint": "#c98321"
+    }
+  },
+  {
+    "artist": "Akira Yamaoka / Arkadiusz Reikowski",
+    "title": "The Medium (Original Game Soundtrack)",
+    "year": 2021,
+    "label": "Black Screen Records",
+    "format": "2 x Vinyl, LP, Limited Edition Brown and Oxblood",
+    "releaseId": 21272860,
+    "url": "https://www.discogs.com/release/21272860",
+    "historical": false,
+    "apple": "the-medium-original-game-soundtrack/1746308052",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/b9/78/76b97813-cc96-c825-8999-c7bf738fa9aa/3616552673899.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/the-medium-original-game-soundtrack/1746308052",
+      "tint": "#6c5b4b"
+    }
+  },
+  {
+    "artist": "Akira Yamaoka / Konami Digital Entertainment",
+    "title": "Silent Hill — Original Video Game Soundtrack",
+    "year": 2023,
+    "label": "Mondo",
+    "format": "2LP · Red · 140 г",
+    "releaseId": 27986331,
+    "url": "https://www.discogs.com/release/27986331",
+    "historical": false,
+    "apple": "silent-hill-original-soundtrack/163299454",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/421e485a-6fe2-4e90-b83b-6df72a3d0e1b/cover-art",
+      "file": "https://coverartarchive.org/release/421e485a-6fe2-4e90-b83b-6df72a3d0e1b/23307905432-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "Joe Henson / Alexis Smith / Christian Henson",
+    "title": "Alien: Isolation — Original Video Game Soundtrack",
+    "year": 2025,
+    "label": "iam8bit",
+    "format": "LP · Blood Green",
+    "releaseId": 33439718,
+    "url": "https://www.discogs.com/release/33439718",
+    "historical": false,
+    "edition": "10th Anniversary",
+    "barcode": "0850061282330",
+    "apple": "alien-isolation-original-video-game-soundtrack/1770181440",
+    "artwork": {
+      "file": "https://www.iam8bit.com/cdn/shop/files/AlienIsolation_Vinyl_Whitebox_0004.jpg?v=1744906063&width=768",
+      "source": "https://www.iam8bit.com/products/alien-isolation-vinyl-soundtrack",
+      "tint": "#496723",
+      "scope": "release"
+    }
+  },
+  {
+    "artist": "Capcom Sound Team",
+    "title": "Resident Evil — Original Soundtrack",
+    "year": 2021,
+    "label": "Laced Records",
+    "format": "2LP · Black · 180 г",
+    "releaseId": 20725042,
+    "url": "https://www.discogs.com/release/20725042",
+    "historical": false,
+    "barcode": "5053760048176",
+    "apple": "shot-in-the-silence/1461540142?i=1461540359",
+    "artwork": {
+      "source": "https://musicbrainz.org/release/69ba14e8-ffa9-4701-96ff-e8a36eac32fc/cover-art",
+      "file": "https://coverartarchive.org/release/69ba14e8-ffa9-4701-96ff-e8a36eac32fc/29536629881-1200.jpg",
+      "scope": "album",
+      "tint": "#764533"
+    }
+  },
+  {
+    "artist": "Capcom Sound Team",
+    "title": "Resident Evil 2 — Original Soundtrack",
+    "year": 2021,
+    "label": "Laced Records",
+    "format": "2LP · Black · Third Pressing",
+    "releaseId": 20342662,
+    "url": "https://www.discogs.com/release/20342662",
+    "historical": false,
+    "barcode": "5053760048183",
+    "apple": "%E3%83%90%E3%82%A4%E3%82%AA%E3%83%8F%E3%82%B6%E3%83%BC%E3%83%89-2-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/895690109",
+    "artwork": {
+      "file": "https://www.lacedrecords.com/cdn/shop/products/RE2---STORES---BLACK--Front_b76382e8-ef00-4da2-9e14-9deb03da4529.png?v=1617964256",
+      "source": "https://www.lacedrecords.com/products/resident-evil-2-deluxe-double-vinyl",
+      "tint": "#743b32",
+      "scope": "package"
+    }
+  },
+  {
+    "artist": "Capcom Sound Team",
+    "title": "Resident Evil 3: Nemesis — Original Soundtrack",
+    "year": 2022,
+    "label": "Laced Records",
+    "format": "2LP · Black · 180 г",
+    "releaseId": 26301854,
+    "url": "https://www.discogs.com/release/26301854",
+    "historical": false,
+    "barcode": "5024545888614",
+    "apple": "%E3%83%90%E3%82%A4%E3%82%AA%E3%83%8F%E3%82%B6%E3%83%BC%E3%83%89-3-%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/899916768",
+    "artwork": {
+      "file": "https://www.lacedrecords.com/cdn/shop/products/RE3-Repress---STORE---Front.jpg?v=1663236193",
+      "source": "https://www.lacedrecords.com/products/resident-evil-3-nemesis-original-soundtrack",
+      "tint": "#743b32",
+      "scope": "package"
+    }
+  },
+  {
+    "artist": "Capcom Sound Team",
+    "title": "Resident Evil 5 — Original Soundtrack",
+    "year": 2020,
+    "label": "Laced Records",
+    "format": "3LP · Black",
+    "releaseId": 17787796,
+    "url": "https://www.discogs.com/release/17787796",
+    "historical": false,
+    "barcode": "5024545895919",
+    "apple": "%E3%83%90%E3%82%A4%E3%82%AA%E3%83%8F%E3%82%B6%E3%83%BC%E3%83%895-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/305850628",
+    "artwork": {
+      "file": "https://www.lacedrecords.com/cdn/shop/products/RE5-Repress---STORE---Front.jpg?v=1663236301",
+      "source": "https://www.lacedrecords.com/products/resident-evil-5-deluxe-triple-vinyl",
+      "tint": "#743b32",
+      "scope": "package"
+    }
+  },
+  {
+    "artist": "Dance With The Dead",
+    "title": "Malombra",
+    "year": 2026,
+    "label": "Самиздат",
+    "format": "LP · Red Splatter",
+    "releaseId": 37033128,
+    "url": "https://www.discogs.com/release/37033128",
+    "historical": false,
+    "bandcamp": "https://dancewiththedead.bandcamp.com/album/malombra",
+    "bandcampAlbum": 4091758885,
+    "artwork": {
+      "source": "https://dancewiththedead.bandcamp.com/album/malombra",
+      "file": "https://f4.bcbits.com/img/a0157349449_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Dance With The Dead",
+    "title": "Out of Body",
+    "year": 2025,
+    "label": "Neuropa Records",
+    "format": "2LP · Transparent Blue & Red",
+    "releaseId": 36047932,
+    "url": "https://www.discogs.com/release/36047932",
+    "historical": false,
+    "edition": "10th Anniversary · Remixed / Remastered",
+    "bandcamp": "https://dancewiththedead.bandcamp.com/album/out-of-body-2023-remastered-edition",
+    "bandcampAlbum": 414137074,
+    "artwork": {
+      "source": "https://dancewiththedead.bandcamp.com/album/out-of-body-2023-remastered-edition",
+      "file": "https://f4.bcbits.com/img/a1323659261_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    },
+    "note": "На конверте два автографа Dance With The Dead, оба зелёным маркером."
+  },
+  {
+    "artist": "Perturbator",
+    "title": "Sexualizer",
+    "year": 2021,
+    "label": "Blood Music (2)",
+    "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Repress",
+    "releaseId": 19331104,
+    "url": "https://www.discogs.com/release/19331104",
+    "historical": false,
+    "apple": "sexualizer-ep/829738971",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/af/e1/ce/afe1ce65-820b-e6bf-5175-34ed76b85d64/859712163943_cover.tif/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/sexualizer-ep/829738971",
+      "tint": "#cb123e"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "Night Driving Avenger",
+    "year": 2021,
+    "label": "Blood Music (2)",
+    "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Repress 180g",
+    "releaseId": 20949847,
+    "url": "https://www.discogs.com/release/20949847",
+    "historical": false,
+    "apple": "night-driving-avenger-ep/829751606",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/9c/a8/a6/9ca8a638-9ed8-6f15-a65f-dcb7baae49b1/859712163844_cover.tif/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/night-driving-avenger-ep/829751606",
+      "tint": "#556ca5"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "Nocturne City",
+    "year": 2021,
+    "label": "Blood Music (2)",
+    "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Remastered, Repress",
+    "releaseId": 19452835,
+    "url": "https://www.discogs.com/release/19452835",
+    "historical": false,
+    "apple": "nocturne-city-ep/829741000",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/13/15/ac/1315ac8e-0733-09f5-b922-4a654d7d63e6/859712165640_cover.tif/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/nocturne-city-ep/829741000",
+      "tint": "#5c454a"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "The Uncanny Valley",
+    "year": 2021,
+    "label": "Blood Music (2)",
+    "format": "2 x Vinyl, LP, Album, Repress",
+    "releaseId": 19028329,
+    "url": "https://www.discogs.com/release/19028329",
+    "historical": false,
+    "barcode": "764072823706",
+    "musicbrainz": "02510bd2-0bf3-4314-8e49-d929a7e86a5b",
+    "apple": "the-uncanny-valley/1093276294",
+    "artwork": {
+      "source": "https://perturbator.bandcamp.com/album/the-uncanny-valley",
+      "file": "https://f4.bcbits.com/img/a0505378315_10.jpg",
+      "scope": "album",
+      "tint": "#921155"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "Lustful Sacraments",
+    "year": 2021,
+    "label": "Blood Music (2)",
+    "format": "2 x Vinyl, LP, 45 RPM, Album",
+    "releaseId": 19297471,
+    "url": "https://www.discogs.com/release/19297471",
+    "historical": false,
+    "barcode": "0764072824918",
+    "musicbrainz": "08846141-ce08-4ad2-91e8-c8c422b17b1f",
+    "apple": "lustful-sacraments/6773785790",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/08846141-ce08-4ad2-91e8-c8c422b17b1f/41987106534-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/08846141-ce08-4ad2-91e8-c8c422b17b1f/cover-art",
+      "tint": "#ce6113"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "Terror 404",
+    "year": 2017,
+    "label": "Blood Music (2)",
+    "format": "2 x Vinyl, LP, Album, Limited Edition, Repress",
+    "releaseId": 11088541,
+    "url": "https://www.discogs.com/release/11088541",
+    "historical": false,
+    "apple": "terror-404/968856969",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/2e/9b/6e/2e9b6e1f-8b13-5277-5ffc-d290ef4c719c/859714236089_cover.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/terror-404/968856969",
+      "tint": "#434d72"
+    }
+  },
+  {
+    "artist": "Kenji Kawai",
+    "title": "Ghost In The Shell (Original Soundtrack)",
+    "year": 2017,
+    "label": "We Release Whatever The Fuck We Want Records",
+    "format": "Vinyl, LP, Album, Reissue",
+    "releaseId": 10522015,
+    "url": "https://www.discogs.com/release/10522015",
+    "historical": false,
+    "barcode": "7640153366719",
+    "musicbrainz": "3de6e4cc-edf0-41a6-8488-8fa732a0ee5f",
+    "apple": "ghost-in-the-shell-koukaku-kidoutai-original-soundtrack/910532068",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/3de6e4cc-edf0-41a6-8488-8fa732a0ee5f/26680584652-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/3de6e4cc-edf0-41a6-8488-8fa732a0ee5f/cover-art",
+      "tint": "#7d544f"
+    }
+  },
+  {
+    "artist": "Carpenter Brut",
+    "title": "Leather Teeth",
+    "year": 2018,
+    "label": "No Quarter Prod. / Les Airs à Vif / Caroline International",
+    "format": "Vinyl, LP, Album",
+    "releaseId": 11879851,
+    "url": "https://www.discogs.com/release/11879851",
+    "historical": false,
+    "apple": "leather-teeth/1440910081",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/27/35/c12735d5-1679-4b7e-867f-41ef3ce3e0a2/00602567384854.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/leather-teeth/1440910081",
+      "tint": "#981b43"
+    }
+  },
+  {
+    "artist": "Carpenter Brut",
+    "title": "Trilogy",
+    "year": 2017,
+    "label": "Caroline International / No Quarter / Les Airs à Vif",
+    "format": "3LP · 3 × EP",
+    "releaseId": 10500343,
+    "url": "https://www.discogs.com/release/10500343",
+    "historical": false,
+    "barcode": "602557606744",
+    "bandcamp": "https://carpenterbrut.bandcamp.com/album/trilogy",
+    "bandcampAlbum": 2411281348,
+    "artwork": {
+      "source": "https://carpenterbrut.bandcamp.com/album/trilogy",
+      "file": "https://f4.bcbits.com/img/a0111032182_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "Age of Aquarius",
+    "year": 2025,
+    "label": "Nuclear Blast Records",
+    "format": "2LP · Transparent Blue",
+    "releaseId": 35338078,
+    "url": "https://www.discogs.com/release/35338078",
+    "historical": false,
+    "bandcamp": "https://perturbator.bandcamp.com/album/age-of-aquarius",
+    "bandcampAlbum": 370397934,
+    "artwork": {
+      "source": "https://perturbator.bandcamp.com/album/age-of-aquarius",
+      "file": "https://f4.bcbits.com/img/a0715522955_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Perturbator",
+    "title": "B-Sides and Remixes Vol. I",
+    "year": 2018,
+    "label": "Blood Music",
+    "format": "2 × 12″ · 45 RPM · 180 г",
+    "releaseId": 12768570,
+    "url": "https://www.discogs.com/release/12768570",
+    "historical": false,
+    "bandcamp": "https://blood-music.bandcamp.com/album/b-sides-and-remixes-vol-i",
+    "bandcampAlbum": 164087993,
+    "artwork": {
+      "source": "https://blood-music.bandcamp.com/album/b-sides-and-remixes-vol-i",
+      "file": "https://f4.bcbits.com/img/a2358797084_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Dance With The Dead",
+    "title": "Dark Matter",
+    "year": 2024,
+    "label": "Самиздат",
+    "format": "12″ · EP · Smoke Grey With Blood Splatter",
+    "releaseId": 32372739,
+    "url": "https://www.discogs.com/release/32372739",
+    "historical": false,
+    "bandcamp": "https://dancewiththedead.bandcamp.com/album/dark-matter",
+    "bandcampAlbum": 1945703322,
+    "artwork": {
+      "source": "https://dancewiththedead.bandcamp.com/album/dark-matter",
+      "file": "https://f4.bcbits.com/img/a0016158139_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Kavinsky",
+    "title": "Nightcall",
+    "year": 2010,
+    "label": "Record Makers",
+    "format": "Vinyl, 12\", 33 ⅓ RPM, EP",
+    "releaseId": 11247130,
+    "url": "https://www.discogs.com/release/11247130",
+    "historical": false,
+    "apple": "nightcall/1442447952",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c1/2d/fe/c12dfe8f-cdf6-e179-d69a-8ec35f760266/00602537248681.rgb.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/nightcall/1442447952",
+      "tint": "#032849"
+    }
+  },
+  {
+    "artist": "Esplendor Geométrico",
+    "title": "Cinética",
+    "year": 2020,
+    "label": "Geometrik",
+    "format": "Vinyl, LP, Album, Limited Edition, Numbered",
+    "releaseId": 14663904,
+    "url": "https://www.discogs.com/release/14663904",
+    "historical": false,
+    "bandcamp": "https://esplendorgeometrico.bandcamp.com/album/cin-tica",
+    "bandcampAlbum": 3856766184,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a1028901649_10.jpg",
+      "scope": "album",
+      "source": "https://esplendorgeometrico.bandcamp.com/album/cin-tica",
+      "tint": "#aa4144"
+    }
+  },
+  {
+    "artist": "Boris (3) / Merzbow",
+    "title": "2R0I2P0",
+    "year": 2020,
+    "label": "Relapse Records",
+    "format": "2 x Vinyl, LP, Album, Stereo Magenta Neon",
+    "releaseId": 16419159,
+    "url": "https://www.discogs.com/release/16419159",
+    "historical": false,
+    "barcode": "781676747115",
+    "musicbrainz": "d8b8e2e2-f726-4c92-bbf4-602965e9ec62",
+    "apple": "2r0i2p0/1531539922",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/d8b8e2e2-f726-4c92-bbf4-602965e9ec62/28204333480-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/d8b8e2e2-f726-4c92-bbf4-602965e9ec62/cover-art",
+      "tint": "#b80341"
+    }
+  },
+  {
+    "artist": "Артек Электроника",
+    "title": "Артек Электроника",
+    "year": 2017,
+    "label": "SEALT",
+    "format": "Vinyl, LP, Compilation, Limited Edition, Numbered",
+    "releaseId": 10740135,
+    "url": "https://www.discogs.com/release/10740135",
+    "historical": false,
+    "bandcamp": "https://sealtlab.bandcamp.com/album/s29-artek-elektronika",
+    "bandcampAlbum": 1143599292,
+    "artwork": {
+      "file": "https://f4.bcbits.com/img/a3372782307_10.jpg",
+      "scope": "album",
+      "source": "https://sealtlab.bandcamp.com/album/s29-artek-elektronika",
+      "tint": "#0156a7"
+    },
+    "note": "На внутреннем конверте Александр и Эрика оставили автографы и пожелание: “Мечтайте о великом”."
+  },
+  {
+    "artist": "Alexey Omelchuk",
+    "title": "Music From Metro Exodus",
+    "year": 2019,
+    "label": "Koch Media",
+    "format": "Vinyl, LP, Album, Limited Edition, Picture Disc",
+    "releaseId": 6150666,
+    "url": "https://www.discogs.com/release/6150666",
+    "historical": false,
+    "apple": "exodus-feat-alexey-omelchuk/1469220386?i=1469220441",
+    "artwork": {
+      "file": "https://coverartarchive.org/release/995a6f1f-88f1-4ca4-9093-fc3d2aa2d7af/25068541601-1200.jpg",
+      "scope": "release",
+      "source": "https://musicbrainz.org/release/995a6f1f-88f1-4ca4-9093-fc3d2aa2d7af/cover-art",
+      "tint": "#7f858c"
+    }
+  },
+  {
+    "artist": "Daniel Deluxe",
+    "title": "Instruments Of Retribution",
+    "year": 2018,
+    "label": "Neuropa Records",
+    "format": "Vinyl, LP, Album, Limited Edition Pink & White Marbled",
+    "releaseId": 12463778,
+    "url": "https://www.discogs.com/release/12463778",
+    "historical": false,
+    "apple": "instruments-of-retribution/6833218069",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/71/9b/7a719bef-c1ee-4101-f14b-f4df5d28cd41/192378500395.png/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/instruments-of-retribution/6833218069",
+      "tint": "#a12c48"
+    }
+  },
+  {
+    "artist": "Daniel Deluxe",
+    "title": "Exile",
+    "year": 2021,
+    "label": "Neuropa Records",
+    "format": "Vinyl, LP, Album, Limited Edition",
+    "releaseId": 17813332,
+    "url": "https://www.discogs.com/release/17813332",
+    "historical": false,
+    "apple": "exile/1490435581",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/84/a0/67/84a06734-5e4f-7002-9f13-504c0f609c2a/artwork.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/exile/1490435581",
+      "tint": "#c02a25"
+    }
+  },
+  {
+    "artist": "Daniel Deluxe",
+    "title": "Corruptor",
+    "year": 2018,
+    "label": "Electronic Purification Records",
+    "format": "Vinyl, LP, Album, Limited Edition, Reissue Magenta & Hot Pink Splatter",
+    "releaseId": 12278390,
+    "url": "https://www.discogs.com/release/12278390",
+    "historical": false,
+    "apple": "corruptor/1510546977",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b1/47/d2/b147d2c6-271b-fbc2-61db-d0c0586355ec/artwork.jpg/1200x1200bb.jpg",
+      "scope": "album",
+      "source": "https://music.apple.com/us/album/corruptor/1510546977",
+      "tint": "#ad376d"
+    },
+    "note": "На развороте конверта автограф Daniel Deluxe серебристым маркером."
+  },
+  {
+    "artist": "Carpenter Brut",
+    "title": "Leather Temple",
+    "year": 2026,
+    "label": "No Quarter Prod. / Virgin / Les Airs à Vif",
+    "format": "LP · Yellow",
+    "releaseId": 36633523,
+    "url": "https://www.discogs.com/release/36633523",
+    "historical": false,
+    "bandcamp": "https://carpenterbrut.bandcamp.com/album/leather-temple",
+    "bandcampAlbum": 1870514007,
+    "artwork": {
+      "source": "https://carpenterbrut.bandcamp.com/album/leather-temple",
+      "file": "https://f4.bcbits.com/img/a1384475059_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Equations of Eternity",
+    "title": "Vevè",
+    "year": 1998,
+    "label": "WordSound",
+    "format": "LP",
+    "releaseId": 90667,
+    "url": "https://www.discogs.com/release/90667",
+    "historical": false,
+    "edition": "WSLP028"
+  },
+  {
+    "artist": "Krivitsky",
+    "title": "Sovexport Funk",
+    "year": 2022,
+    "label": "Krivitsky Records",
+    "format": "LP · Black",
+    "releaseId": 29182999,
+    "url": "https://www.discogs.com/release/29182999",
+    "historical": false,
+    "bandcamp": "https://krivitsky.bandcamp.com/album/sovexport-funk",
+    "bandcampAlbum": 1809183063,
+    "artwork": {
+      "source": "https://krivitsky.bandcamp.com/album/sovexport-funk",
+      "file": "https://f4.bcbits.com/img/a0527321515_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "artist": "Kavinsky",
+    "title": "OutRun",
+    "year": 2022,
+    "label": "Record Makers",
+    "format": "LP · Misprint",
+    "releaseId": 33571257,
+    "url": "https://www.discogs.com/release/33571257",
+    "historical": false,
+    "barcode": "3516628221217",
+    "apple": "outrun/1440873249",
+    "artwork": {
+      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/c7/c4/0cc7c4a3-d3e9-239e-3ea6-ea93b9bc5577/00602537327133.rgb.jpg/1200x1200bb.jpg",
+      "source": "https://music.apple.com/us/album/outrun/1440873249",
+      "tint": "#794137",
+      "scope": "album"
+    }
+  },
+  {
+    "artist": "Celldweller",
+    "title": "End of an Empire",
+    "year": 2025,
+    "label": "FiXT",
+    "format": "2LP · Pink & Green, Black Splatter",
+    "releaseId": 35903032,
+    "url": "https://www.discogs.com/release/35903032",
+    "historical": false,
+    "edition": "10th Anniversary",
+    "barcode": "732623497584",
+    "bandcamp": "https://celldweller.bandcamp.com/album/end-of-an-empire",
+    "bandcampAlbum": 1935507752,
+    "artwork": {
+      "file": "https://www.fixtmusic.com/wp-content/uploads/2025/11/Celldweller-EOAE-CoverArt.-2048x2048.jpg",
+      "source": "https://www.fixtmusic.com/celldweller-releases-end-of-an-empire-on-vinyl-for-10-year-anniversary/",
+      "tint": "#413c4e",
+      "scope": "release"
+    }
+  },
+  {
+    "title": "TrembLe MiX",
+    "artist": "TrembLe MiX",
+    "year": null,
+    "label": "",
+    "edition": "ISBN 9787798444254",
+    "format": "2 × 12″ · Black LP",
+    "barcode": "9787798444254",
+    "bandcamp": "https://tremblemix.bandcamp.com/album/tremble-mix",
+    "bandcampAlbum": 359303521,
+    "artwork": {
+      "source": "https://tremblemix.bandcamp.com/album/tremble-mix",
+      "file": "https://f4.bcbits.com/img/a4175016717_10.jpg",
+      "scope": "album",
+      "tint": "#734338"
+    }
+  },
+  {
+    "title": "First Impression",
+    "artist": "Vitaliy I.V.A. & Max Ananyev",
+    "year": 2022,
+    "label": "Space Circle",
+    "edition": "ISBN 9787883346104",
+    "format": "Vinyl",
+    "barcode": "9787883346104",
+    "bandcamp": "https://maxananyev.bandcamp.com/album/first-impression",
+    "bandcampAlbum": 1485146663
   },
   {
     "artist": "Electric Callboy",
@@ -62,23 +1182,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/i-am/1729512915",
       "tint": "#877664"
-    }
-  },
-  {
-    "artist": "Kavinsky",
-    "title": "Nightcall",
-    "year": 2010,
-    "label": "Record Makers",
-    "format": "Vinyl, 12\", 33 ⅓ RPM, EP",
-    "releaseId": 11247130,
-    "url": "https://www.discogs.com/release/11247130",
-    "historical": true,
-    "apple": "nightcall/1442447952",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c1/2d/fe/c12dfe8f-cdf6-e179-d69a-8ec35f760266/00602537248681.rgb.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/nightcall/1442447952",
-      "tint": "#032849"
     }
   },
   {
@@ -190,23 +1293,6 @@
     }
   },
   {
-    "artist": "The Hillbilly Moon Explosion",
-    "title": "With Monsters And Gods",
-    "year": 2016,
-    "label": "Jungle Records / The Freed",
-    "format": "Vinyl, LP, Album, Stereo 150g",
-    "releaseId": 8893183,
-    "url": "https://www.discogs.com/release/8893183",
-    "historical": true,
-    "apple": "with-monsters-and-gods/1082692721",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/a5/5c/fea55cc2-d3aa-899d-7177-92f6e3fb6373/cover.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/with-monsters-and-gods/1082692721",
-      "tint": "#928b7f"
-    }
-  },
-  {
     "artist": "King Dude",
     "title": "Death",
     "year": 2022,
@@ -275,23 +1361,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/blue-note-re-imagined/1517262368",
       "tint": "#8f8a88"
-    }
-  },
-  {
-    "artist": "Various",
-    "title": "Last Night In Soho (Original Motion Picture Soundtrack)",
-    "year": 2021,
-    "label": "Mondo (3)",
-    "format": "Vinyl, LP Red + Vinyl, LP Blue + All Media, Compilation",
-    "releaseId": 21045730,
-    "url": "https://www.discogs.com/release/21045730",
-    "historical": true,
-    "apple": "last-night-in-soho-original-motion-picture-soundtrack/1587737487",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/80/67/da80675b-dc98-4707-70d3-0719b23cfd09/478.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/last-night-in-soho-original-motion-picture-soundtrack/1587737487",
-      "tint": "#851b28"
     }
   },
   {
@@ -433,61 +1502,6 @@
     }
   },
   {
-    "artist": "Perturbator",
-    "title": "Night Driving Avenger",
-    "year": 2021,
-    "label": "Blood Music (2)",
-    "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Repress 180g",
-    "releaseId": 20949847,
-    "url": "https://www.discogs.com/release/20949847",
-    "historical": true,
-    "apple": "night-driving-avenger-ep/829751606",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/9c/a8/a6/9ca8a638-9ed8-6f15-a65f-dcb7baae49b1/859712163844_cover.tif/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/night-driving-avenger-ep/829751606",
-      "tint": "#556ca5"
-    }
-  },
-  {
-    "artist": "Perturbator",
-    "title": "The Uncanny Valley",
-    "year": 2021,
-    "label": "Blood Music (2)",
-    "format": "2 x Vinyl, LP, Album, Repress",
-    "releaseId": 19028329,
-    "url": "https://www.discogs.com/release/19028329",
-    "historical": true,
-    "barcode": "764072823706",
-    "musicbrainz": "02510bd2-0bf3-4314-8e49-d929a7e86a5b",
-    "apple": "the-uncanny-valley/1093276294",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/d1/5b/b2d15bd9-6ade-7b4d-6426-2fa0e194a71a/764072823713_cover.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/the-uncanny-valley/1093276294",
-      "tint": "#8c8b8c"
-    }
-  },
-  {
-    "artist": "Perturbator",
-    "title": "Lustful Sacraments",
-    "year": 2021,
-    "label": "Blood Music (2)",
-    "format": "2 x Vinyl, LP, 45 RPM, Album",
-    "releaseId": 19297471,
-    "url": "https://www.discogs.com/release/19297471",
-    "historical": true,
-    "barcode": "0764072824918",
-    "musicbrainz": "08846141-ce08-4ad2-91e8-c8c422b17b1f",
-    "apple": "lustful-sacraments/6773785790",
-    "artwork": {
-      "file": "https://coverartarchive.org/release/08846141-ce08-4ad2-91e8-c8c422b17b1f/41987106534-1200.jpg",
-      "scope": "release",
-      "source": "https://musicbrainz.org/release/08846141-ce08-4ad2-91e8-c8c422b17b1f/cover-art",
-      "tint": "#ce6113"
-    }
-  },
-  {
     "artist": "Red Hot Chili Peppers",
     "title": "Return Of The Dream Canteen",
     "year": 2022,
@@ -502,57 +1516,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/return-of-the-dream-canteen/1640116126",
       "tint": "#5d70b3"
-    }
-  },
-  {
-    "artist": "Perturbator",
-    "title": "Terror 404",
-    "year": 2017,
-    "label": "Blood Music (2)",
-    "format": "2 x Vinyl, LP, Album, Limited Edition, Repress",
-    "releaseId": 11088541,
-    "url": "https://www.discogs.com/release/11088541",
-    "historical": true,
-    "apple": "terror-404/968856969",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/2e/9b/6e/2e9b6e1f-8b13-5277-5ffc-d290ef4c719c/859714236089_cover.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/terror-404/968856969",
-      "tint": "#434d72"
-    }
-  },
-  {
-    "artist": "Perturbator",
-    "title": "Nocturne City",
-    "year": 2021,
-    "label": "Blood Music (2)",
-    "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Remastered, Repress",
-    "releaseId": 19452835,
-    "url": "https://www.discogs.com/release/19452835",
-    "historical": true,
-    "apple": "nocturne-city-ep/829741000",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/13/15/ac/1315ac8e-0733-09f5-b922-4a654d7d63e6/859712165640_cover.tif/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/nocturne-city-ep/829741000",
-      "tint": "#5c454a"
-    }
-  },
-  {
-    "artist": "Perturbator",
-    "title": "Sexualizer",
-    "year": 2021,
-    "label": "Blood Music (2)",
-    "format": "Vinyl, 12\", 45 RPM, EP, Limited Edition, Repress",
-    "releaseId": 19331104,
-    "url": "https://www.discogs.com/release/19331104",
-    "historical": true,
-    "apple": "sexualizer-ep/829738971",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/af/e1/ce/afe1ce65-820b-e6bf-5175-34ed76b85d64/859712163943_cover.tif/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/sexualizer-ep/829738971",
-      "tint": "#cb123e"
     }
   },
   {
@@ -590,25 +1553,6 @@
     }
   },
   {
-    "artist": "Seatbelts",
-    "title": "Cowboy Bebop (Original Series Soundtrack)",
-    "year": 2020,
-    "label": "Milan / Masterworks (3)",
-    "format": "Vinyl, LP Purple Translucent Marbled + Vinyl, LP Red/Gold Translucent Marbled + All Media, Limited Edition, Stereo",
-    "releaseId": 16328898,
-    "url": "https://www.discogs.com/release/16328898",
-    "historical": true,
-    "barcode": "194397876819",
-    "musicbrainz": "6edfd41d-ae4f-40a1-8022-aac1e25f25f7",
-    "apple": "cowboy-bebop-original-motion-picture-soundtrack/1521453383",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/bb/df/5abbdf28-bf0e-0530-e5f8-0f0ca3150e0a/195081633657.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/cowboy-bebop-original-motion-picture-soundtrack/1521453383",
-      "tint": "#ad1f18"
-    }
-  },
-  {
     "artist": "Red Hot Chili Peppers",
     "title": "Unlimited Love",
     "year": 2022,
@@ -623,25 +1567,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/unlimited-love/1608013512",
       "tint": "#8c281f"
-    }
-  },
-  {
-    "artist": "Boris (3) / Merzbow",
-    "title": "2R0I2P0",
-    "year": 2020,
-    "label": "Relapse Records",
-    "format": "2 x Vinyl, LP, Album, Stereo Magenta Neon",
-    "releaseId": 16419159,
-    "url": "https://www.discogs.com/release/16419159",
-    "historical": true,
-    "barcode": "781676747115",
-    "musicbrainz": "d8b8e2e2-f726-4c92-bbf4-602965e9ec62",
-    "apple": "2r0i2p0/1531539922",
-    "artwork": {
-      "file": "https://coverartarchive.org/release/d8b8e2e2-f726-4c92-bbf4-602965e9ec62/28204333480-1200.jpg",
-      "scope": "release",
-      "source": "https://musicbrainz.org/release/d8b8e2e2-f726-4c92-bbf4-602965e9ec62/cover-art",
-      "tint": "#b80341"
     }
   },
   {
@@ -717,40 +1642,6 @@
     }
   },
   {
-    "artist": "Alexey Omelchuk",
-    "title": "Music From Metro Exodus",
-    "year": 2019,
-    "label": "Koch Media",
-    "format": "Vinyl, LP, Album, Limited Edition, Picture Disc",
-    "releaseId": 6150666,
-    "url": "https://www.discogs.com/release/6150666",
-    "historical": true,
-    "apple": "exodus-feat-alexey-omelchuk/1469220386?i=1469220441",
-    "artwork": {
-      "file": "https://coverartarchive.org/release/995a6f1f-88f1-4ca4-9093-fc3d2aa2d7af/25068541601-1200.jpg",
-      "scope": "release",
-      "source": "https://musicbrainz.org/release/995a6f1f-88f1-4ca4-9093-fc3d2aa2d7af/cover-art",
-      "tint": "#7f858c"
-    }
-  },
-  {
-    "artist": "Akira Yamaoka / Arkadiusz Reikowski",
-    "title": "The Medium (Original Game Soundtrack)",
-    "year": 2021,
-    "label": "Black Screen Records",
-    "format": "2 x Vinyl, LP, Limited Edition Brown and Oxblood",
-    "releaseId": 21272860,
-    "url": "https://www.discogs.com/release/21272860",
-    "historical": true,
-    "apple": "the-medium-original-game-soundtrack/1746308052",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/b9/78/76b97813-cc96-c825-8999-c7bf738fa9aa/3616552673899.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/the-medium-original-game-soundtrack/1746308052",
-      "tint": "#6c5b4b"
-    }
-  },
-  {
     "artist": "Billy Talent",
     "title": "Crisis Of Faith",
     "year": 2022,
@@ -765,44 +1656,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/crisis-of-faith/1669849712",
       "tint": "#709d73"
-    }
-  },
-  {
-    "artist": "Konami Digital Entertainment",
-    "title": "Silent Hill 4: The Room - Original Video Game Soundtrack",
-    "year": 2021,
-    "label": "Mondo (3)",
-    "format": "Vinyl, LP White/Gray Splatter w/Black Blob, 180 Gram + Vinyl, LP White/Silver Tri, 180 Gram + All Media, Album, Limited Edition, Reissue, Remastered",
-    "releaseId": 20752507,
-    "url": "https://www.discogs.com/release/20752507",
-    "historical": true,
-    "barcode": "810041486752",
-    "musicbrainz": "e66aaad9-d122-4169-8aab-fda5152bb49f",
-    "apple": "silent-hill-4-the-room-original-soundtrack/528471384",
-    "artwork": {
-      "file": "https://coverartarchive.org/release/e66aaad9-d122-4169-8aab-fda5152bb49f/31958400550-1200.jpg",
-      "scope": "release",
-      "source": "https://musicbrainz.org/release/e66aaad9-d122-4169-8aab-fda5152bb49f/cover-art",
-      "tint": "#c98321"
-    }
-  },
-  {
-    "artist": "Konami Digital Entertainment",
-    "title": "Silent Hill 3 - Original Video Game Soundtrack",
-    "year": 2021,
-    "label": "Mondo (3)",
-    "format": "Vinyl, LP Clear w/ Red + Vinyl, LP Black w/ Red + All Media, Remastered, Repress 180 Gram",
-    "releaseId": 20954890,
-    "url": "https://www.discogs.com/release/20954890",
-    "historical": true,
-    "barcode": "810041486738",
-    "musicbrainz": "0874c1ca-18e8-4812-9923-76b89f5532b4",
-    "apple": "silent-hill-3-original-game-soundtrack/163511973",
-    "artwork": {
-      "file": "https://coverartarchive.org/release/0874c1ca-18e8-4812-9923-76b89f5532b4/43131536436-1200.jpg",
-      "scope": "release",
-      "source": "https://musicbrainz.org/release/0874c1ca-18e8-4812-9923-76b89f5532b4/cover-art",
-      "tint": "#c36331"
     }
   },
   {
@@ -839,25 +1692,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/help-us-stranger/1823158759",
       "tint": "#1c8f3a"
-    }
-  },
-  {
-    "artist": "Kenji Kawai",
-    "title": "Ghost In The Shell (Original Soundtrack)",
-    "year": 2017,
-    "label": "We Release Whatever The Fuck We Want Records",
-    "format": "Vinyl, LP, Album, Reissue",
-    "releaseId": 10522015,
-    "url": "https://www.discogs.com/release/10522015",
-    "historical": true,
-    "barcode": "7640153366719",
-    "musicbrainz": "3de6e4cc-edf0-41a6-8488-8fa732a0ee5f",
-    "apple": "ghost-in-the-shell-koukaku-kidoutai-original-soundtrack/910532068",
-    "artwork": {
-      "file": "https://coverartarchive.org/release/3de6e4cc-edf0-41a6-8488-8fa732a0ee5f/26680584652-1200.jpg",
-      "scope": "release",
-      "source": "https://musicbrainz.org/release/3de6e4cc-edf0-41a6-8488-8fa732a0ee5f/cover-art",
-      "tint": "#7d544f"
     }
   },
   {
@@ -934,24 +1768,6 @@
     }
   },
   {
-    "artist": "Electric Swing Circus",
-    "title": "Connected / Invisible Man",
-    "year": 2019,
-    "label": "Ragtime Records (2)",
-    "format": "Vinyl, 7\", 45 RPM, Single, Limited Edition Pink",
-    "releaseId": 15652229,
-    "url": "https://www.discogs.com/release/15652229",
-    "historical": true,
-    "bandcamp": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
-    "bandcampAlbum": 3062616181,
-    "artwork": {
-      "file": "https://f4.bcbits.com/img/a3388725208_10.jpg",
-      "scope": "album",
-      "source": "https://electricswingcircus.bandcamp.com/album/connected-invisible-man",
-      "tint": "#a18964"
-    }
-  },
-  {
     "artist": "Royal Blood (6)",
     "title": "Typhoons",
     "year": 2021,
@@ -985,75 +1801,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/ich-hasse-kinder-single/1568745133",
       "tint": "#948c72"
-    }
-  },
-  {
-    "artist": "Артек Электроника",
-    "title": "Артек Электроника",
-    "year": 2017,
-    "label": "SEALT",
-    "format": "Vinyl, LP, Compilation, Limited Edition, Numbered",
-    "releaseId": 10740135,
-    "url": "https://www.discogs.com/release/10740135",
-    "historical": true,
-    "bandcamp": "https://sealtlab.bandcamp.com/album/s29-artek-elektronika",
-    "bandcampAlbum": 1143599292,
-    "artwork": {
-      "file": "https://f4.bcbits.com/img/a3372782307_10.jpg",
-      "scope": "album",
-      "source": "https://sealtlab.bandcamp.com/album/s29-artek-elektronika",
-      "tint": "#0156a7"
-    }
-  },
-  {
-    "artist": "Daniel Deluxe",
-    "title": "Corruptor",
-    "year": 2018,
-    "label": "Electronic Purification Records",
-    "format": "Vinyl, LP, Album, Limited Edition, Reissue Magenta & Hot Pink Splatter",
-    "releaseId": 12278390,
-    "url": "https://www.discogs.com/release/12278390",
-    "historical": true,
-    "apple": "corruptor/1510546977",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b1/47/d2/b147d2c6-271b-fbc2-61db-d0c0586355ec/artwork.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/corruptor/1510546977",
-      "tint": "#ad376d"
-    }
-  },
-  {
-    "artist": "Daniel Deluxe",
-    "title": "Exile",
-    "year": 2021,
-    "label": "Neuropa Records",
-    "format": "Vinyl, LP, Album, Limited Edition",
-    "releaseId": 17813332,
-    "url": "https://www.discogs.com/release/17813332",
-    "historical": true,
-    "apple": "exile/1490435581",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/84/a0/67/84a06734-5e4f-7002-9f13-504c0f609c2a/artwork.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/exile/1490435581",
-      "tint": "#c02a25"
-    }
-  },
-  {
-    "artist": "Daniel Deluxe",
-    "title": "Instruments Of Retribution",
-    "year": 2018,
-    "label": "Neuropa Records",
-    "format": "Vinyl, LP, Album, Limited Edition Pink & White Marbled",
-    "releaseId": 12463778,
-    "url": "https://www.discogs.com/release/12463778",
-    "historical": true,
-    "apple": "instruments-of-retribution/6833218069",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/71/9b/7a719bef-c1ee-4101-f14b-f4df5d28cd41/192378500395.png/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/instruments-of-retribution/6833218069",
-      "tint": "#a12c48"
     }
   },
   {
@@ -1197,24 +1944,6 @@
     }
   },
   {
-    "artist": "Esplendor Geométrico",
-    "title": "Cinética",
-    "year": 2020,
-    "label": "Geometrik",
-    "format": "Vinyl, LP, Album, Limited Edition, Numbered",
-    "releaseId": 14663904,
-    "url": "https://www.discogs.com/release/14663904",
-    "historical": true,
-    "bandcamp": "https://esplendorgeometrico.bandcamp.com/album/cin-tica",
-    "bandcampAlbum": 3856766184,
-    "artwork": {
-      "file": "https://f4.bcbits.com/img/a1028901649_10.jpg",
-      "scope": "album",
-      "source": "https://esplendorgeometrico.bandcamp.com/album/cin-tica",
-      "tint": "#aa4144"
-    }
-  },
-  {
     "artist": "Slade",
     "title": "Slade Alive!",
     "year": 2017,
@@ -1326,23 +2055,6 @@
     }
   },
   {
-    "artist": "Dance With The Dead",
-    "title": "Loved To Death",
-    "year": 2019,
-    "label": "Neuropa Records",
-    "format": "Vinyl, LP, Album, Limited Edition Blue, Black & Clear Mixed",
-    "releaseId": 13254034,
-    "url": "https://www.discogs.com/release/13254034",
-    "historical": true,
-    "apple": "loved-to-death/1411853673",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3d/00/c1/3d00c151-0354-e67a-2d8b-d0d7e2022c7c/859727665197_cover.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/loved-to-death/1411853673",
-      "tint": "#741934"
-    }
-  },
-  {
     "artist": "Deep Purple",
     "title": "Whoosh!",
     "year": 2020,
@@ -1376,58 +2088,6 @@
       "scope": "release",
       "source": "https://musicbrainz.org/release/1774608c-698c-49ac-a4fa-6c68b5a825eb/cover-art",
       "tint": "#ad554b"
-    }
-  },
-  {
-    "artist": "Quarter To Africa",
-    "title": "Tanko Bushi",
-    "year": 2017,
-    "label": "Tuff Beats",
-    "format": "Vinyl, 7\", 45 RPM, Stereo",
-    "releaseId": 14658468,
-    "url": "https://www.discogs.com/release/14658468",
-    "historical": true,
-    "bandcamp": "https://quartertoafrica.bandcamp.com/album/tanko-bushi-like-a-child",
-    "bandcampAlbum": 754230118,
-    "artwork": {
-      "file": "https://f4.bcbits.com/img/a3968121671_10.jpg",
-      "scope": "album",
-      "source": "https://quartertoafrica.bandcamp.com/album/tanko-bushi-like-a-child",
-      "tint": "#a62c26"
-    }
-  },
-  {
-    "artist": "Moon Hooch",
-    "title": "Life On Other Planets",
-    "year": 2020,
-    "label": "Not On Label (Moon Hooch Self-released)",
-    "format": "Vinyl, LP, Album",
-    "releaseId": 14687644,
-    "url": "https://www.discogs.com/release/14687644",
-    "historical": true,
-    "apple": "life-on-other-planets/1823030887",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/34/8b/9d348b21-596a-9013-5894-7112c5783e9c/194491564346_cover.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/life-on-other-planets/1823030887",
-      "tint": "#8b8b8b"
-    }
-  },
-  {
-    "artist": "Moon Hooch",
-    "title": "Red Sky",
-    "year": 2016,
-    "label": "Hornblow Recordings",
-    "format": "Vinyl, LP, Album, Stereo",
-    "releaseId": 8633842,
-    "url": "https://www.discogs.com/release/8633842",
-    "historical": true,
-    "apple": "red-sky/1106016233",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/5c/cf/25/5ccf255c-1c3f-d547-875e-6dcd1071de9a/dj.rptduqlc.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/red-sky/1106016233",
-      "tint": "#9d8873"
     }
   },
   {
@@ -1556,23 +2216,6 @@
     }
   },
   {
-    "artist": "Carpenter Brut",
-    "title": "Leather Teeth",
-    "year": 2018,
-    "label": "No Quarter Prod. / Les Airs à Vif / Caroline International",
-    "format": "Vinyl, LP, Album",
-    "releaseId": 11879851,
-    "url": "https://www.discogs.com/release/11879851",
-    "historical": true,
-    "apple": "leather-teeth/1440910081",
-    "artwork": {
-      "file": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/27/35/c12735d5-1679-4b7e-867f-41ef3ce3e0a2/00602567384854.rgb.jpg/1200x1200bb.jpg",
-      "scope": "album",
-      "source": "https://music.apple.com/us/album/leather-teeth/1440910081",
-      "tint": "#981b43"
-    }
-  },
-  {
     "artist": "Dead Can Dance",
     "title": "Within The Realm Of A Dying Sun",
     "year": 2016,
@@ -1694,23 +2337,6 @@
     }
   },
   {
-    "artist": "Billie Holiday",
-    "title": "Billie Holiday's Greatest Hits",
-    "year": 1967,
-    "label": "Columbia",
-    "format": "Vinyl, LP, Compilation, Mono",
-    "releaseId": 11733342,
-    "url": "https://www.discogs.com/release/11733342",
-    "historical": true,
-    "apple": "miss-brown-to-you-with-teddy-wilson-and-his-orchestra/580108913?i=580108970",
-    "artwork": {
-      "file": "https://cdn11.bigcommerce.com/s-4tttfnu09c/images/stencil/960w/products/429389/2728596/Mi00MjE1LmpwZWc__25663.1697210334.jpg?c=1",
-      "scope": "album",
-      "source": "https://bulltraxrecords.com/billie-holiday-billie-holidays-greatest-hits-columbia-cl-2666-lp-comp-mono-892392939/",
-      "tint": "#9c896e"
-    }
-  },
-  {
     "artist": "Guns N' Roses",
     "title": "Use Your Illusion II",
     "year": 1994,
@@ -1725,24 +2351,6 @@
       "scope": "album",
       "source": "https://music.apple.com/us/album/use-your-illusion-ii/1389971138",
       "tint": "#0195da"
-    }
-  },
-  {
-    "artist": "Ouzo Bazooka",
-    "title": "Transporter",
-    "year": 2019,
-    "label": "Stolen Body Records",
-    "format": "Vinyl, LP, Limited Edition Red, Black Splattered, Red Cover Art",
-    "releaseId": 13369068,
-    "url": "https://www.discogs.com/release/13369068",
-    "historical": true,
-    "bandcamp": "https://ouzobazooka.bandcamp.com/album/transporter",
-    "bandcampAlbum": 1451135164,
-    "artwork": {
-      "file": "https://f4.bcbits.com/img/a0675183942_10.jpg",
-      "scope": "album",
-      "source": "https://ouzobazooka.bandcamp.com/album/transporter",
-      "tint": "#8b8b8b"
     }
   },
   {

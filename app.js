@@ -59,6 +59,10 @@ function display(records, source) {
 
   function reveal(animate) {
     const current = buttons[index];
+    for (const neighbor of buttons.slice(Math.max(0, index - 3), index + 4)) {
+      const cover = neighbor.querySelector('img');
+      if (cover) cover.loading = 'eager';
+    }
     if (total === 1) return;
     const step = buttons[1].getBoundingClientRect().left - buttons[0].getBoundingClientRect().left;
     const visible = Math.floor((shelf.clientWidth - 2 * buttons[0].offsetLeft) / step);
@@ -74,6 +78,10 @@ function display(records, source) {
     index = (n + total) % total;
     const record = records[index];
     const current = buttons[index];
+    for (const neighbor of buttons.slice(Math.max(0, index - 3), index + 4)) {
+      const cover = neighbor.querySelector('img');
+      if (cover) cover.loading = 'eager';
+    }
     buttons[previous].setAttribute('aria-pressed', 'false');
     buttons[previous].tabIndex = -1;
     current.setAttribute('aria-pressed', 'true');
@@ -85,13 +93,14 @@ function display(records, source) {
       byId(key).textContent = record[key] || '';
     }
     byId('year').parentElement.hidden = !record.year;
+    byId('label').parentElement.hidden = !record.label;
     const archived = !!record.historical;
     byId('archived').hidden = !archived;
     byId('history').hidden = !record.url && !record.synthetic;
     document.querySelector('.memo').hidden = !record.note;
     byId('edition').parentElement.hidden = !record.edition;
     const card = document.querySelector('article');
-    card.classList.toggle('archive', !!record.releaseId);
+    card.classList.toggle('wide-facts', !record.edition || !!record.year && !record.label);
     card.classList.toggle('long', record.title.length > 23);
     const demo = source === 'demo' && record.synthetic;
     byId('discogs').hidden = !!demo;
@@ -144,7 +153,7 @@ function display(records, source) {
     if (event.code === 'Space' && !event.repeat && event.target === buttons[index]) {
       event.preventDefault();
       const target = audio ? play : byId('embed').firstElementChild || byId('externalPlayer');
-      if (!target.hidden) {
+      if (!target.hidden && !target.closest('[hidden]')) {
         target.scrollIntoView({block:'nearest'});
         target.focus();
       }
@@ -200,7 +209,7 @@ async function load() {
       (r.note == null || typeof r.note === 'string') &&
       (r.historical === true || r.releaseId != null
         ? Number.isSafeInteger(r.releaseId) && r.releaseId > 0 && r.url === 'https://www.discogs.com/release/' + r.releaseId
-        : typeof r.edition === 'string' && typeof r.note === 'string') &&
+        : typeof r.edition === 'string' && (typeof r.note === 'string' || validCode(r.barcode))) &&
       validExtras(r)
     )) throw Error('Некорректная запись');
     if (!records.length) {
@@ -252,15 +261,16 @@ function validExtras(r) {
       r.url === 'https://www.discogs.com/release/' + r.releaseId)) return false;
   const art = r.artwork;
   if (art && (!/^covers\/\d+\.(jpg|png|webp)$/.test(art.file) &&
-      !/^https:\/\/(is1-ssl\.mzstatic\.com|coverartarchive\.org|f4\.bcbits\.com|images\.eil\.com|cdn11\.bigcommerce\.com)\//.test(art.file) ||
-      !['release','album'].includes(art.scope) || !/^#[a-f0-9]{6}$/i.test(art.tint) ||
-      !/^https:\/\/(music\.apple\.com|musicbrainz\.org|[a-z0-9-]+\.bandcamp\.com|eil\.com|bulltraxrecords\.com)\//.test(art.source))) return false;
+      !/^https:\/\/(is1-ssl\.mzstatic\.com|coverartarchive\.org|f4\.bcbits\.com|images\.eil\.com|cdn11\.bigcommerce\.com|cdn-p\.smehost\.net|images\.squarespace-cdn\.com|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com)\//.test(art.file) ||
+      !['release','album','package'].includes(art.scope) || !/^#[a-f0-9]{6}$/i.test(art.tint) ||
+      !/^https:\/\/(music\.apple\.com|musicbrainz\.org|[a-z0-9-]+\.bandcamp\.com|eil\.com|bulltraxrecords\.com|www\.milanrecords\.com|www\.stolenbodyrecords\.co\.uk|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com)\//.test(art.source))) return false;
   const e = r.estimate;
   if (e != null && !(e.amount > 0 && Number.isFinite(e.amount) &&
       ['USD','RUB','EUR','GBP','JPY','CAD'].includes(e.currency) &&
       /^\d{4}-\d{2}-\d{2}$/.test(e.date) && Date.parse(e.date) <= Date.now() &&
       new Date(e.date).toISOString().slice(0,10) === e.date)) return false;
-  return (r.apple == null || typeof r.apple === 'string' && /^[a-z0-9-]+\/\d+(\?i=\d+)?$/.test(r.apple)) &&
+  return (r.listen == null || (!r.apple && !r.bandcamp && /^https:\/\/www\.youtube\.com\/playlist\?list=[a-zA-Z0-9_-]+$/.test(r.listen))) &&
+    (r.apple == null || typeof r.apple === 'string' && /^(?:[a-z0-9-]|%[0-9a-fA-F]{2})+\/\d+(\?i=\d+)?$/.test(r.apple)) &&
     (r.bandcamp == null || (!r.apple && typeof r.bandcamp === 'string' &&
       /^https:\/\/[a-z0-9-]+\.bandcamp\.com\/(album|track)\/[a-z0-9-]+$/.test(r.bandcamp))) &&
     (r.bandcampAlbum == null || (r.bandcamp && Number.isSafeInteger(r.bandcampAlbum) && r.bandcampAlbum > 0)) &&
@@ -300,6 +310,7 @@ function drawCode(value) {
 }
 
 function caption(record) {
+  if (record.artwork?.scope === 'package') return 'Упаковка издания · фото лейбла';
   if (record.photo) return 'Обложка издания';
   return record.artwork.scope === 'release' ? 'Обложка издания' : 'Обложка альбома · оформление винила может отличаться';
 }
@@ -457,9 +468,12 @@ function showPlayer(r) {
   const embed = byId('embed');
   embed.replaceChildren();
   embed.hidden = true;
-  const url = r.apple ? apple + r.apple : r.bandcamp;
+  const url = r.apple ? apple + r.apple : r.bandcamp || r.listen;
   link('externalPlayer', url);
-  byId('externalPlayer').textContent = (r.apple ? 'Apple Music' : 'Bandcamp') + ' ↗';
+  const kind = r.apple?.includes('?i=') || r.bandcamp?.includes('/track/') ? 'Трек' : /\bEP\b/.test(r.format) && !/3 × EP/.test(r.format) ? 'EP' : 'Альбом';
+  const external = byId('externalPlayer');
+  external.textContent = r.listen ? 'Фрагменты · YouTube ↗' : kind + ' · ' + (r.apple ? 'Apple Music' : 'Bandcamp') + ' ↗';
+  byId('noRecording').hidden = !!url;
   player.hidden = !byId('widgets').checked || !(r.apple || r.bandcampAlbum);
   if (player.hidden) return;
   notice.textContent = 'Загружаю превью…';

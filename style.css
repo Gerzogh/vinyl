@@ -149,11 +149,11 @@ dialog button{float:right}
 }
 
 /* Издания из архива Discogs */
-.archive dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px}
-.archive dl div:nth-child(2){grid-column-end:-1}
-.archive dl div:first-child[hidden]+div{grid-column:1/-1}
-.archive dl div:last-child{grid-column:1/-1;padding-right:0}
-.archive dd{line-height:1.32}
+.wide-facts dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px}
+.wide-facts dl div:nth-child(2){grid-column-end:-1}
+.wide-facts dl div:first-child[hidden]+div{grid-column:1/-1}
+.wide-facts dl div:last-child{grid-column:1/-1;padding-right:0}
+.wide-facts dd{line-height:1.32}
 #history{font-size:15px}
 #history p{margin-top:5px;color:var(--muted)}
 #discogs{color:#a9351c;text-underline-offset:3px;font-weight:550}
@@ -165,8 +165,8 @@ dialog button{float:right}
 .art:has(~.tag){padding-top:max(16%, 23px)}
 .art0:has(~.tag) small{margin-top:auto;background:var(--paper);padding:1% 3%}
 @media(max-width:800px){
-  .archive dl{gap:7px 16px}
-  .archive dd{font-size:13px}
+  .wide-facts dl{gap:7px 16px}
+  .wide-facts dd{font-size:13px}
   #history{font-size:14px}
 }
 
@@ -348,3 +348,9 @@ dd{font-weight:600}
   #seek{height:30px}
   #picker{align-self:start;min-height:22px}
 }
+
+#noRecording{font-size:14px;align-self:center;color:var(--muted)}
+.tools #externalPlayer{white-space:normal;text-align:center}
+article:not(.wide-facts) dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 20px}
+article:not(.wide-facts) dl:has(> div[hidden]){display:flex;flex-wrap:wrap}
+article:not(.wide-facts) dd{line-height:1.32}

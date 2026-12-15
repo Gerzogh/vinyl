@@ -114,10 +114,10 @@
     "edition": "MANA-002",
     "listen": "https://www.youtube.com/playlist?list=PLQADxHdnosTLPrRaoqXL7kktoNDzCdnBI",
     "artwork": {
-      "file": "https://manawave.co/cdn/shop/files/CV_Moons_Variant_2_fix_1024x1024%402x.jpg?v=1761724674",
+      "file": "https://manawave.co/cdn/shop/files/CVPiano_Outer_Artwork.jpg?v=1760493034",
       "source": "https://manawave.co/products/castlevania",
       "tint": "#746249",
-      "scope": "package"
+      "scope": "release"
     }
   },
   {
@@ -1088,9 +1088,9 @@
     "historical": false,
     "edition": "WSLP028",
     "artwork": {
-      "file": "https://i.ebayimg.com/images/g/D-kAAOSwYAhnl9VX/s-l1600.webp",
-      "source": "https://i.ebayimg.com/images/g/a~EAAOSwjJJnl9VX/s-l1600.webp",
-      "scope": "package",
+      "file": "https://everyday-rec.ocnk.net/data/everyday-rec/product/20251213_bb1678.jpg",
+      "source": "https://everyday-rec.ocnk.net/product/21239",
+      "scope": "release",
       "tint": "#a35137"
     }
   },

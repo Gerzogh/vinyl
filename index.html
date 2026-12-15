@@ -6,12 +6,17 @@
   <meta name="description" content="Личная коллекция винила. Выберите пластинку, рассмотрите обложку и прочитайте, почему она оказалась у меня на полке.">
   <title>Меломания — моя коллекция винила</title>
   <link rel="icon" href="vinyl.svg?v=shelves5">
-  <link rel="stylesheet" href="style.css?v=07072b76e2e3">
-  <script defer src="app.js?v=381e7eecaec7"></script>
+  <link rel="stylesheet" href="style.css?v=baa347d30482">
+  <script defer src="app.js?v=6d0e21b6f51e"></script>
 </head>
 <body>
   <header>
     <h1><img src="vinyl.svg?v=shelves5" width="56" height="42" alt="">Меломания</h1>
+    <nav class="views" aria-label="Вид коллекции" hidden>
+      <a href="#" id="rackLink" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 4v16h4V4zM10 4v16h4V4zM17 5l3 15"/></svg>Полка</a>
+      <a href="#collection" id="wallLink"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Вся коллекция</a>
+    </nav>
+    <a class="wishlist" href="https://www.discogs.com/wantlist?user=Gerzogh" target="_blank" rel="noopener noreferrer" aria-label="План пополнения в Discogs, в новой вкладке">План пополнения ↗</a>
     <button id="about" aria-label="О коллекции" aria-haspopup="dialog">
       <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/></svg>
       <span>О коллекции</span>
@@ -125,6 +130,24 @@
       </div>
       <div id="shelf" role="group" aria-label="Конверты пластинок"></div>
       <div class="wood"></div>
+    </section>
+    <section id="gallery" aria-labelledby="wallLink" hidden>
+      <form class="filters" role="search">
+        <label class="find">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="find" placeholder="Исполнитель, альбом, лейбл…" aria-label="Поиск по всей коллекции">
+        </label>
+        <select id="decade" aria-label="Десятилетие издания"><option value="">Все годы</option></select>
+        <select id="subset" aria-label="Отбор пластинок">
+          <option value="">Все пластинки</option>
+          <option value="confirmed">На полке</option>
+          <option value="archive">Архив</option>
+          <option value="notes">С заметками</option>
+        </select>
+        <output id="found" aria-live="polite"></output>
+      </form>
+      <div id="wall"></div>
+      <p id="empty" hidden>Ничего не нашлось. <button type="button" id="resetWall">Сбросить фильтры</button></p>
     </section>
     <footer><time id="lastSync"></time></footer>
   </main>

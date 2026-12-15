@@ -84,6 +84,113 @@ function printLabel(record) {
   block('discTitle',record.title.replace(/ OST$/i,'').split(/ \(| — /)[0],false);
 }
 
+function setupWall(records, current, select) {
+  const gallery = byId('gallery');
+  const wall = byId('wall');
+  const form = gallery.querySelector('form');
+  const query = byId('find'), decade = byId('decade'), subset = byId('subset');
+  const years = records.map(r => r.year ? Math.floor(r.year / 10) * 10 : 0);
+  for (const year of [...new Set(years)].sort((a,b) => b-a)) {
+    decade.add(new Option(year ? year + '-е' : 'Без года', String(year)));
+  }
+  const clean = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const search = records.map(r => clean([r.artist,r.title,r.label,r.year,r.edition,r.format,r.releaseId,r.barcode].join(' ')));
+  const covers = new Map();
+  let columns, scroll = 0, last;
+  function cover(i) {
+    if (!covers.has(i)) {
+      const button = sleeve(records[i], i);
+      button.tabIndex = 0;
+      button.removeAttribute('aria-pressed');
+      button.querySelector('.spine').className = 'caption';
+      button.onclick = () => {
+        last = button;
+        openShelf(i);
+      };
+      covers.set(i, button);
+    }
+    return covers.get(i);
+  }
+
+  function render() {
+    columns = Number(getComputedStyle(wall).getPropertyValue('--cols'));
+    const terms = clean(query.value).split(' ');
+    const grid = document.createDocumentFragment();
+    let count = 0;
+    function ledge() {
+      const wood = document.createElement('div');
+      wood.className = 'wood';
+      wood.setAttribute('aria-hidden','true');
+      grid.append(wood);
+    }
+    records.forEach((record, i) => {
+      if (decade.value && String(years[i]) !== decade.value) return;
+      if (subset.value === 'notes' && !record.note) return;
+      if (subset.value === 'archive' && !record.historical) return;
+      if (subset.value === 'confirmed' && record.historical) return;
+      if (!terms.every(term => search[i].includes(term))) return;
+      const button = cover(i);
+      if (i === current()) button.setAttribute('aria-current','true');
+      else button.removeAttribute('aria-current');
+      grid.append(button);
+      if (++count % columns === 0) ledge();
+    });
+    if (count % columns) ledge();
+    const focused = wall.contains(document.activeElement) && document.activeElement;
+    wall.replaceChildren(grid);
+    if (focused && focused.isConnected) focused.focus({preventScroll:true});
+    byId('found').textContent = count + ' из ' + records.length;
+    byId('empty').hidden = count !== 0;
+  }
+  form.oninput = render;
+  form.onsubmit = event => {
+    event.preventDefault();
+    wall.querySelector('button')?.focus();
+  };
+  byId('resetWall').onclick = () => {
+    form.reset();
+    render();
+    query.focus();
+  };
+  window.addEventListener('resize', () => {
+    if (!gallery.hidden && columns !== Number(getComputedStyle(wall).getPropertyValue('--cols'))) render();
+  });
+
+  function show(open, i = current()) {
+    if (!gallery.hidden && !open) scroll = window.scrollY;
+    gallery.hidden = !open;
+    document.querySelector('.stage').hidden = open;
+    document.querySelector('.rack').hidden = open;
+    byId(open ? 'wallLink' : 'rackLink').setAttribute('aria-current','page');
+    byId(open ? 'rackLink' : 'wallLink').removeAttribute('aria-current');
+    if (open) {
+      render();
+      window.scrollTo(0, scroll);
+      if (last?.isConnected && last.getBoundingClientRect().bottom > 0 && last.getBoundingClientRect().top < innerHeight) {
+        last.focus({preventScroll:true});
+      }
+    } else {
+      window.scrollTo(0, 0);
+      select(i);
+      byId('rackLink').focus({preventScroll:true});
+    }
+  }
+  function openShelf(i) {
+    if (gallery.hidden) return select(i);
+    history.pushState(null, '', location.pathname + location.search);
+    show(false, i);
+  }
+  byId('rackLink').onclick = event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    if (!gallery.hidden) openShelf(current());
+  };
+  window.addEventListener('hashchange', () => show(location.hash === '#collection'));
+  document.querySelector('.views').hidden = false;
+  if (location.hash === '#collection') show(true);
+  return openShelf;
+}
+
 function display(records, source) {
   let index = 0;
   const total = records.length;
@@ -96,6 +203,7 @@ function display(records, source) {
   document.querySelector('main').hidden = false;
 
   function reveal(animate) {
+    if (!byId('gallery').hidden) return;
     const current = buttons[index];
     for (const neighbor of buttons.slice(Math.max(0, index - 3), index + 4)) {
       const cover = neighbor.querySelector('img');
@@ -212,8 +320,9 @@ function display(records, source) {
   for (const id of ['next', 'prev', 'shuffle']) byId(id).disabled = total === 1;
   byId('next').onclick = () => choose(index + 1);
   byId('prev').onclick = () => choose(index - 1);
-  byId('shuffle').onclick = () => choose(index + 1 + Math.floor(Math.random() * (total - 1)));
+  byId('shuffle').onclick = () => openShelf(index + 1 + Math.floor(Math.random() * (total - 1)));
   document.addEventListener('keydown', event => {
+    if (!byId('gallery').hidden) return;
     if (event.target === seek || event.target === tracks || document.querySelector('dialog[open]') || event.altKey || event.metaKey || event.ctrlKey) return;
     const keys = {ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: total - 1};
     if (!Object.hasOwn(keys, event.key)) return;
@@ -234,6 +343,7 @@ function display(records, source) {
     if (Math.abs(dx) > 30) choose(index - Math.sign(dx));
   };
   choose(0);
+  const openShelf = setupWall(records, () => index, i => choose(i));
   document.fonts.ready.then(() => printLabel(records[index]));
 }
 

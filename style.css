@@ -455,3 +455,4 @@ body:has(#gallery:not([hidden])) header:before{content:'';position:absolute;inse
   .filters{column-gap:4px}
   #found{font-size:11px}
 }
+.front img[src*="/SOAD2-SQUARE.png"]{--fit:fill;--front:scale(1.581) translate(-2.51%,-18.22%)}

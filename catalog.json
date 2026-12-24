@@ -2886,5 +2886,23 @@
       "source": "https://music.apple.com/us/album/legend-the-best-of-bob-marley-the-wailers/1469575763",
       "tint": "#bd804c"
     }
+  },
+  {
+    "artist": "System Of A Down",
+    "title": "Toxicity",
+    "year": 2026,
+    "label": "American Recordings / Bad World Limited",
+    "edition": "25th Anniversary Edition · UK · BW078 / 19075865591",
+    "format": "1LP · Black Liquid Filled · Red, Yellow & Black Splatter",
+    "releaseId": 38833371,
+    "url": "https://www.discogs.com/release/38833371",
+    "historical": false,
+    "barcode": "190758655918",
+    "artwork": {
+      "file": "https://bad-world.co.uk/cdn/shop/files/SOAD2-SQUARE.png?v=1788543051&width=1600",
+      "tint": "#a3532c",
+      "scope": "package",
+      "source": "https://bad-world.co.uk/products/SOAD"
+    }
   }
 ]

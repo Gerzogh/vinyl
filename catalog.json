@@ -2903,7 +2903,8 @@
       "tint": "#a3532c",
       "scope": "package",
       "source": "https://bad-world.co.uk/products/SOAD"
-    }
+    },
+    "apple": "toxicity/273714443"
   },
   {
     "artist": "Shiro Sagisu",
@@ -2921,6 +2922,7 @@
       "source": "https://www.alltheanime.com/products/neon-genesis-evangelion-original-series-soundtrack-vinyl",
       "scope": "release",
       "tint": "#38438b"
-    }
+    },
+    "apple": "neon-genesis-evangelion-original-series-soundtrack/1500836561"
   }
 ]

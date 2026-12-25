@@ -421,7 +421,10 @@ function validExtras(r) {
   const badWorld = r.releaseId === 38833371 && art?.scope === 'package' &&
     art.file === 'https://bad-world.co.uk/cdn/shop/files/SOAD2-SQUARE.png?v=1788543051&width=1600' &&
     art.source === 'https://bad-world.co.uk/products/SOAD' && art.tint === '#a3532c';
-  if (art && !badWorld && (!/^covers\/\d+\.(jpg|png|webp)$/.test(art.file) &&
+  const evangelion = r.releaseId === 28080778 && art?.scope === 'release' &&
+    art.file === 'https://www.alltheanime.com/cdn/shop/files/NeonGenesisEvangelion_LP_Packshot_Cover_Front_Wide.jpg?v=1689262588' &&
+    art.source === 'https://www.alltheanime.com/products/neon-genesis-evangelion-original-series-soundtrack-vinyl' && art.tint === '#38438b';
+  if (art && !badWorld && !evangelion && (!/^covers\/\d+\.(jpg|png|webp)$/.test(art.file) &&
       !/^https:\/\/(is1-ssl\.mzstatic\.com|coverartarchive\.org|f4\.bcbits\.com|images\.eil\.com|cdn11\.bigcommerce\.com|cdn-p\.smehost\.net|images\.squarespace-cdn\.com|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com|www\.recordpalace\.com|www\.soundohm\.com|www\.newburycomics\.com|usstore\.muse\.mu|slt\.cdn-chatium\.io|meshok\.net|i\.ebayimg\.com|everyday-rec\.ocnk\.net)\//.test(art.file) ||
       !['release','album','package'].includes(art.scope) || !/^#[a-f0-9]{6}$/i.test(art.tint) ||
       !/^https:\/\/(music\.apple\.com|musicbrainz\.org|[a-z0-9-]+\.bandcamp\.com|eil\.com|bulltraxrecords\.com|www\.milanrecords\.com|www\.stolenbodyrecords\.co\.uk|www\.lacedrecords\.com|www\.iam8bit\.com|manawave\.co|www\.fixtmusic\.com|www\.recordpalace\.com|www\.soundohm\.com|www\.newburycomics\.com|usstore\.muse\.mu|kgzvuk\.online|meshok\.net|i\.ebayimg\.com|everyday-rec\.ocnk\.net)\//.test(art.source))) return false;

@@ -374,6 +374,8 @@ article:not(.wide-facts) dd{line-height:1.32}
 .front img[src*="/AlienIsolation_Vinyl_Whitebox_0004."]{--fit:fill;--front:scale(1.255,1.264) translate(-9.98%,-11.88%)}
 .front img[src*="/Muse_WOW_LP_Edition-Deluxe-Vinyl-02-grey_updated."]{--fit:fill;--front:scale(1.604,1.604) translate(-5.72%,-18.12%)}
 .front img[src*="/Various-Artists-Dark-Nights-Death-Metal-Exclusive-Color-Vinyl-LP-2520813."]{--fit:fill;--front:scale(1.108,1.588) translate(-4.98%,-24.26%)}
+/* Milan 19658812821, front 1116 × 1116 at (131, 129) in 1382 × 1382. */
+.front img[src="https://www.alltheanime.com/cdn/shop/files/NeonGenesisEvangelion_LP_Packshot_Cover_Front_Wide.jpg?v=1689262588"]{--fit:fill;--front:scale(1.238351254) translate(-9.479015919%,-9.334298119%)}
 /* Camera perspective on the two physical sleeves. */
 .front img[src*="/370825717.0.jpg"]{--fit:fill;--front:translate(50%,0) scale(1.479,1.095) perspective(300cqw) rotateX(5.5deg) translate(-54.12%,-7.16%)}
 .front img[src*="/a3372782307_10.jpg"]{--fit:fill;--front:translate(50%,0) scale(1.187,1.27) perspective(200cqw) rotateX(-16deg) translate(-49.1%,-2.95%)}

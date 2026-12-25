@@ -2904,5 +2904,23 @@
       "scope": "package",
       "source": "https://bad-world.co.uk/products/SOAD"
     }
+  },
+  {
+    "artist": "Shiro Sagisu",
+    "title": "Neon Genesis Evangelion",
+    "year": 2023,
+    "label": "Milan",
+    "edition": "Европа · 19658812821",
+    "format": "2LP · Blue Translucent w/ Black Swirl",
+    "releaseId": 28080778,
+    "url": "https://www.discogs.com/release/28080778",
+    "historical": false,
+    "barcode": "196588128219",
+    "artwork": {
+      "file": "https://i.ebayimg.com/images/g/6U8AAOSw~ZpmiVL5/s-l1200.jpg",
+      "source": "https://i.ebayimg.com/images/g/6U8AAOSw~ZpmiVL5/s-l1200.jpg",
+      "scope": "album",
+      "tint": "#38438b"
+    }
   }
 ]
